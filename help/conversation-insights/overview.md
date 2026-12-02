@@ -30,12 +30,12 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: b8df7948f34976921078790fe74b57bf4489173b
 workflow-type: tm+mt
-source-wordcount: '1117'
+source-wordcount: '1179'
 ht-degree: 1%
 ---
-# 交談見解
+# 對話洞察
 
 {{release-limited-testing}}
 
@@ -59,6 +59,11 @@ ht-degree: 1%
 * 交談對您的KPI有何影響。
 
 您可以判斷代理程式執行指令的方式、代理程式遵守品牌指引的程度，以及結果是否適合執行代理程式的成本。
+
+>[!IMPORTANT]
+>
+>您有責任確保向Adobe提供的交談資料符合適用的隱私權與資料保護義務，包括視需要移除或以其他方式處理個人識別資訊(PII)。 Adobe不會掃描交談資料中的PII或其他敏感資訊，也不會自動淨化、密文化或從您提供的資料中移除此類資訊。
+
 
 
 ## 概念
@@ -176,7 +181,7 @@ ht-degree: 1%
 * **訊號擷取與交談混合**：將非結構化提示與回應（也稱為turns）轉換為可報告的資料點，例如意圖與情緒。 以便使用者能大規模報告這些資料點。
 * **報告**：若要判斷代理程式的功效和ROI，請在客戶歷程中大規模分析交談。
 
-以下說明資料收集、訊號擷取和交談混合的整體程式。
+下一節將說明資料收集、訊號擷取和交談混合的整體程式。
 
 ![對話深入解析其運作方式](assets/conversation-insights.png){zoomable="yes"}
 
