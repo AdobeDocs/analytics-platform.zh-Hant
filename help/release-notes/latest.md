@@ -49,10 +49,10 @@ topic_v2:
     internal-label: Implementation
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 616f285c80b32279ea75f22dabe471831153cf2b
+source-git-commit: abba8ac9f616261dfe6a0996968ff3af4bd10043
 workflow-type: tm+mt
-source-wordcount: '1461'
-ht-degree: 17%
+source-wordcount: '1351'
+ht-degree: 16%
 ---
 # 最新Customer Journey Analytics發行說明（2026年10月至12月）
 
@@ -73,9 +73,7 @@ ht-degree: 17%
 | **CX Enterprise Coworker：詢問有關您內容的問題** <br/>您現在可以使用同事聊天從Content Analytics取得有關您內容的正確答案。 提出特定問題，例如「哪些影像吸引上季最多營收？」，或一般問題，例如「我應該將哪種內容列為優先順序？」 同事瞭解Content Analytics資料的架構，並套用經驗豐富的分析師所適用的報表規則，因此行銷人員和其他業務使用者不需深入瞭解Content Analytics專業知識，便可取得可靠的結果。<p></p>如需詳細資訊，請參閱[透過同事聊天詢問有關您內容的問題](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/data-insights/content-performance/ask-content-questions) | 2026年10月14日 | 2026年11月3日 |
 | **同事的產品內體驗**<br/>&#x200B;同事現在可在Analysis Workspace的聊天面板中使用。 同事使用您開啟的專案作為前後關聯，因此您可以詢問有關分析的問題，而不需要說明專案包含的內容。<p>使用同事的產品內體驗，您可以：</p><ul><li>彙總開啟的專案、尋找深入分析以及執行根本原因分析。</li><li>使用自然語言提示建置和編輯專案。 例如，您可以新增面板和表格、劃分資料、變更視覺效果型別和日期範圍，以及建立區段。</li></ul><p>如需詳細資訊，請參閱[使用同事的產品內體驗](/help/analysis-workspace/coworker.md)。</p> | 2026年10月29日 | 待定 |
 | **Customer Journey Analytics API：進階日期趨勢報表**<br/>&#x200B;新指南將說明日期趨勢報表的進階功能，包括日期範圍比較和新增區段。<p>如需詳細資訊，請參閱Customer Journey Analytics API檔案中的[進階日期趨勢報表](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/advanced)。</p> | | 2026年11月1日 |
-| **Customer Journey Analytics API：自動週期性報表**<br/>&#x200B;新指南將說明如何設定自動工作流程的週期性Customer Journey Analytics報表，並依排程提供最新量度。<p>(文件連結待補充。)</p> | | 2026年11月30日 |
-| **Customer Journey Analytics API：劃分報表**<br/>&#x200B;新的指南說明簡單的劃分報表要求，並提供範例。 本指南也說明簡單劃分與[多維度報告](https://developer.adobe.com/cja-apis/docs/endpoints/reporting/multidim)之間的差異。<p>(文件連結待補充。)</p> | | 2026年11月30日 |
-| **Customer Journey Analytics API：資料檢視最佳實務**<br/>&#x200B;新指南將說明跨多個API服務使用資料檢視識別碼的最佳實務。<p>(文件連結待補充。)</p> | | 2026年11月30日 |
+
 
 
 ### Customer Journey Analytics 中的修正
