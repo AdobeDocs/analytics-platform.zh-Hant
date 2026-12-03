@@ -66,7 +66,7 @@ ht-degree: 17%
    | 欄位 | 說明 |
    |---------|----------|
    | **[!UICONTROL 名稱]** | 指定組態的名稱。 |
-   | **[!UICONTROL 沙箱]** | 選取Experience Platform沙箱，其中包含您要新增至連線的提示、回應和意見反應事件資料集。 如果所選的沙箱沒有相容的資料集可用，系統會通知您。 |
+   | **[!UICONTROL 沙箱]** | Select此Experience Platform沙箱包含您要新增至連線的提示、回應和意見反應事件資料集。 如果所選的沙箱沒有相容的資料集可用，系統會通知您。 |
 
 1. 在&#x200B;**[!UICONTROL 資料集]**&#x200B;區段中，指定下列資訊：
 
@@ -74,9 +74,9 @@ ht-degree: 17%
 
    | 欄位 | 說明 |
    |---------|----------|
-   | **[!UICONTROL 提示事件資料集]** | 選取包含提示事件資料的資料集。 |
-   | **[!UICONTROL 回應事件資料集]** | 選取包含回應事件資料的資料集。 |
-   | **[!UICONTROL 意見反應事件資料集]** | 選取包含意見事件資料的資料集。 |
+   | **[!UICONTROL 提示事件資料集]** | Select包含提示事件資料的資料集。 |
+   | **[!UICONTROL 回應事件資料集]** | Select包含回應事件資料的資料集。 |
+   | **[!UICONTROL 意見反應事件資料集]** | Select包含意見事件資料的資料集。 |
 
    當資料集同時包含提示和回應時，請為&#x200B;**[!UICONTROL 提示事件資料集]**&#x200B;和&#x200B;**[!UICONTROL 回應事件資料集]**&#x200B;選取相同的資料集。
 
@@ -85,7 +85,7 @@ ht-degree: 17%
    * 所有資料集皆可使用。
    * 您有Customer Journey Analytics [編輯連線的許可權](/help/technotes/access-control.md)。
 
-1. 在&#x200B;**[!UICONTROL 連線]**&#x200B;區段中，如果尚未設定連線，請使用&#x200B;**[!UICONTROL 選取連線]**&#x200B;來選取連線。
+1. 在&#x200B;**[!UICONTROL 連線]**&#x200B;區段中，如果尚未設定任何連線，請使用&#x200B;**[!UICONTROL Select連線]**&#x200B;來選取連線。
 
    ![交談深入分析連線](assets/conversation-insights-configuration-connection.png)
 
@@ -93,44 +93,44 @@ ht-degree: 17%
 
    ![交談深入分析編輯連線](assets/conversation-insights-configuration-edit-connection.png)
 
-   在&#x200B;**[!UICONTROL 選取連線]**&#x200B;對話方塊中：
+   在&#x200B;**[!UICONTROL Select]**&#x200B;對話方塊中：
 
-   ![交談深入分析選取連線](assets/conversation-insights-configuration-select-connection.png)
+   ![交談見解Select連線](assets/conversation-insights-configuration-select-connection.png)
 
-   1. 選取您要新增提示、回應和意見反應事件資料集的連線旁的核取方塊。
-   1. 選取&#x200B;**[!UICONTROL 使用連線]**。
+   1. Select是您要新增提示、回應和意見反應事件資料集的連線旁的核取方塊。
+   1. Select **[!UICONTROL 使用連線]**。
 
    * 若要搜尋要選取的連線清單，請使用![搜尋](/help/assets/icons/Search.svg)欄位。
    * 若要設定要在表格中顯示哪些欄，請選取![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。 在&#x200B;**[!UICONTROL 自訂資料表]**&#x200B;對話方塊中，選取要顯示的資料行。 然後選取&#x200B;**[!UICONTROL 套用]**。
 
-1. 在&#x200B;**[!UICONTROL 資料檢視]**&#x200B;區段中，如果尚未設定任何資料檢視，請選取&#x200B;**[!UICONTROL 選取資料檢視]**&#x200B;以選取資料檢視。
+1. 在&#x200B;**[!UICONTROL 資料檢視]**&#x200B;區段中，如果尚未設定任何資料檢視，請選取&#x200B;**[!UICONTROL Select資料檢視]**&#x200B;以選取資料檢視。
 
    如果已設定資料檢視，請選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯資料檢視選擇]**&#x200B;以重新設定資料檢視選擇。
 
-   在&#x200B;**[!UICONTROL 選取多個資料檢視]**&#x200B;對話方塊中：
+   在&#x200B;**[!UICONTROL Select多個資料檢視]**&#x200B;對話方塊中：
 
-   ![交談深入分析選取資料檢視](assets/conversation-insights-configuration-select-data-views.png)
+   ![交談見解Select資料檢視](assets/conversation-insights-configuration-select-data-views.png)
 
-   1. 選取一或多個要用於「交談見解」設定的資料檢視。
+   1. Select一或多個您要用於交談深入分析設定的資料檢視。
 
-   1. 選取&#x200B;**[!UICONTROL 使用資料檢視]**&#x200B;以使用資料檢視。 選取「取消」，即可取消。
+   1. Select **[!UICONTROL 使用資料檢視]**&#x200B;以使用資料檢視。 選取「取消」，即可取消。
 
    * 若要在資料檢視清單中搜尋以從中選取，請使用![搜尋](/help/assets/icons/Search.svg)欄位。
    * 若要設定要在表格中顯示哪些欄，請選取![ColumnSetting](/help/assets/icons/ColumnSetting.svg)。 在&#x200B;**[!UICONTROL 自訂資料表]**&#x200B;對話方塊中，選取要顯示的資料行。 然後選取&#x200B;**[!UICONTROL 套用]**。
 
 1. 若要完成設定：
 
-   * 針對未建立的新組態選取&#x200B;**[!UICONTROL 捨棄]**。
+   * 針對未建立的新組態，Select **[!UICONTROL 捨棄]**。
 
-   * 針對您想要儲存但不想要建立成品（例如資料檢視的更新）的新設定，選取&#x200B;**[!UICONTROL 儲存以供稍後使用]**。 您可以稍後重新造訪設定，並完成設定的實際建立。
+   * Select **[!UICONTROL 儲存以供稍後使用]**&#x200B;以儲存您想要儲存但不要建立成品的新的設定（例如資料檢視的更新）。 您可以稍後重新造訪設定，並完成設定的實際建立。
 
-   * 選取&#x200B;**[!UICONTROL 建立]**&#x200B;以建立新組態。
+   * Select **[!UICONTROL 建立]**&#x200B;以建立新設定。
 
-   * 選取&#x200B;**[!UICONTROL 儲存]**&#x200B;以儲存修改的組態。
+   * Select **[!UICONTROL 儲存]**&#x200B;以儲存修改的組態。
 
-   * 選取&#x200B;**[!UICONTROL 還原]**&#x200B;以還原組態，為組態重新產生新的混合資料集。
+   * Select **[!UICONTROL 還原]**&#x200B;以還原組態，為組態重新產生新的混合資料集。
 
-   * 選取&#x200B;**[!UICONTROL 結束]**&#x200B;以忽略組態的任何變更。
+   * Select **[!UICONTROL 結束]**&#x200B;以忽略對設定的任何變更。
 
 ## 混合規格
 
@@ -139,7 +139,7 @@ ht-degree: 17%
 >id="conversationinsights_blend_specification"
 >title="設定混合規格"
 >abstract="只有在完成此「對話洞察」設定、所有資料集都可用，且您擁有編輯連線的 Customer Journey Analytics 權限後，您才能編輯混合規格。"
->additional-url="https://experienceleague.adobe.com/zhHant/docs/analytics-platform/using/technotes/access-control" text="存取控制"
+>additional-url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/technotes/access-control" text="存取控制"
 
 
 >[!CONTEXTUALHELP]
@@ -155,7 +155,7 @@ ht-degree: 17%
 
 若要指定混合式交談：
 
-1. 選取&#x200B;**[!UICONTROL 設定混合規格]**。
+1. Select **[!UICONTROL 設定混合規格]**。
 
 1. 在&#x200B;**[!UICONTROL Blend規格]**&#x200B;對話方塊中，針對每個&#x200B;**[!UICONTROL 欄位名稱]**，檢閱建議的&#x200B;**[!UICONTROL 資料集獲勝者]**，並選擇性地選取不同的資料集。
 
@@ -173,7 +173,7 @@ ht-degree: 17%
 
    * 特定身分欄位沒有可用的&#x200B;**[!UICONTROL 資料集贏家]**&#x200B;選擇，例如&#x200B;**[!UICONTROL 交談ID]**&#x200B;或&#x200B;**[!UICONTROL 翻轉ID]**。
 
-1. 選取&#x200B;**[!UICONTROL 儲存]**&#x200B;以儲存規格。 選取&#x200B;**[!UICONTROL 取消]**&#x200B;以取消規格。
+1. Select **[!UICONTROL 儲存]**&#x200B;以儲存規格。 Select **[!UICONTROL 取消]**&#x200B;以取消規格。
 
 ## 資料檢視驗證
 
