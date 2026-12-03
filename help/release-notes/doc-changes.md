@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a46dfefa38e5c4d7f4daa51871b4de75bf5304e1
+source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
 workflow-type: tm+mt
-source-wordcount: '7516'
+source-wordcount: '7541'
 ht-degree: 91%
 ---
 
@@ -69,6 +69,8 @@ ht-degree: 91%
 
 | 功能 | 說明 |
 |---|---|
+| **2026年12月** | |
+| 每年每個連線的列護欄 | 以某些資料中心的較高限制，更新每年[&#128279;](/help/technotes/guardrails.md#data-transfer-limits)每個連線列的護欄。 |
 | **2026年11月** | |
 | 升級至Customer Journey Analytics時使用同事 | 更新[從Adobe Analytics升級至Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)，其中包含新Adobe CX Enterprise Coworker功能的連結，例如產生升級步驟及驗證您的資料。 |
 | 量度重複資料刪除範圍 | 移除[量度的重複資料刪除範圍設定為「人員](/help/data-views/component-settings/metric-deduplication.md)」時所套用的警告，該警告指出該量度是由完整的日曆月份所評估。 對於重複資料刪除範圍設定為「人員」的量度，重複資料刪除現在僅適用於選取的報表期間。 |
