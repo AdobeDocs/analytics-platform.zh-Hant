@@ -40,7 +40,7 @@ ht-degree: 0%
 1. Brand Visibility正在接收及偵測相關網站的記錄檔。 然後，您便可以在Experience Platform的Adobe Brand Visibility來源中選取網站。
 
 BYOCDN記錄轉送提供用於自動化代理程式流量分析的伺服器端CDN要求資料。 資料並不取決於瀏覽器中執行的JavaScript標籤。 必要的
-CDN記錄摘要可確保下游摘要資料集包含預期的品牌可見度代理流量資料。 如需詳細資訊，請參閱[BYOCDN記錄檔轉送參考](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)。
+CDN記錄摘要可確保下游摘要資料集包含預期的品牌可見度代理流量資料。 如需詳細資訊，請參閱[BYOCDN記錄檔轉送參考](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)。
 
 ### 必要資訊
 
@@ -309,7 +309,7 @@ Brand Visibility會使用CDN存取記錄檔來識別來自機器人和自動化�
 
 >[!MORELIKETHIS]
 >
->* [Adobe Brand Visibility來源聯結器](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/bv)
->* [將Adobe Brand Visibility連線至Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>* [Adobe Brand Visibility來源聯結器](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [將Adobe Brand Visibility連線至Experience Platform](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
 >
 
