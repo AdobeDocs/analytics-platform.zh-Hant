@@ -15,9 +15,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e3958dfbad19f5fdd78b2755817d21afad8f8e84
+source-git-commit: 44c643e04886e54c2b3c76133d9a0aee8afea923
 workflow-type: tm+mt
-source-wordcount: '2118'
+source-wordcount: '2154'
 ht-degree: 0%
 ---
 # 設定和設定傳入整合
@@ -126,15 +126,15 @@ Brand Visibility會使用CDN存取記錄檔來識別來自機器人和自動化�
 1. 在Experience Platform中，選取您要資料集的沙箱。 網站只能配置一次，因此請確認此沙箱是您想要的沙箱。
 1. 前往&#x200B;**[!UICONTROL 來源]**、**[!UICONTROL 目錄]**、Adobe應用程式。 在&#x200B;**[!UICONTROL Adobe Brand Visibility]**&#x200B;卡片上，第一次選取&#x200B;**[!UICONTROL 設定]**。 之後，卡片會顯示&#x200B;**[!UICONTROL 新增資料]**。
 
-   ![從來源選取品牌可見度](assets/aep-sources-select-bv.png)
+   ![來自來源的品牌可見度](assets/aep-sources-select-bv.png)
 
-1. 選取&#x200B;**[!UICONTROL 新增資料]**。
+1. Select **[!UICONTROL 新增資料]**。
 
    ![新增資料至品牌可見度來源](assets/aep-sources-bv-add-data.png)
 
-1. 在➊ **[!UICONTROL 選取資料]**&#x200B;步驟上：
+1. 在➊ **[!UICONTROL Select資料]**&#x200B;步驟上：
 
-   1. 從&#x200B;**[!UICONTROL 網站名稱]**&#x200B;資料表中選取網站。 將網站配置給資料流後，您將無法在該沙箱或任何其他沙箱中再次選取網站。
+   1. 從&#x200B;**[!UICONTROL 網站名稱]**&#x200B;資料表Select網站。 將網站配置給資料流後，您將無法在該沙箱或任何其他沙箱中再次選取網站。
 
       ![品牌可見度來源組態的步驟1](assets/bv-source-step-1.png)
 
@@ -182,7 +182,7 @@ Brand Visibility會使用CDN存取記錄檔來識別來自機器人和自動化�
 
    建立資料流後：
    1. 登入&#x200B;**[!UICONTROL Experience Platform]**。
-   1. 選取您建立資料流的沙箱。
+   1. Select您建立資料流的沙箱。
    1. 在&#x200B;**[!UICONTROL 資料集]**&#x200B;中找到您品牌可見度網站的資料集。
    1. 確認資料集已與預期的品牌可見度網站相關聯。
    1. 記錄&#x200B;**[!UICONTROL 資料集識別碼]**&#x200B;並連結&#x200B;**[!UICONTROL 結構描述]**。
@@ -210,7 +210,7 @@ Brand Visibility會使用CDN存取記錄檔來識別來自機器人和自動化�
    在資料整合為連線的一部分之後：
    1. 登入Customer Journey Analytics。
    1. [建立新的資料檢視或編輯與預期報告使用案例關聯的資料檢視](/help/data-views/create-dataview.md)。
-   1. 選取包含受管理品牌可見度資料集的連線。
+   1. Select包含受管理品牌可見度資料集的連線。
    1. 將必要的結構欄位新增為維度或量度。
    1. 包含計劃分析所需的欄位，例如：
       * **[!UICONTROL CDN機器人型別]**
@@ -307,3 +307,8 @@ Brand Visibility會使用CDN存取記錄檔來識別來自機器人和自動化�
 * 您已將資料集新增至預定的CJA連線。
 * 您已設定相關的CJA資料檢視元件。
 
+>[!MORELIKETHIS]
+>
+>* [Adobe Brand Visibility來源聯結器](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/connectors/adobe-applications/bv)
+>* [將Adobe Brand Visibility連線至Experience Platform](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/bv)
+>
