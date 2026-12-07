@@ -25,17 +25,23 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d9715c3da9893e1c47b702acb4daef5e666bedd7
+source-git-commit: d46b652e5cc3179fe9d76e67a7abe8e38bbe008d
 workflow-type: tm+mt
-source-wordcount: 1093
-ht-degree: 52%
-
+source-wordcount: '1297'
+ht-degree: 36%
 ---
-
 
 # Content Analytics 資料收集
 
-本文詳細說明 Content Analytics 如何進行資料收集
+本文詳細說明Content Analytics如何收集資料。
+
+>[!IMPORTANT]
+>
+>當您設定和實作Adobe Content Analytics並有效開始收集內容分析資料時，請確保您的設定不會將個人資料傳送到Content Analytics。
+>您也應確保不會透過Content Analytics收集、處理或儲存敏感的個人資料。
+>為確保收集的資訊適合Content Analytics並符合您組織的隱私權要求，請在啟用資料收集之前檢閱您的設定。
+>
+
 
 ## 定義
 
@@ -64,10 +70,27 @@ Content Analytics 程式庫會在以下情況下收集資料：
 * 頁面URL和資產URL設定於[Content Analytics Web擴充功能](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/tags/extensions/client/content-analytics/overview){target="_blank"} （包含標籤程式庫的一部分）。
 * 資產URL、資產位置或體驗位置未排除在[Content Analytics行動擴充功能](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/)中。
 
+### 體驗
+
+Content Analytics會根據頁面的URL來設定其公開版本。
+
+如果透過相關URL設定中的引數（例如查詢引數）實作個人化或動態內容，則擷取自該個人化或動態內容的不同體驗。
+
+系統不會擷取根據設定檔、Cookie或DOM變更的個人化或動態內容所產生的體驗。
+
+
+### 資產
+
+Assets的功能是根據檢視頁面時可在HTML中找到的資產URL。
+
+Assets的URL會顯示在頁面的HTML中，且會在每次造訪時尋找和計數。 因此，即使因個人化或動態內容而出現在某個頁面版本上，卻未出現在另一個頁面上的影像，仍會被看到、特徵化和計數。
+
+
+
 
 ## Content Analytics 事件
 
-本節詳細說明網頁Content Analytics事件的細節。 如需行動Content Analytics事件的詳細資訊，請參閱[體驗追蹤](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking/)。
+本節詳細說明網頁Content Analytics事件的細節。 如需行動Content Analytics事件的詳細資訊，請參閱[體驗追蹤](https://developer.adobe.com/client-sdks/solution/adobe-content-analytics/experience-tracking)。
 Content Analytics 事件包括：
 
 * 標準欄位
@@ -83,7 +106,7 @@ Content Analytics 事件會依以下序列收集：
 1. [錄製的檢視或按一下](#recorded-view-or-click)。
 1. 用於傳送Content Analytics事件[&#128279;](#trigger-to-send-a-content-analytics-event)的觸發器。
 
-Content Analytics 依此反映順序的方式確實收集資料，而不是將檢視或點按與其隨後的事件分開收集。 用這樣的方式收集 Content Analytics 資料也會減少所收集的資料量。
+Content Analytics會依此順序收集資料，而非分別收集檢視或點按，而非在該檢視或點按後立即收集事件。 這種收集Content Analytics資料的方法也會減少收集的資料量。
 
 ### 記錄的視圖或點按。
 
@@ -97,7 +120,7 @@ Content Analytics 依此反映順序的方式確實收集資料，而不是將�
 
 * 資產被檢視。
 * 資產尚未根據 Content Analytics 擴充功能設定而排除。
-* 直接按一下資產（連結）會前往另一個頁面。
+* 已點選資產。 若要記錄資產的目標URL，必須有資產上的連結，且系統會點按該連結。
 
 以下情況下會記錄體驗視圖：
 
@@ -124,7 +147,7 @@ Content Analytics 依此反映順序的方式確實收集資料，而不是將�
 
 >[!NOTE]
 >
->其他 Content Analytics 事件很可能會影響以工作階段或頁面中事件數量為基礎的任何跳出率定義。
+>其他Content Analytics事件會影響任何以工作階段或頁面中的事件數量為基礎的跳出率定義。
 >
 
 ## 身分識別
@@ -137,10 +160,10 @@ Content Analytics會透過下列方式處理Web Channel的身分識別：
 
 * ECID 會自動填入至 Content Analytics 結構描述的 `identityMap` 部分。
 * 如果您需要 `identityMap` 中其他身分識別值，則需在 Web SDK 擴充功能的 `onBeforeEventSend` 回呼中設定這些值。
-* 因為此結構描述為系統所擁有，故不支援欄位式拚接。 因此，您無法新增其他欄位至結構描述來支援欄位式拼接
+* 不支援欄位式拼接，因為結構描述是由系統管理。 若要支援欄位式拼接，您無法將另一個欄位新增到結構描述中。
 
 
-若要確保Content Analytics身分資料和Web SDK資料身分資料在欄位層級正確連結，請在事件傳送[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}回呼之前修改Web SDK 。
+若要確保Content Analytics身分資料和Web SDK身分資料在欄位層級正確連結，請在事件傳送[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/collection/js/commands/configure/onbeforeeventsend){target="_blank"}回呼之前修改Web SDK 。
 
 1. 導覽至包含 Adobe Experience Platform Web SDK 擴充功能和 Adobe Content Analytics 擴充功能的&#x200B;**[!UICONTROL 標記]**&#x200B;屬性。
 1. 選取「![插頭](/help/assets/icons/Plug.svg)**[!UICONTROL 擴充功能]**」。
