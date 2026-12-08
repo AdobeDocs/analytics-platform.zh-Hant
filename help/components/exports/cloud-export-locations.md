@@ -70,13 +70,13 @@ ht-degree: 21%
 
 1. 在Customer Journey Analytics中，選取&#x200B;[!UICONTROL **元件**] > [!UICONTROL **匯出**]。
 
-1. 選取&#x200B;[!UICONTROL **位置**]&#x200B;索引標籤，然後選取&#x200B;[!UICONTROL **新增位置**]。
+1. 在&#x200B;[!UICONTROL **位置**]&#x200B;索引標籤Select，然後選取&#x200B;[!UICONTROL **新增位置**]。
 
    ![已選取[位置]索引標籤的[匯出]視窗，醒目提示[新增位置]按鈕](assets/location-add.png)
 
    或
 
-   選取&#x200B;[!UICONTROL **位置帳戶**]&#x200B;索引標籤，在您要新增位置的現有帳戶上選取3點圖示，然後選取&#x200B;[!UICONTROL **新增位置**]。
+   在&#x200B;[!UICONTROL **位置帳戶**]&#x200B;索引標籤上Select，選取要新增位置的現有帳戶上的3點圖示，然後選取&#x200B;[!UICONTROL **新增位置**]。
 
    ![GCP帳戶和省略符號下拉式功能表，顯示選取的新增位置](assets/add-location-existing-account.png)
 
@@ -89,7 +89,7 @@ ht-degree: 21%
    | [!UICONTROL **名稱**] | 位置的名稱。 |
    | [!UICONTROL **說明**] | 提供位置的簡短說明，以協助將其與帳戶上的其他位置區分開來。 |
    | [!UICONTROL **讓位置可供您組織中的所有使用者使用**] | 啟用此選項可允許組織中的其他使用者使用該位置。 <p>共用位置時，請考量下列事項：</p><ul><li>您無法取消共用您共用的位置。</li><li>共用位置只能由位置擁有者編輯。</li><li>只有在與位置關聯的帳戶也共用時，才能共用位置。</li></ul> |
-   | [!UICONTROL **位置帳戶**] | 選取您要建立位置的帳戶。 如需有關如何建立帳戶的資訊，請參閱[設定雲端匯出帳戶](/help/components/exports/cloud-export-accounts.md)。 |
+   | [!UICONTROL **位置帳戶**] | 您要建立位置的帳戶Select 。 如需有關如何建立帳戶的資訊，請參閱[設定雲端匯出帳戶](/help/components/exports/cloud-export-accounts.md)。 |
 
 1. 在「[!UICONTROL **位置屬性**]」部分，指明您位置帳戶特定的帳戶類型資訊。
 
@@ -132,16 +132,16 @@ ht-degree: 21%
 
    1. 開啟[Microsoft Azure儲存總管](https://azure.microsoft.com/en-us/products/storage/storage-explorer/)。
 
-   1. 移至&#x200B;[!UICONTROL **儲存體帳戶**] > [!UICONTROL **（附加的容器）**] > [!UICONTROL **Blob容器**] > **[!UICONTROL cjaexport-_number_]**>*** your_container_name &#x200B;***。
+   1. 移至&#x200B;[!UICONTROL **儲存體帳戶**] > [!UICONTROL **（附加的容器）**] > [!UICONTROL **Blob容器**] > **[!UICONTROL cjaexport-_number_]**>*** your_container_name ***。
 
       >[!NOTE]
       >
-      >資料夾名稱&#x200B;**[!UICONTROL cjaexport-_number_]**&#x200B;是Azure Storage Explorer提供的預設名稱。 如果您只有與SAS URI關聯的單一連線（一般），則此資料夾的名稱將是&#x200B;**[!UICONTROL cjaexport-1]**。
+      >資料夾名稱&#x200B;**[!UICONTROL cjaexport-_number_]**是Azure Storage Explorer提供的預設名稱。 如果您只有與SAS URI關聯的單一連線（一般），則此資料夾的名稱將是&#x200B;**[!UICONTROL cjaexport-1]**。
 
 
       ![存取Azure儲存體總管中的檔案](assets/azure-storage-explorer-access.png)
 
-   1. 選取您要下載的匯出，然後選取&#x200B;[!UICONTROL **下載**]&#x200B;進行下載。
+   1. Select您要下載的匯出，然後選取要下載的&#x200B;[!UICONTROL **下載**]。
 
 ### Amazon S3 Role ARN
 
@@ -248,8 +248,8 @@ ht-degree: 21%
 
    | 欄位 | 函數 |
    |---------|----------|
-   | [!UICONTROL **資料庫**] | 指定的資料庫應為現有資料庫。 您建立的角色必須具備存取此資料庫的許可權。<p>這是與階段名稱關聯的資料庫。</p><p>您可以使用以下命令將此角色許可權授與Snowflake中的資料庫： `GRANT USAGE ON DATABASE <your_database> TO ROLE <your_role>;`</p> <p>如需詳細資訊，請參閱Snowflake檔案[&#128279;](https://docs.snowflake.com/en/sql-reference/commands-database)中的資料庫、結構描述和共用命令頁面。</p> |
-   | [!UICONTROL **結構描述**] | 指定的結構描述應該是現有的結構描述。 您建立的角色必須具備存取此綱要的許可權。<p>這是與階段名稱關聯的結構描述。</p><p>您可以使用以下命令將您建立的許可權授與Snowflake中的結構描述： `GRANT USAGE ON SCHEMA <your_database>.<your_schema> TO ROLE <your_role>;`</p><p>如需詳細資訊，請參閱Snowflake檔案[&#128279;](https://docs.snowflake.com/en/sql-reference/commands-database)中的資料庫、結構描述和共用命令頁面。</p> |
+   | [!UICONTROL **資料庫**] | 指定的資料庫應為現有資料庫。 您建立的角色必須具備存取此資料庫的許可權。<p>這是與階段名稱關聯的資料庫。</p><p>您可以使用以下命令將此角色許可權授與Snowflake中的資料庫： `GRANT USAGE ON DATABASE <your_database> TO ROLE <your_role>;`</p> <p>如需詳細資訊，請參閱Snowflake檔案](https://docs.snowflake.com/en/sql-reference/commands-database)中的[資料庫、結構描述和共用命令頁面。</p> |
+   | [!UICONTROL **結構描述**] | 指定的結構描述應該是現有的結構描述。 您建立的角色必須具備存取此綱要的許可權。<p>這是與階段名稱關聯的結構描述。</p><p>您可以使用以下命令將您建立的許可權授與Snowflake中的結構描述： `GRANT USAGE ON SCHEMA <your_database>.<your_schema> TO ROLE <your_role>;`</p><p>如需詳細資訊，請參閱Snowflake檔案](https://docs.snowflake.com/en/sql-reference/commands-database)中的[資料庫、結構描述和共用命令頁面。</p> |
    | [!UICONTROL **階段名稱**] | 在Snowflake中儲存資料檔案的內部階段名稱。<p>請確定您在帳戶中指定的角色具有此階段名稱的讀取和寫入許可權。 （由於您正在授與讀取和寫入存取權，建議您使用僅由Adobe使用的階段。）</p><p>您可以使用以下命令授予Snowflake中階段名稱的讀取和寫入許可權： `GRANT READ, WRITE ON STAGE <your_database>.<your_schema>.<your_stage_name> TO ROLE <your_role>;`</p> <p>如需有關授與許可權給角色的資訊，請參閱Snowflake檔案中的[授與許可權](https://docs.snowflake.com/en/sql-reference/sql/grant-privilege)。</p> <p>如需階段名稱的詳細資訊，請參閱Snowflake檔案中的[選擇本機檔案的內部階段頁面](https://docs.snowflake.com/en/user-guide/data-load-local-file-system-create-stage)。</p> |
    | [!UICONTROL **階段路徑**] | 資料檔在Snowflake中儲存位置的路徑。 <p>如需詳細資訊，請參閱Snowflake檔案中的[選擇本機檔案的內部階段頁面](https://docs.snowflake.com/en/user-guide/data-load-local-file-system-create-stage)。</p> |
    | [!UICONTROL **覆寫預設路徑或檔案名稱**] | 啟用此選項以覆寫為此位置所設定的預設路徑或檔案名稱。 此選項僅在您使用資料摘要的位置時，才可使用，它可決定資料摘要檔案的傳送位置。 如需詳細資訊，請參閱[建立資料摘要](/help/components/exports/cja-data-feeds/create-feed.md#create-and-configure-data-feed)。 |

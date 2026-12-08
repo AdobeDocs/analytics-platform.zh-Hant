@@ -205,7 +205,7 @@ ht-degree: 90%
 
 >[!BEGINSHADEBOX]
 
-如需示範影片，請參閱![VideoCheckout](/help/assets/icons/VideoCheckedOut.svg) [連線至資料來源](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"}。
+如需示範影片，請參閱![VideoCheckout](/help/assets/icons/VideoCheckedOut.svg) [連線至資料來源](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"}。
 
 >[!ENDSHADEBOX]
 
@@ -532,7 +532,7 @@ ht-degree: 90%
 |---|---|---|---|---|
 | **[!UICONTROL 事件]** | 代表及時事件的資料。 例如網站造訪、互動、交易、POS 資料、調查資料、廣告印象資料等。 該資料可能是典型的點按資料流資料，包含客戶 ID 或 Cookie ID 以及時間戳記。 若使用事件資料，您可以靈活地使用哪個ID作為人員ID。 | 設定為 [!UICONTROL Experience Platform] 中事件型結構描述之預設時間戳記欄位。 | 以具有&#x200B;*時間序列*&#x200B;行為之 XDM 類別為基礎的任何內建或自訂的結構描述。 例如 *XDM 體驗事件*&#x200B;或 *XDM 決策事件*。 | 您可以選擇想要包含的個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 Experience Platform中定義的每個資料集結構，都可以有各自專屬的一組一或多個已定義且與身分名稱空間相關聯的身分。 這些身分識別中的任何一個都可以用作個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 範例包括 Cookie ID、拼接後的 ID、使用者 ID、追蹤程式碼、帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} 等。 |
 | **[!UICONTROL 查詢]** | 您可以將資料集新增為所有資料集類型中欄位的查詢：輪廓、查詢和事件資料集 (後者一向受支援)。 這項附加功能擴展了 Customer Journey Analytics 的功能，以支援複雜的資料模型，包括 B2B。 此資料用於查詢事件、輪廓或查詢資料中的值或索引鍵。 您最多可以新增三個查詢層級。 例如，您可以上傳將事件資料中的數值 ID 對應至產品名稱的查找資料。 有關範例，請參閱「[B2B 範例](/help/use-cases/b2b/example.md)」。 <br/><br/>**附註**： <ul><li>[衍生欄位](/help/data-views/derived-fields/derived-fields.md)無法做為連線中查閱的相符索引鍵。</li><li>[客戶受管理的金鑰](/help/privacy/cmk.md)和[臨時資料集](#ad-hoc-dataset)不支援大型查詢。</li></ul> | 不適用 | 除 *XDM 個體輪廓*&#x200B;類別外，以具有&#x200B;*記錄*&#x200B;行為的 XDM 類別為基礎的任何內建或自訂的結構描述。 | 不適用 |
-| **[!UICONTROL 輪廓]** | [!UICONTROL 事件]資料中，套用至您帳戶、人員、使用者或客戶的資料。 例如，您可上傳有關客戶的 CRM 資料。 | 不適用 | 以 *XDM 個體輪廓*&#x200B;類別為基礎的任何內建或自訂的結構描述。 | 您可以選擇想要包含的個人 ID / 帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 [!DNL Experience Platform] 中定義的每個資料集，除了摘要資料集以外，皆各自擁有一組已定義的一個或多個個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 例如 Cookie ID、拼接後的 ID、使用者 ID、追蹤程式碼、帳戶 ID 等。<br>![個人 ID &#x200B;](assets/person-id.png)**請注意**：如果您建立的連線包含具有不同 ID 的資料集，報告會反映出這一點。 若要合併資料集，您需要使用相同的個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 |
+| **[!UICONTROL 輪廓]** | [!UICONTROL 事件]資料中，套用至您帳戶、人員、使用者或客戶的資料。 例如，您可上傳有關客戶的 CRM 資料。 | 不適用 | 以 *XDM 個體輪廓*&#x200B;類別為基礎的任何內建或自訂的結構描述。 | 您可以選擇想要包含的個人 ID / 帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 [!DNL Experience Platform] 中定義的每個資料集，除了摘要資料集以外，皆各自擁有一組已定義的一個或多個個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 例如 Cookie ID、拼接後的 ID、使用者 ID、追蹤程式碼、帳戶 ID 等。<br>![個人 ID ](assets/person-id.png)**請注意**：如果您建立的連線包含具有不同 ID 的資料集，報告會反映出這一點。 若要合併資料集，您需要使用相同的個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 |
 | **摘要** | 與個人 ID 無關聯的時間序列資料。 摘要資料代表不同彙總等級的彙總資料，例如行銷活動。 您可以在 Customer Journey Analytics 中使用此資料來支援各種使用案例。 如需詳細資訊，請參閱[摘要資料](/help/data-views/summary-data.md)。 | 自動設定為 Experience Platform 中事件型摘要量度結構描述之預設時間戳記欄位。 僅支援每小時或每日顆粒度。 | 以 *XDM 摘要量度*&#x200B;類別為基礎的任何內建或自訂的結構描述。 | 不適用 |
 
 或者，上面列出的資料集類型可以基於臨時或關聯式結構描述，而非一般 XDM 型結構描述。
@@ -560,7 +560,7 @@ ht-degree: 90%
 
    | 欄 | 說明 |
    |---|---|
-   | **[!UICONTROL 資料集]** | 資料集的名稱。 選取名稱即可將您導向 Experience Platform 中的資料集。 選取![資訊大綱](/help/assets/icons/InfoOutline.svg)以顯示包含資料集詳細資訊的快顯視窗。 您可以選取「**[!UICONTROL 在 Platform 中編輯]**」，以直接在 Experience Platform 編輯資料集。 |
+   | **[!UICONTROL 資料集]** | 資料集的名稱。 選取名稱即可將您導向 Experience Platform 中的資料集。 Select ![InfoOutline](/help/assets/icons/InfoOutline.svg)以顯示包含資料集詳細資訊的快顯視窗。 您可以選取「**[!UICONTROL 在 Platform 中編輯]**」，以直接在 Experience Platform 編輯資料集。 |
    | **[!UICONTROL 資料集類型]** | 資料集類型：[事件](#event-dataset)、[輪廓](#profile-dataset)、[查詢](#lookup-dataset)、[摘要](#summary-dataset)、[臨時](#ad-hoc-dataset)或[關聯式](#relational-dataset)。 |
    | **[!UICONTROL 記錄數量]** | Experience Platform 中資料集的上個月記錄總數。 |
    | **[!UICONTROL 結構描述]** | 資料集的結構描述。 選取名稱，將您導向 Experience Platform 中的結構描述。 |
@@ -593,11 +593,11 @@ ht-degree: 90%
    * 若要顯示資料表中每個資料行的名稱空間，請啟用&#x200B;**[!UICONTROL 顯示資料行名稱空間]**。
    * 若要搜尋範例資料，請使用![搜尋](/help/assets/icons/Search.svg)。
    * 若要設定要顯示哪些欄，請選取![欄設定](/help/assets/icons/ColumnSetting.svg)。 <br/>在&#x200B;**[!UICONTROL 自訂資料表]**&#x200B;對話方塊中：
-     1. 選取要在表格中顯示的欄。
-     1. 選取&#x200B;**[!UICONTROL 套用]**&#x200B;以套用選取專案，或選取&#x200B;**[!UICONTROL 取消]**&#x200B;以取消選取專案。
+     1. Select您要顯示在表格中的欄。
+     1. Select **[!UICONTROL 套用]**&#x200B;以套用選取專案，或&#x200B;**[!UICONTROL 取消]**&#x200B;以取消選取專案。
    * 若要顯示包含陣列或物件資料的資料行資料，請選取&#x200B;**[!UICONTROL 值]**。
 
-   **[!UICONTROL 資料集資訊]**&#x200B;窗格會顯示資料集的詳細資料。 選取&#x200B;**[!UICONTROL 結構描述]**&#x200B;或&#x200B;**[!UICONTROL 資料集]**&#x200B;的值，在新的瀏覽器標籤中開啟Experience Platform的相關介面。
+   **[!UICONTROL 資料集資訊]**&#x200B;窗格會顯示資料集的詳細資料。 將&#x200B;**[!UICONTROL 結構描述]**&#x200B;或&#x200B;**[!UICONTROL 資料集]**&#x200B;的值Select，以便在新的瀏覽器分頁中開啟Experience Platform中的相關介面。
 
    * 若要從連線移除資料集，請選取![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL 移除]**。
    * 若要後退一步，請選取&#x200B;**[!UICONTROL 後退]**。
@@ -656,11 +656,11 @@ ht-degree: 90%
 
 #### 針對以人員為基礎的連線
 
-1. 選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯連線]**。
-1. 針對您要編輯的資料集表格中所列的資料集，選取![更多](/help/assets/icons/More.svg)。
+1. Select ![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯連線]**。
+1. Select ![更多](/help/assets/icons/More.svg) （針對您要編輯的資料集表格中所列的資料集）。
 1. 選取「![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯資料集]**」。
 
-1. 在❶ **[!UICONTROL 資料集設定]**&#x200B;中，在&#x200B;**[!UICONTROL 編輯資料集： _資料集名稱_]**&#x200B;對話方塊中設定[資料集設定](#dataset-settings)。
+1. 在❶ **[!UICONTROL 資料集設定]**&#x200B;中，在&#x200B;**[!UICONTROL 編輯資料集： _資料集名稱_]**對話方塊中設定[資料集設定](#dataset-settings)。
 
    ![編輯資料集](assets/edit-dataset-b2c.png)
 
@@ -685,11 +685,11 @@ ht-degree: 90%
    * 若要顯示資料表中每個資料行的名稱空間，請啟用&#x200B;**[!UICONTROL 顯示資料行名稱空間]**。
    * 若要搜尋範例資料，請使用![搜尋](/help/assets/icons/Search.svg)。
    * 若要設定要顯示哪些欄，請選取![欄設定](/help/assets/icons/ColumnSetting.svg)。 <br/>在&#x200B;**[!UICONTROL 自訂資料表]**&#x200B;對話方塊中：
-     1. 選取要在表格中顯示的欄。
-     1. 選取&#x200B;**[!UICONTROL 套用]**&#x200B;以套用選取專案，或選取&#x200B;**[!UICONTROL 取消]**&#x200B;以取消選取專案。
+     1. Select您要顯示在表格中的欄。
+     1. Select **[!UICONTROL 套用]**&#x200B;以套用選取專案，或&#x200B;**[!UICONTROL 取消]**&#x200B;以取消選取專案。
    * 若要顯示包含陣列或物件資料的資料行資料，請選取&#x200B;**[!UICONTROL 值]**。
 
-   **[!UICONTROL 資料集資訊]**&#x200B;窗格會顯示資料集的詳細資料。 選取&#x200B;**[!UICONTROL 結構描述]**&#x200B;或&#x200B;**[!UICONTROL 資料集]**&#x200B;的值，在新的瀏覽器標籤中開啟Experience Platform的相關介面。
+   **[!UICONTROL 資料集資訊]**&#x200B;窗格會顯示資料集的詳細資料。 將&#x200B;**[!UICONTROL 結構描述]**&#x200B;或&#x200B;**[!UICONTROL 資料集]**&#x200B;的值Select，以便在新的瀏覽器分頁中開啟Experience Platform中的相關介面。
 
    * 若要從連線移除資料集，請選取![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL 移除]**。
    * 若要後退一步，請選取&#x200B;**[!UICONTROL 後退]**。
@@ -700,8 +700,8 @@ ht-degree: 90%
 
 #### 用於以帳戶為基礎的連線
 
-1. 選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯連線]**。
-1. 針對您要編輯的資料集表格中所列的資料集，選取![更多](/help/assets/icons/More.svg)。
+1. Select ![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯連線]**。
+1. Select ![更多](/help/assets/icons/More.svg) （針對您要編輯的資料集表格中所列的資料集）。
 1. 選取「![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯資料集]**」。
 
 1. 在「**[!UICONTROL 編輯資料集：_資料集名稱_]**」對話框中設定[資料集設定](#dataset-settings)。
@@ -777,7 +777,7 @@ ht-degree: 90%
 
 | 設定 | 說明 |
 | --- | --- |
-| **[!UICONTROL 全域帳戶 ID]** | 在您將全域帳戶做為容器新增至連線後適用。<br/>從Experience Platform資料集結構描述中定義的可用非身分或非個人身分欄位中，選取全域帳戶ID （帳戶的唯一識別碼）。 當人員至帳戶資料集中沒有相關的帳戶 ID 資訊時，包含的值就會在列層級用作唯一的帳戶識別碼。  <p>如果記錄不包含您選取做為事件資料集帳戶 ID 之身分識別的值，則會略過記錄。 |
+| **[!UICONTROL 全域帳戶 ID]** | 在您將全域帳戶做為容器新增至連線後適用。<br/>從Experience Platform資料集結構描述中定義的可用非身分或非個人身分欄位，Select為全域帳戶ID （帳戶的唯一識別碼）。 當人員至帳戶資料集中沒有相關的帳戶 ID 資訊時，包含的值就會在列層級用作唯一的帳戶識別碼。  <p>如果記錄不包含您選取做為事件資料集帳戶 ID 之身分識別的值，則會略過記錄。 |
 | **[!UICONTROL 帳戶 ID]** | 從 Experience Platform 資料集結構描述中已定義之可用身分識別當中，選取一個帳戶 ID (帳戶的唯一識別碼)。 當您未將全域帳戶做為容器新增至連線時適用。 |
 | **[!UICONTROL 機會 ID]** | 從 Experience Platform 的資料集結構描述中已定義的可用身分識別當中，選取機會 ID (機會的唯一識別碼)。 |
 | **[!UICONTROL 購買群組 ID]** | 從 Experience Platform 資料集結構描述中已定義的可用身分識別當中，選取一個購買群組 ID (購買群組的唯一識別碼)。 |
@@ -1017,5 +1017,5 @@ Customer Journey Analytics 支援以「身分識別圖」作為個人 ID。 「�
 >[!MORELIKETHIS]
 >
 >* [資料攝取概觀](/help/data-ingestion/data-ingestion.md)
->* 部落格：[如何在 Adobe Customer Journey Analytics 中善用事件、查詢和輪廓資料集](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?lang=zh_tw)
+>* 部落格：[如何在 Adobe Customer Journey Analytics 中善用事件、查詢和輪廓資料集](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699)
 

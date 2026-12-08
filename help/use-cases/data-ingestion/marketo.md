@@ -107,19 +107,19 @@ Marketo資料本身不包含ECID，但ECID欄位可以新增為與`munchkin.js`�
 1. 定義狹窄的資料範圍，以匯入有限但可表示的資料量。
 1. 透過Workspace中資料檢視和報告的設定驗證彙整。 如需詳細資訊，請參閱下列步驟。
 
-若要提供更穩定的資料擷取和身分管理行為，請參閱Experience Platform檔案中的[將ECID對應從Person資料集移轉至Activity資料集](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"}。
+若要提供更穩定的資料擷取和身分管理行為，請參閱Experience Platform檔案中的[將ECID對應從Person資料集移轉至Activity資料集](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"}。
 
 +++
 
 +++將Marketo來源資料欄位對應至其XDM目標
 
-將[人員](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo)和[活動](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo)物件對應至它們各自的 XDM 結構描述目標欄位。
+將[人員](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo)和[活動](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/mapping/marketo)物件對應至它們各自的 XDM 結構描述目標欄位。
 
 +++
 
 +++將Marketo資料擷取至Adobe Experience Platform
 
-使用[Marketo Engage聯結器](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo)將資料從Marketo帶到Experience Platform，並使用Experience Platform應用程式保持這些資料在最新狀態。
+使用[Marketo Engage聯結器](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/adobe-applications/marketo/marketo)將資料從Marketo帶到Experience Platform，並使用Experience Platform應用程式保持這些資料在最新狀態。
 
 +++
 
