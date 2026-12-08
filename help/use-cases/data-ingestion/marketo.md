@@ -47,31 +47,31 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 9d4f64103cb8a270fd34e2ff4b55806b83fb3215
 workflow-type: tm+mt
-source-wordcount: '1476'
-ht-degree: 9%
+source-wordcount: '1497'
+ht-degree: 7%
 ---
 # 報告Marketo Engage資料
 
-您可以善用Experience Platform中可用的Marketo Engage資料集，為B2B行銷人員提供有價值的分析和報告解決方案。 然後在Customer Journey Analytics中報告這些資料集。
+若要為B2B行銷人員提供有價值的分析和報告解決方案，請善用Experience Platform中可用的Marketo Engage資料集。 然後在Customer Journey Analytics中報告這些資料集。
 
 請注意：
 
 * Marketo Engage報告最適合直接在Marketo中測量及最佳化行銷方案，並且快速、規範化且對行銷人員友好。
-* Customer Journey Analytics為橫跨多個管道、產品和業務部門的客戶歷程提供更廣泛且可自訂的分析解決方案，包括但不限於使用Marketo資料。
+* Customer Journey Analytics為橫跨多個管道、產品和業務部門的客戶歷程提供更廣泛且可自訂的分析解決方案，包括但不限於於Marketo資料。
 
 如需詳細資訊，請參閱[報表比較](#reporting-comparison)。
 
 >[!NOTE]
 >
->若想從Marketo Engage資料中獲得更多價值，您不妨考慮[Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md)。 您可以將Marketo Engage資料集與帳戶和查詢資料集結合使用。 以及報告Customer Journey Analytics B2B edition中的帳戶和機會層級。
+>考慮[Customer Journey Analytics B2B edition](/help/getting-started/cja-b2b-edition.md)，以從Marketo Engage資料中獲得更多價值。 您可以將Marketo Engage資料集與帳戶和查詢資料集結合使用。 以及報告Customer Journey Analytics B2B edition中的帳戶和機會層級。
 >
 
 
 若要在Customer Journey Analytics中報告Marketo Engage資料，請遵循下列步驟：
 
-+++選取ID策略
++++Select ID策略
 
 如果您想要將Marketo活動資料擷取至Customer Journey Analytics，您必須選取適當的ID策略，以確保可將Marketo資料連結至Customer Journey Analytics資料。
 
@@ -89,23 +89,25 @@ Marketo資料本身不包含ECID，但ECID欄位可以新增為與`munchkin.js`�
 
 圖表式拚接有助於以下方面：
 
-* 保留網頁事件上的永久ID。
+* 在網頁事件上保留永久ID。
 * 儘可能使用身分圖表來解析已知的身分（如電子郵件）。
 * 如果不存在確定性比對，圖表式拚接會回覆為永久ID，而非捨棄事件。
 
 圖表式拚接是連結Marketo和Customer Journey Analytics資料的可行解決方案，原因如下：
 
 * Web事件資料在每一列都有永續性ID （例如ECID）。
-* Marketo資料中的Munckin ID、ECID和電子郵件都是可靠的ID。
+* Marketo資料中的Munchkin ID、ECID和電子郵件都是可靠的ID。
 * 圖表式拚接會決定性地將ECID橋接至Munchkin ID、電子郵件或Marketo資料中可用的任何其他識別碼。
 * 圖表式拚接使用明確設定的身分圖表連結規則和名稱空間。
 
-若要驗證此ID策略，您應該執行受控的圖表式銜接試驗。
+若要驗證此ID策略，請執行受控的圖表式銜接試驗。
 
-1. 在Marketo中新增ECID作為自訂欄位，並將自訂欄位新增到munckin.js使用者端JavaScript程式碼，以進行Marketo Engage資料收集。
+1. 在Marketo中新增ECID作為自訂欄位，並將自訂欄位新增到munchkin.js使用者端JavaScript程式碼，以進行Marketo Engage資料收集。
 1. 設定暫時的Customer Journey連線，其中至少包含Marketo資料集和Web事件資料集。
-1. 定義狹窄的資料範圍，以帶入有限且可呈現的資料量。
+1. 定義狹窄的資料範圍，以匯入有限但可表示的資料量。
 1. 透過Workspace中資料檢視和報告的設定驗證彙整。 如需詳細資訊，請參閱下列步驟。
+
+若要提供更穩定的資料擷取和身分管理行為，請參閱Experience Platform檔案中的[將ECID對應從Person資料集移轉至Activity資料集](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/connectors/adobe-applications/marketo/migration){target="_blank"}。
 
 +++
 
@@ -130,13 +132,13 @@ Marketo資料本身不包含ECID，但ECID欄位可以新增為與`munchkin.js`�
 
 +++建立一或多個資料檢視
 
-[資料檢視](/help/data-views/data-views.md)是特定於 Customer Journey Analytics 的容器，可讓您決定如何詮釋來自連線的資料。 它會指定 Analysis Workspace 中可用的所有維度和量度 (在此案例中則是 Marketo 特定的量度和維度)。 它也會指定這些維度和量度從哪些欄取得資料。 資料檢視是為了在 Analysis Workspace 中報告資料而定義的。
+[資料檢視](/help/data-views/data-views.md)是特定於 Customer Journey Analytics 的容器，可讓您決定如何詮釋來自連線的資料。 它會指定Analysis Workspace中可用的所有維度和量度，包括Marketo專用的量度和維度。 它也會指定這些維度和量度從哪些欄取得資料。 資料檢視是為了在Analysis Workspace中報告資料而定義的。
 
 +++ 
 
 +++Analysis Workspace中的報表
 
-您可能會探索的一個使用案例是：您在2020年4月至6月期間潛在客戶瀏覽了多少網頁？
+一個要探索的使用案例是：您在2020年4月至6月期間有多少潛在客戶的網頁造訪？
 
 1. 請開啟 [Analytics Workspace](/help/analysis-workspace/home.md) 並建立新專案。
 擁有B2B/B2P CDP的客戶可以在Customer Journey Analytics中進行B2C樣式的分析。 尚未提供 B2B 物件。
@@ -153,7 +155,7 @@ Marketo資料本身不包含ECID，但ECID欄位可以新增為與`munchkin.js`�
 
    ![顯示事件和workEmail.Address及網頁檢視的自由格式表格。](../assets/marketo-freeform2.png)
 
-Customer Journey Analytics中的Marketo Engage資料可能會與Marketo Engage報表中的內容不同。
+Customer Journey Analytics中的Marketo Engage資料可能與Marketo Engage中的報表不同。
 
 +++
 
@@ -180,7 +182,7 @@ Customer Journey Analytics是以Adobe Experience Platform為建置基礎的進�
 * 跨多個管道和接觸點的進階客戶歷程對應。
 * 複雜的分段及混合線上和離線資料。
 * 用於執行層級和營運報告的自訂KPI儀表板。
-* 整體歸因模型（不僅限於數位或電子郵件）。
+* 歸因模型（超出數位或電子郵件）。
 
 
 ### Marketo Engage
@@ -190,7 +192,7 @@ Marketo Engage提供應用程式內報告，著重於行銷自動化KPI、方案
 #### 主要功能
 
 * **原生行銷分析**：電子郵件、登陸頁面、行銷活動、銷售機會、商機、管道和收入歸因的標準報表（首次接觸、上次接觸、多重接觸）。
-* **進階BI分析（附加元件）**：拖放、按一下自訂Report Builder，以分析程式/帳戶/潛在客戶資料（請參閱最近的進階BI分析概觀）。
+* **進階BI Analytics （附加元件）**：拖放、按一下自訂Report Builder，以分析程式/帳戶/潛在客戶資料（請參閱最近的進階BI Analytics概觀）。
 * **預先建立儀表板**：針對行銷活動績效、管道效益、管道/收入貢獻。
 * **方案和管道分析**： Marketo管理的歷程專屬歸因和ROI。
 * **以行銷為中心**：著重於需要透明化funnel的行銷使用者：電子郵件統計資料、表單、智慧行銷活動以及收入影響。
