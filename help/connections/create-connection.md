@@ -560,7 +560,7 @@ ht-degree: 90%
 
    | 欄 | 說明 |
    |---|---|
-   | **[!UICONTROL 資料集]** | 資料集的名稱。 選取名稱即可將您導向 Experience Platform 中的資料集。 選取![資訊大綱](/help/assets/icons/InfoOutline.svg)以顯示包含資料集詳細資訊的快顯視窗。 您可以選取「**[!UICONTROL 在 Platform 中編輯]**」，以直接在 Experience Platform 編輯資料集。 |
+   | **[!UICONTROL 資料集]** | 資料集的名稱。 選取名稱即可將您導向 Experience Platform 中的資料集。 Select ![InfoOutline](/help/assets/icons/InfoOutline.svg)以顯示包含資料集詳細資訊的快顯視窗。 您可以選取「**[!UICONTROL 在 Platform 中編輯]**」，以直接在 Experience Platform 編輯資料集。 |
    | **[!UICONTROL 資料集類型]** | 資料集類型：[事件](#event-dataset)、[輪廓](#profile-dataset)、[查詢](#lookup-dataset)、[摘要](#summary-dataset)、[臨時](#ad-hoc-dataset)或[關聯式](#relational-dataset)。 |
    | **[!UICONTROL 記錄數量]** | Experience Platform 中資料集的上個月記錄總數。 |
    | **[!UICONTROL 結構描述]** | 資料集的結構描述。 選取名稱，將您導向 Experience Platform 中的結構描述。 |
@@ -593,11 +593,11 @@ ht-degree: 90%
    * 若要顯示資料表中每個資料行的名稱空間，請啟用&#x200B;**[!UICONTROL 顯示資料行名稱空間]**。
    * 若要搜尋範例資料，請使用![搜尋](/help/assets/icons/Search.svg)。
    * 若要設定要顯示哪些欄，請選取![欄設定](/help/assets/icons/ColumnSetting.svg)。 <br/>在&#x200B;**[!UICONTROL 自訂資料表]**&#x200B;對話方塊中：
-     1. 選取要在表格中顯示的欄。
-     1. 選取&#x200B;**[!UICONTROL 套用]**&#x200B;以套用選取專案，或選取&#x200B;**[!UICONTROL 取消]**&#x200B;以取消選取專案。
+     1. Select您要顯示在表格中的欄。
+     1. Select **[!UICONTROL 套用]**&#x200B;以套用選取專案，或&#x200B;**[!UICONTROL 取消]**&#x200B;以取消選取專案。
    * 若要顯示包含陣列或物件資料的資料行資料，請選取&#x200B;**[!UICONTROL 值]**。
 
-   **[!UICONTROL 資料集資訊]**&#x200B;窗格會顯示資料集的詳細資料。 選取&#x200B;**[!UICONTROL 結構描述]**&#x200B;或&#x200B;**[!UICONTROL 資料集]**&#x200B;的值，在新的瀏覽器標籤中開啟Experience Platform的相關介面。
+   **[!UICONTROL 資料集資訊]**&#x200B;窗格會顯示資料集的詳細資料。 將&#x200B;**[!UICONTROL 結構描述]**&#x200B;或&#x200B;**[!UICONTROL 資料集]**&#x200B;的值Select，以便在新的瀏覽器分頁中開啟Experience Platform中的相關介面。
 
    * 若要從連線移除資料集，請選取![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL 移除]**。
    * 若要後退一步，請選取&#x200B;**[!UICONTROL 後退]**。
@@ -656,8 +656,8 @@ ht-degree: 90%
 
 #### 針對以人員為基礎的連線
 
-1. 選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯連線]**。
-1. 針對您要編輯的資料集表格中所列的資料集，選取![更多](/help/assets/icons/More.svg)。
+1. Select ![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯連線]**。
+1. Select ![更多](/help/assets/icons/More.svg) （針對您要編輯的資料集表格中所列的資料集）。
 1. 選取「![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯資料集]**」。
 
 1. 在❶ **[!UICONTROL 資料集設定]**&#x200B;中，在&#x200B;**[!UICONTROL 編輯資料集： _資料集名稱_]**&#x200B;對話方塊中設定[資料集設定](#dataset-settings)。
@@ -685,11 +685,11 @@ ht-degree: 90%
    * 若要顯示資料表中每個資料行的名稱空間，請啟用&#x200B;**[!UICONTROL 顯示資料行名稱空間]**。
    * 若要搜尋範例資料，請使用![搜尋](/help/assets/icons/Search.svg)。
    * 若要設定要顯示哪些欄，請選取![欄設定](/help/assets/icons/ColumnSetting.svg)。 <br/>在&#x200B;**[!UICONTROL 自訂資料表]**&#x200B;對話方塊中：
-     1. 選取要在表格中顯示的欄。
-     1. 選取&#x200B;**[!UICONTROL 套用]**&#x200B;以套用選取專案，或選取&#x200B;**[!UICONTROL 取消]**&#x200B;以取消選取專案。
+     1. Select您要顯示在表格中的欄。
+     1. Select **[!UICONTROL 套用]**&#x200B;以套用選取專案，或&#x200B;**[!UICONTROL 取消]**&#x200B;以取消選取專案。
    * 若要顯示包含陣列或物件資料的資料行資料，請選取&#x200B;**[!UICONTROL 值]**。
 
-   **[!UICONTROL 資料集資訊]**&#x200B;窗格會顯示資料集的詳細資料。 選取&#x200B;**[!UICONTROL 結構描述]**&#x200B;或&#x200B;**[!UICONTROL 資料集]**&#x200B;的值，在新的瀏覽器標籤中開啟Experience Platform的相關介面。
+   **[!UICONTROL 資料集資訊]**&#x200B;窗格會顯示資料集的詳細資料。 將&#x200B;**[!UICONTROL 結構描述]**&#x200B;或&#x200B;**[!UICONTROL 資料集]**&#x200B;的值Select，以便在新的瀏覽器分頁中開啟Experience Platform中的相關介面。
 
    * 若要從連線移除資料集，請選取![RemoveCircle](/help/assets/icons/RemoveCircle.svg) **[!UICONTROL 移除]**。
    * 若要後退一步，請選取&#x200B;**[!UICONTROL 後退]**。
@@ -700,8 +700,8 @@ ht-degree: 90%
 
 #### 用於以帳戶為基礎的連線
 
-1. 選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯連線]**。
-1. 針對您要編輯的資料集表格中所列的資料集，選取![更多](/help/assets/icons/More.svg)。
+1. Select ![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯連線]**。
+1. Select ![更多](/help/assets/icons/More.svg) （針對您要編輯的資料集表格中所列的資料集）。
 1. 選取「![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯資料集]**」。
 
 1. 在「**[!UICONTROL 編輯資料集：_資料集名稱_]**」對話框中設定[資料集設定](#dataset-settings)。
@@ -777,7 +777,7 @@ ht-degree: 90%
 
 | 設定 | 說明 |
 | --- | --- |
-| **[!UICONTROL 全域帳戶 ID]** | 在您將全域帳戶做為容器新增至連線後適用。<br/>從Experience Platform資料集結構描述中定義的可用非身分或非個人身分欄位中，選取全域帳戶ID （帳戶的唯一識別碼）。 當人員至帳戶資料集中沒有相關的帳戶 ID 資訊時，包含的值就會在列層級用作唯一的帳戶識別碼。  <p>如果記錄不包含您選取做為事件資料集帳戶 ID 之身分識別的值，則會略過記錄。 |
+| **[!UICONTROL 全域帳戶 ID]** | 在您將全域帳戶做為容器新增至連線後適用。<br/>從Experience Platform資料集結構描述中定義的可用非身分或非個人身分欄位，Select為全域帳戶ID （帳戶的唯一識別碼）。 當人員至帳戶資料集中沒有相關的帳戶 ID 資訊時，包含的值就會在列層級用作唯一的帳戶識別碼。  <p>如果記錄不包含您選取做為事件資料集帳戶 ID 之身分識別的值，則會略過記錄。 |
 | **[!UICONTROL 帳戶 ID]** | 從 Experience Platform 資料集結構描述中已定義之可用身分識別當中，選取一個帳戶 ID (帳戶的唯一識別碼)。 當您未將全域帳戶做為容器新增至連線時適用。 |
 | **[!UICONTROL 機會 ID]** | 從 Experience Platform 的資料集結構描述中已定義的可用身分識別當中，選取機會 ID (機會的唯一識別碼)。 |
 | **[!UICONTROL 購買群組 ID]** | 從 Experience Platform 資料集結構描述中已定義的可用身分識別當中，選取一個購買群組 ID (購買群組的唯一識別碼)。 |

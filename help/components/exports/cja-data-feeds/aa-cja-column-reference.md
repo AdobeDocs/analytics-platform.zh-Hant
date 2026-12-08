@@ -443,7 +443,7 @@ EF ID，用於Adobe Advertising整合。
 
 1. 使用`event.tsv`查詢將每個數值對應至其量度名稱。
 1. 使用您的解決方案設計檔案，將每個Analytics事件名稱對應到Customer Journey Analytics中對應的量度名稱。
-1. 在資料檢視UI中選取對應的元件，並記下其元件ID。 如果元件ID太笨重，您可以填入資料摘要別名ID欄位，然後改用。
+1. Select資料檢視UI中的對應元件，並記下其元件ID。 如果元件ID太笨重，您可以填入資料摘要別名ID欄位，然後改用。
 1. 對您的組織使用的每個量度重複此步驟。
 
 {{cja-df-post}}
@@ -483,7 +483,7 @@ Customer Journey Analytics不會遵循開箱即用的「排除點選」。 但�
 1. 確保將標示已排除點選的XDM欄位納入為元件（維度或量度，視您設定此標幟的方式而定）。 在報表中選取[隱藏元件](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-dataviews/component-settings/overview)可能有利於此欄位。
 1. 在[資料檢視設定](/help/data-views/session-settings.md)中，選取&#x200B;**[!UICONTROL 新增區段]**&#x200B;下拉式功能表，然後選取&#x200B;**[!UICONTROL 建立區段]**。
 1. 建立區段，排除排除有排除點選元件存在的所有事件，或包含您要排除的值。
-1. 在區段和資料檢視上選取&#x200B;**[!UICONTROL 儲存]**。
+1. Select **[!UICONTROL 在區段和資料檢視上儲存]**。
 
 Customer Journey Analytics報表中現在不存在已排除的點選，但資料摘要匯出中仍可使用此點選。
 

@@ -70,13 +70,13 @@ ht-degree: 21%
 
 1. 在Customer Journey Analytics中，選取&#x200B;[!UICONTROL **元件**] > [!UICONTROL **匯出**]。
 
-1. 選取&#x200B;[!UICONTROL **位置**]&#x200B;索引標籤，然後選取&#x200B;[!UICONTROL **新增位置**]。
+1. 在&#x200B;[!UICONTROL **位置**]&#x200B;索引標籤Select，然後選取&#x200B;[!UICONTROL **新增位置**]。
 
    ![已選取[位置]索引標籤的[匯出]視窗，醒目提示[新增位置]按鈕](assets/location-add.png)
 
    或
 
-   選取&#x200B;[!UICONTROL **位置帳戶**]&#x200B;索引標籤，在您要新增位置的現有帳戶上選取3點圖示，然後選取&#x200B;[!UICONTROL **新增位置**]。
+   在&#x200B;[!UICONTROL **位置帳戶**]&#x200B;索引標籤上Select，選取要新增位置的現有帳戶上的3點圖示，然後選取&#x200B;[!UICONTROL **新增位置**]。
 
    ![GCP帳戶和省略符號下拉式功能表，顯示選取的新增位置](assets/add-location-existing-account.png)
 
@@ -89,7 +89,7 @@ ht-degree: 21%
    | [!UICONTROL **名稱**] | 位置的名稱。 |
    | [!UICONTROL **說明**] | 提供位置的簡短說明，以協助將其與帳戶上的其他位置區分開來。 |
    | [!UICONTROL **讓位置可供您組織中的所有使用者使用**] | 啟用此選項可允許組織中的其他使用者使用該位置。 <p>共用位置時，請考量下列事項：</p><ul><li>您無法取消共用您共用的位置。</li><li>共用位置只能由位置擁有者編輯。</li><li>只有在與位置關聯的帳戶也共用時，才能共用位置。</li></ul> |
-   | [!UICONTROL **位置帳戶**] | 選取您要建立位置的帳戶。 如需有關如何建立帳戶的資訊，請參閱[設定雲端匯出帳戶](/help/components/exports/cloud-export-accounts.md)。 |
+   | [!UICONTROL **位置帳戶**] | 您要建立位置的帳戶Select 。 如需有關如何建立帳戶的資訊，請參閱[設定雲端匯出帳戶](/help/components/exports/cloud-export-accounts.md)。 |
 
 1. 在「[!UICONTROL **位置屬性**]」部分，指明您位置帳戶特定的帳戶類型資訊。
 
@@ -141,7 +141,7 @@ ht-degree: 21%
 
       ![存取Azure儲存體總管中的檔案](assets/azure-storage-explorer-access.png)
 
-   1. 選取您要下載的匯出，然後選取&#x200B;[!UICONTROL **下載**]&#x200B;進行下載。
+   1. Select您要下載的匯出，然後選取要下載的&#x200B;[!UICONTROL **下載**]。
 
 ### Amazon S3 Role ARN
 

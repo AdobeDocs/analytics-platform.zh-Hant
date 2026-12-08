@@ -77,7 +77,7 @@ Experience Platform查詢服務可讓您查詢及聯結Experience Platform資料
 
 ### 建立查詢
 
-您可以使用標準ANSI SQL for SELECT敘述句和其他有限命令的所有功能，來建立和執行產生資料摘要資料的查詢。 如需詳細資訊，請參閱[SQL語法](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/sql/syntax)。 除了此SQL語法以外，Adobe還支援：
+您可以使用適用於SELECT敘述句的標準ANSI SQL的所有功能和其他有限命令，來建立和執行產生資料摘要之資料的查詢。 如需詳細資訊，請參閱[SQL語法](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/sql/syntax)。 除了此SQL語法以外，Adobe還支援：
 
 - 預先建立的[Adobe定義函式(ADF)](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/sql/adobe-defined-functions)，可協助對儲存在Experience Platform資料湖中的事件資料執行常見的業務相關工作，包括[Sessionization](https://experienceleague.adobe.com/zh-hant/docs/analytics/components/virtual-report-suites/vrs-mobile-visit-processing)和[Attribution](https://experienceleague.adobe.com/zh-hant/docs/analytics/analyze/analysis-workspace/attribution/overview)的函式，
 - 數個內建[Spark SQL函式](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/sql/spark-sql-functions)，
@@ -398,7 +398,7 @@ select identityMap.ecid from demosys_cja_ee_v1_website_global_v1_1 limit 15;
 
 您可以透過Experience Platform UI匯出及排程匯出輸出資料集。 本節將說明相關步驟。
 
-#### 選取目的地
+#### Select目的地
 
 決定您要將輸出資料集匯出到的雲端儲存空間目的地。 然後，[選取目的地](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/destinations/ui/activate/export-datasets#select-destination)。 當您尚未設定慣用雲端儲存空間的目的地時，您必須[建立新的目的地連線](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/destinations/ui/connect-destination)。
 
@@ -411,7 +411,7 @@ select identityMap.ecid from demosys_cja_ee_v1_website_global_v1_1 limit 15;
 
 #### 選取資料集
 
-當您選取目的地時，在下一個&#x200B;**[!UICONTROL 選取資料集]**&#x200B;步驟中，您必須從資料集清單中選取您的輸出資料集。 如果您已建立多個排程查詢，且希望將輸出資料集傳送至相同的雲端儲存空間目的地，則可選取對應的輸出資料集。 如需詳細資訊，請參閱[選取您的資料集](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets)。
+當您選取目的地時，在下一個&#x200B;**[!UICONTROL Select資料集]**&#x200B;步驟中，您必須從資料集清單中選取您的輸出資料集。 如果您已建立多個排程查詢，且希望將輸出資料集傳送至相同的雲端儲存空間目的地，則可選取對應的輸出資料集。 如需詳細資訊，請參閱[Select您的資料集](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/destinations/ui/activate/export-datasets#select-datasets)。
 
 #### 排程資料集匯出
 

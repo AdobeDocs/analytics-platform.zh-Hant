@@ -124,7 +124,7 @@ Analysis Workspace會考慮下列專案元素來建立資料內文：
 
 1. 移至包含您要用來作為投影片簡報基礎之資料的Workspace專案。
 
-1. 選取頁面右上角的&#x200B;**[!UICONTROL 產生投影片]**。
+1. Select **[!UICONTROL 在頁面的右上角產生投影片]**。
 
    「產生幻燈片」對話方塊隨即顯示。
 
@@ -144,13 +144,13 @@ Analysis Workspace會考慮下列專案元素來建立資料內文：
    - **[!UICONTROL Annotations]** - Choose whether annotations are visible in your generated slide presentation. For more information about annotations, see [Annotations overview](/help/components/annotations/overview.md).  -  
    -->
 
-1. （視條件而定）如果您想以較少的步驟產生投影片，而且您的投影片簡報不需要公司佈景主題，請選取&#x200B;**[!UICONTROL 預設佈景主題]**。
+1. （視條件而定） Select **[!UICONTROL 預設主題]** （如果您想以較少的步驟產生投影片，且您的投影片簡報不需要公司主題）。
 
    只要選取想要的顏色，即可選擇簡報的顏色主題。
 
    ![產生預設主題的投影片](assets/generate-slides-default-theme.png)
 
-1. （視條件而定）如果您的投影片簡報需要符合公司主題，請選取&#x200B;**[!UICONTROL 上傳範本]**。 此選項需要您上傳自訂範本並套用自訂樣式。
+1. （視條件而定）如果您的投影片簡報需要符合企業主題，請Select **[!UICONTROL 上傳範本]**。 此選項需要您上傳自訂範本並套用自訂樣式。
 
    您上傳的最新自訂範本會儲存在本機瀏覽器快取中，並在產生未來的投影片簡報時提供。
 
@@ -170,7 +170,7 @@ Analysis Workspace會考慮下列專案元素來建立資料內文：
 
       或
 
-      選取&#x200B;**[!UICONTROL 瀏覽]**，然後瀏覽並選取從檔案系統套用自訂樣式的空白範本。
+      Select **[!UICONTROL 瀏覽]**，然後瀏覽並選取從檔案系統套用自訂樣式的空白範本。
 
    1. 在&#x200B;**[!UICONTROL 配置對應]**&#x200B;區段中，產生之簡報中使用的每個投影片配置會自動對應至您上傳之主題的投影片。 檢閱選取專案以確定其正確無誤。
 
@@ -188,7 +188,7 @@ Analysis Workspace會考慮下列專案元素來建立資料內文：
 
       或
 
-      選取「**[!UICONTROL 瀏覽]**」，然後瀏覽並從檔案系統中選取自訂範本。
+      Select **[!UICONTROL 瀏覽]**，然後瀏覽並從檔案系統選取您的自訂範本。
 
       請確定上傳的檔案具有下列名稱的主版面配置：「Title_Slide」、「Section_Divider」、「Title_Text」、「Title_Chart」、「Title_Two_Content_Mixed」、「Title_Three_Content_Mixed」。
 
@@ -206,7 +206,7 @@ Analysis Workspace會考慮下列專案元素來建立資料內文：
 
    +++
 
-1. 選取&#x200B;**[!UICONTROL 匯出PPT]**。
+1. Select **[!UICONTROL 匯出PPT]**。
 
    .pptx簡報會自動下載至您的工作站。
 
@@ -224,10 +224,10 @@ Analysis Workspace會考慮下列專案元素來建立資料內文：
 
 在[!UICONTROL Adobe Admin Console]中，[!UICONTROL 報告工具] **[!UICONTROL 資料storytelling]**&#x200B;許可權會決定此功能的存取權。 如果[產品設定檔管理員](https://helpx.adobe.com/tw/enterprise/using/manage-product-profiles.html)想要停用存取權，必須遵循[!UICONTROL Admin Console]中的下列步驟：
 1. 請前往「**[!UICONTROL Admin Console]** > **[!UICONTROL 產品與服務]** > **[!UICONTROL Customer Journey Analytics]** > **[!UICONTROL 產品設定檔]**」。
-1. 選取您要為其提供[!UICONTROL 資料storytelling]存取權的產品設定檔標題。
+1. Select您想要提供[!UICONTROL 資料storytelling]存取權的產品設定檔標題。
 1. 在特定的產品設定檔中，選取「**[!UICONTROL 權限]**」。
 1. 選取「![編輯](/help/assets/icons/Edit.svg)」，可編輯「**[!UICONTROL 報告工具]**」。
-1. 選取![AddCircle](/help/assets/icons/RemoveCircle.svg)以從&#x200B;**[!UICONTROL 包含的許可權專案]**&#x200B;移除&#x200B;**資料storytelling**。
+1. Select ![AddCircle](/help/assets/icons/RemoveCircle.svg)可從&#x200B;**[!UICONTROL 包含的許可權專案]**&#x200B;移除&#x200B;**資料storytelling**。
 
    <!--add screenshot of permission in the admin console-->
 
