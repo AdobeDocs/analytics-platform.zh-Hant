@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: ce4c06290385493708dee973ee69de87209ddd8e
 workflow-type: tm+mt
-source-wordcount: '2441'
+source-wordcount: '2491'
 ht-degree: 9%
 ---
 # Customer Journey Analytics護欄
@@ -88,13 +88,9 @@ ht-degree: 9%
 | 每個面板的視覺效果 | 25 | 系統強制的護欄 | 每個面板最多[個視覺效果](../analysis-workspace/home.md#visualizations)個。 |
 | 每個自由表格的衍生欄位 | 5 | 系統強制的護欄 | 單一自由表格中不同衍生欄位的最大數量。 |
 | 每個專案的註解 | 1,000 | 系統強制的護欄 | 每個專案的最大評論數量。 |
-| 每個專案的註解 | 1,000 | 系統強制的護欄 | 每個專案的最大評論數量。 |
 | 每個評論的回覆 | 100 | 系統強制的護欄 | 每個評論的最大回複數。 |
 | 每個註解的影像 | 5 | 系統強制的護欄 | 每個註解的最大影像數量。 |
 | 影像大小 | 2 | 系統強制的護欄 | 每個影像的最大上傳大小(MB)。 |
-| 每個評論的回覆 | 100 | 系統強制的護欄 | 每個評論的最大回複數。 |
-| 每個註解的影像 | 5 | 系統強制的護欄 | 每個註解的最大影像數量。 |
-| 影像大小 | 2 | 系統強制的護欄 | 每個影像的最大上傳大小（以MB為單位） |
 
 {style="table-layout:auto"}
 
@@ -144,8 +140,8 @@ ht-degree: 9%
 | 名稱 | 值 | 限制型別 | 說明 |
 |---|--:|---|---|
 | 專案 | 50,000 | 系統強制的護欄 | 組織的最大專案數量。 |
-| 資料檢視 | 5,000 | 系統強制的護欄 | 組織最多[個資料檢視](../data-views/data-views.md)個。 |
-| 資料檢視 | 500-1000 | 系統強制的護欄 | 連線的最大資料檢視數量。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
+| 每個組織的資料檢視數 | 5,000 | 系統強制的護欄 | 組織最多[個資料檢視](../data-views/data-views.md)個。 |
+| 每個連線的資料檢視次數 | 500-1000 | 系統強制的護欄 | 連線的最大資料檢視數量。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
 | 資料集 | 100 | 系統強制的護欄 | 每個連線最多[個資料集](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html?lang=zh-Hant)個。 |
 | 連線 | 1000 | 系統強制的護欄 | 組織的[連線](../connections/overview.md)數目上限。 |
 | 連線標題 | 500 | 系統強制的護欄 | 連線標題的最大字元數。 |
@@ -204,7 +200,7 @@ ht-degree: 9%
 |---|--:|---|---|
 | 拼接資料集 | 5 - 50 | 系統強制的護欄 | 每個客戶的最大拼接資料集數量。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
 | 回填長度 | 6 - 25 | 系統強制的護欄 | 回填資料的最大月數。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
-| 回顧期間/重播頻率 | 1/1 - 30/7 | 系統強制的護欄 | 最大回顧期間（以天為單位）/重播頻率。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
+| 重播時段/重播頻率 | 1/1 - 30/7 | 系統強制的護欄 | 最大回顧期間（以天為單位）/重播頻率。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
 
 {style="table-layout:auto"}
 
@@ -215,7 +211,17 @@ ht-degree: 9%
 |---|--:|---|---|
 | 拼接資料集 | 15 - 50 | 系統強制的護欄 | 每個客戶的最大拼接資料集數量。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
 | 回填長度 | 6 - 25 | 系統強制的護欄 | 回填資料的最大月數。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
-| 回顧期間/重播頻率 | 1/1 - 30/7 | 系統強制的護欄 | 最大回顧期間（以天為單位）/重播頻率。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
+| 重播時段/重播頻率 | 1/1 - 30/7 | 系統強制的護欄 | 最大回顧期間（以天為單位）/重播頻率。 值會因Customer Journey Analytics套件而異（請參閱產品說明）。 |
+
+
+## B2B個人與帳戶拼接
+
+| 名稱 | 值 | 限制型別 | 說明 |
+|---|--:|---|---|
+| 短期重播視窗/重播頻率 | 7/7 | 系統強制的護欄 | 以天為單位的回顧期間/以天為單位的重播頻率。 每週[B2B帳戶拼接人員](../stitching/b2b/b2b-person-to-account-stitching.md#data-update-schedule)都會更新過去7天的資料。 |
+| 長期重播視窗/重播頻率 | 3至6個月/每月 | 系統強制的護欄 | 每個月，帳戶拼接的B2B人員都會更新過去3個月(Prime)或6個月(Ultimate)的資料。 |
+
+{style="table-layout:auto"}
 
 
 ## 區段和計算量度
@@ -295,8 +301,7 @@ ht-degree: 9%
 | 名稱 | 值 | 限制型別 | 說明 |
 |---|--:|---|---|
 | 可報告商務人士設定檔(BPP)可報告列 | 100萬 | 效能護欄 | 每1000個可報告企業人員設定檔的平均可報告列。 |
-
-
+| 每個帳戶的可報告資料列 | 1百萬 — 3百萬 | 效能護欄 | 指定月份中每個帳戶的最大可報告列數（軟性限制）。 |
 
 
 ## 延遲

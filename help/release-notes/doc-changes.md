@@ -55,10 +55,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 35c542234e621cd340f47015b1055d0729c963f2
+source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
 workflow-type: tm+mt
-source-wordcount: '7541'
-ht-degree: 91%
+source-wordcount: '7581'
+ht-degree: 90%
 ---
 
 # Customer Journey Analytics - 文件更新
@@ -70,6 +70,7 @@ ht-degree: 91%
 | 功能 | 說明 |
 |---|---|
 | **2026年12月** | |
+| B2B個人帳戶拼接的護欄 | 已針對每個帳戶的可報告列新增[護欄](/help/technotes/guardrails.md)，並針對B2B人員新增帳戶銜接回顧期間和重新顯示頻率。 也移除了重複列並釐清資料檢視護欄的名稱。 |
 | 每年每個連線的列護欄 | 以某些資料中心的較高限制，更新每年[&#128279;](/help/technotes/guardrails.md#data-transfer-limits)每個連線列的護欄。 |
 | **2026年11月** | |
 | 升級至Customer Journey Analytics時使用同事 | 更新[從Adobe Analytics升級至Customer Journey Analytics](/help/getting-started/cja-upgrade/cja-upgrade-recommendations.md)，其中包含新Adobe CX Enterprise Coworker功能的連結，例如產生升級步驟及驗證您的資料。 |
