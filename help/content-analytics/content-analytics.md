@@ -41,13 +41,11 @@ topic_v2:
     internal-label: Machine learning
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e3936b74ba4b4cf23e1b7235e545091a8cb546ed
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 1019
+source-wordcount: '1020'
 ht-degree: 43%
-
 ---
-
 
 # Content Analytics 概觀
 
@@ -105,7 +103,7 @@ Content Analytics使用來自Experience Platform事件資料集的網頁和行�
 
 >[!NOTE]
 >
->如果您已授權Privacy and Security Shield附加元件，請注意DULE標籤或客戶自控金鑰不會涵蓋受Content Analytics約束的體驗和資產。 此外，Content Analytics 不是 HIPAA-Ready 服務。
+>如果您已授權Privacy and Security Shield附加元件，請注意，資料使用標籤或客戶自控金鑰不會涵蓋受Content Analytics約束的體驗和資產。 此外，Content Analytics 不是 HIPAA-Ready 服務。
 >
 
 >[!IMPORTANT]
@@ -118,6 +116,6 @@ Content Analytics使用來自Experience Platform事件資料集的網頁和行�
 >
 >[Content Analytics報告](report/report.md)
 >[設定 Content Analytics](config/configuration.md)
->[在 Customer Journey Analytics 中計算退回與退回率](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?profile.language=zh-Hant&lang=zh_tw)
+>[在 Customer Journey Analytics 中計算退回與退回率](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/calculating-bounces-bounce-rate-in-adobe-customer-journey-analytics-options-and-implications-12722?lang=zh_tw)
 >
 

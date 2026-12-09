@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 6db3ace5744a4277477c2a712c12fdd9a5f57c82
+source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
 workflow-type: tm+mt
-source-wordcount: '4331'
-ht-degree: 15%
+source-wordcount: '4292'
+ht-degree: 14%
 ---
 # 建立資料摘要
 
@@ -69,8 +69,8 @@ ht-degree: 15%
 
 >[!CONTEXTUALHELP]
 >id="cja_datafeed_frequency_granularity"
->title="頻率與顆粒度"
->abstract="**傳遞頻率** (即時摘要)：資料摘要的傳遞頻率。 每小時傳遞包含一個小時的資料；每日傳遞包含一天的資料。<p>每次傳送也會回顧滾動的 30 天處理期間，以限定區段、計算工作階段及保留維度值。 處理期間和處理延遲都會影響要包含哪些事件。</p><p>**顆粒度** (回填摘要)：用以劃分歷史資料的時間間隔。 每個區塊都包含一天的資料，並會儘快傳遞，而非每天傳遞一次。 此欄位固定設為「每日」，且無法修改。</p>"
+>title="頻率"
+>abstract="**傳遞頻率** (即時摘要)：資料摘要的傳遞頻率。 每小時傳遞包含一個小時的資料；每日傳遞包含一天的資料。<p>每次傳送也會回顧滾動的 30 天處理期間，以限定區段、計算工作階段及保留維度值。 處理期間和處理延遲都會影響要包含哪些事件。"
 
 <!-- markdownlint-enable MD034 -->
 
@@ -80,9 +80,9 @@ ht-degree: 15%
 
 1. 在頂端導覽列中，前往&#x200B;[!UICONTROL **元件**] > [!UICONTROL **匯出**]。
 
-1. 選取&#x200B;[!UICONTROL **資料摘要**]&#x200B;標籤。
+1. Select [!UICONTROL **資料摘要**]&#x200B;索引標籤。
 
-1. 選取畫面右上角的&#x200B;[!UICONTROL **建立**]。
+1. Select [!UICONTROL **在熒幕右上角建立**]。
 
    或者，如果先前未建立任何資料摘要，請選取空白表格中的&#x200B;[!UICONTROL **建立資料摘要**]。
 
@@ -97,7 +97,7 @@ ht-degree: 15%
    | [!UICONTROL **名稱**] | 資料摘要的名稱 名稱在選取的資料檢視中必須是唯一的，而且長度最多可為255個字元。<!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
    | [!UICONTROL **標記**] | 將任何標籤套用到資料摘要以方便分類。<!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
    | [!UICONTROL **說明**] | 指定資料摘要的說明（最多500個字元）。 編輯資料摘要時，會顯示您新增的說明。 |
-   | [!UICONTROL **資料檢視**] | 選取包含您要匯出之資料的資料檢視。<p>選取資料檢視時，請考量下列事項：</p> <ul><li>如果相同資料檢視建立了多個資料摘要，則每個資料摘要都必須有不同的欄定義。</li><li>可用欄的清單取決於所選資料檢視所屬的登入公司。 如果您變更資料檢視，可用欄的清單可能會變更。 </li></ul> |
+   | [!UICONTROL **資料檢視**] | Select包含您要匯出之資料的資料檢視。<p>選取資料檢視時，請考量下列事項：</p> <ul><li>如果相同資料檢視建立了多個資料摘要，則每個資料摘要都必須有不同的欄定義。</li><li>可用欄的清單取決於所選資料檢視所屬的登入公司。 如果您變更資料檢視，可用欄的清單可能會變更。 </li></ul> |
 
 1. 選取&#x200B;[!UICONTROL **「下一步」**]。
 
@@ -122,8 +122,8 @@ ht-degree: 15%
 1. 將元件新增至資料摘要設定。 左側欄僅顯示對資料摘要有效的元件。
 
    * **拖放**：將元件從左側邊欄拖曳至畫布。 按住&#x200B;**[!UICONTROL Shift]**，或按住&#x200B;**[!UICONTROL Command]** (macOS)或&#x200B;**[!UICONTROL Ctrl]** (Windows)，一次選取和拖曳多個元件。
-   * **加號按鈕**：選取左側邊欄中任何元件旁的加號![新增](/help/assets/icons/Add.svg)圖示，以將它新增至畫布。
-   * **[!UICONTROL 全部顯示]**：選取元件清單底部的&#x200B;**[!UICONTROL 全部顯示]**&#x200B;以開啟顯示所有可用元件的對話方塊。 選取您要新增的每個元件旁的核取方塊，然後選取&#x200B;**[!UICONTROL 新增選取的專案]**。 當搜尋字詞或篩選器標籤在左側邊欄中作用中時，也會出現「**[!UICONTROL 新增全部]**」按鈕，讓您一次新增所有篩選結果。
+   * **加號按鈕**： Select左側邊欄中任何元件旁的加號![新增](/help/assets/icons/Add.svg)圖示，可將其新增至畫布。
+   * **[!UICONTROL 全部顯示]**： Select **[!UICONTROL 全部顯示]**&#x200B;在元件清單底部，開啟顯示所有可用元件的對話方塊。 Select勾選您要新增的每個元件旁的核取方塊，然後選取「**[!UICONTROL 新增選取的專案]**」。 當搜尋字詞或篩選器標籤在左側邊欄中作用中時，也會出現「**[!UICONTROL 新增全部]**」按鈕，讓您一次新增所有篩選結果。
 
    新增欄位時，請考量下列事項：
 
@@ -156,7 +156,7 @@ ht-degree: 15%
 
    1. 將滑鼠懸停在畫布上的元件上，然後選取資訊圖示![資訊](/help/assets/icons/InfoOutline.svg)。
 
-   1. 選取識別碼旁的編輯圖示![編輯](/help/assets/icons/Edit.svg)，然後指定新的輸出識別碼。
+   1. Select在ID旁邊編輯圖示![編輯](/help/assets/icons/Edit.svg)，然後指定新的輸出ID。
 
       <!--add screenshot-->
 
@@ -166,7 +166,7 @@ ht-degree: 15%
 
    1. 在&#x200B;**[!UICONTROL 結構描述預覽]**&#x200B;面板下方，選取&#x200B;**[!UICONTROL 大量編輯輸出ID]**。
 
-   1. 選取「**[!UICONTROL 複製]**」，然後將JSON貼到文字編輯器或其他工具中。
+   1. Select **[!UICONTROL 複製]**，然後將JSON貼到文字編輯器或其他工具中。
 
    1. 更新`id`值（輸出ID）。 您無法變更元件名稱(`name`)或型別（`type`和`dataType`）。
 
@@ -174,7 +174,7 @@ ht-degree: 15%
 
    1. 檢閱變更的ID數、未變更的ID數和錯誤。 如果發生錯誤，請選取&#x200B;**[!UICONTROL 上一步]**&#x200B;加以修正。
 
-   1. 選取&#x200B;**[!UICONTROL 套用變更]**。
+   1. Select **[!UICONTROL 套用變更]**。
 
    <!--SME CHECK: How are JSON entries matched to components (order or name)? What happens if entries are reordered, removed, or added? Where are error details shown?-->
 
@@ -194,14 +194,13 @@ ht-degree: 15%
 
    | 欄位 | 函數 |
    |---------|----------|
-   | [!UICONTROL **摘要型別**] | 選取您要建立的摘要型別：<ul><li>[!UICONTROL **即時摘要**]：匯出目前和未來的資料。</li><li>[!UICONTROL **回填摘要**]：匯出歷史資料。 </li></ul> |
+   | [!UICONTROL **摘要型別**] | Select您要建立的摘要型別：<ul><li>[!UICONTROL **即時摘要**]：根據您的頻率視窗，每小時匯出目前和未來的資料，或每天匯出每日摘要。</li><li>[!UICONTROL **回填摘要**]：匯出歷史資料。 使用回填摘要時，歷史資料會分成多個區塊，每個區塊會包含一整天的資料，從資料檢視時區的午夜到午夜。 資料會依日分組，不會每天傳送一次。 系統會儘快提供回填資料。</p></li></ul> |
    | [!UICONTROL **開始日期**] | 資料摘要開始的日期。 對於即時摘要，這必須是今天或未來的日期。 對於回填摘要，這必須是資料檢視資料保留期間內的過去日期。 開始日期取決於資料檢視的時區。 |
    | [!UICONTROL **到期日**] <br/>僅供即時摘要使用 | 資料摘要到期且不再執行的日期。 日期取決於資料檢視的時區。 |
    | [!UICONTROL **結束日期**]<br/>&#x200B;僅供回填摘要使用 | 資料摘要結束的日期。 結束日期不能為未來日期。 日期取決於資料檢視的時區。 |
-   | [!UICONTROL **頻率**]<br/>&#x200B;僅適用於即時摘要 | 選取資料摘要的傳送頻率。 時間戳記屬於頻率視窗的事件會包含在資料摘要傳送中。 <p>選取此選項可包含一小時的資料或一天的資料。</p><ul><li>**每日**：摘要包含一整天的資料，從資料檢視時區的午夜到午夜。</li><li>**小時**：摘要包含一個小時的資料量。</li></ul> <p>每個傳送也會使用滾動式30天處理期間（前導並包括頻率期間），來限定區段、計算工作階段及保留維度值。 處理期間和&#x200B;[!UICONTROL **處理延遲**]&#x200B;設定都會影響包含哪些事件。 如需詳細資訊，請參閱[瞭解處理期間](#data-feed-processing-window)和[瞭解處理延遲](#data-feed-processing-delay)。</p> |
-   | [!UICONTROL **粒度**]<br/>&#x200B;僅適用於回填摘要 | 用來將歷史資料分割成區塊的時間間隔。 每個區塊包含一整天的資料，從資料檢視時區的午夜到午夜。 <p>詳細程度會決定資料的分組方式，而非資料傳送的頻率。 回填資料會儘快傳送，不會每天傳送一次。</p><p>此欄位一律設為&#x200B;[!UICONTROL **每日**]，無法修改。</p> |
+   | [!UICONTROL **頻率**]<br/>&#x200B;僅適用於即時摘要 | Select資料摘要的傳送頻率。 時間戳記屬於頻率視窗的事件會包含在資料摘要傳送中。 <p>Select中加入1小時資料或1天資料。</p><ul><li>**每日**：摘要包含一整天的資料，從資料檢視時區的午夜到午夜。</li><li>**小時**：摘要包含一個小時的資料量。</li></ul> <p>每個傳送也會使用滾動式30天處理期間（前導並包括頻率期間），來限定區段、計算工作階段及保留維度值。 處理期間和&#x200B;[!UICONTROL **處理延遲**]&#x200B;設定都會影響包含哪些事件。 如需詳細資訊，請參閱[瞭解處理期間](#data-feed-processing-window)和[瞭解處理延遲](#data-feed-processing-delay)。</p> |
    | [!UICONTROL **處理延遲**] | Customer Journey Analytics 在處理資料摘要檔案前的等待時間。 在處理延遲期間延遲送達的任何事件，都會納入資料摘要。 <p>選擇夠長的延遲，讓連線中最慢的資料完成處理。 如果延遲時間太短，仍在處理中的資料就不會納入資料摘要檔案。</p><p>處理延遲下限為2小時。 預設是以您連線中的資料集為基礎。 例如，如果啟用拼接，預設值為6小時。 有些型別的資料需要較長的延遲。 您選擇的延遲取決於連線中的資料型別，例如串流、批次、拼接、查詢或設定檔資料。</p><p>在設定此選項之前，請參閱以下章節中說明的詳細資訊和範例，[瞭解處理延遲](#data-feed-processing-delay)。</p> |
-   | [!UICONTROL **壓縮格式**] | 為傳送到雲端目的地的Parquet輸出檔案選取壓縮格式。 從下列格式中選擇：<ul><li>[!UICONTROL **快取**]：檔案大小適中，可快速壓縮與解壓縮。 受到現代化資料平台（例如BigQuery、Snowflake和Apache Spark）的廣泛支援。</li><li>[!UICONTROL **GZip**]：廣泛相容，包括本機不支援Snappy的工具。 如果您的下游管道需要廣泛認可的壓縮標準，則建議使用。</li><li>[!UICONTROL **Z標準(Zstd)**]：快速解壓縮的高壓縮效率。 如果優先考慮檔案大小最小化，且您的工具支援Zstd，則適合使用。</li></ul><p>所有格式都會壓縮每個Parquet檔案中的資料，一次壓縮一欄，因此您的資料倉儲仍可讀取查詢所需的欄。</p><p>如需有關Parquet的優點以及如何在傳送檔案後查詢或載入檔案的資訊，請參閱[在資料摘要中使用Parquet檔案](/help/components/exports/cja-data-feeds/df-parquet.md)。</p> |
+   | [!UICONTROL **壓縮格式**] | Select為傳送到雲端目的地的Parquet輸出檔案提供的壓縮格式。 從下列格式中選擇：<ul><li>[!UICONTROL **快取**]：檔案大小適中，可快速壓縮與解壓縮。 受到現代化資料平台（例如BigQuery、Snowflake和Apache Spark）的廣泛支援。</li><li>[!UICONTROL **GZip**]：廣泛相容，包括本機不支援Snappy的工具。 如果您的下游管道需要廣泛認可的壓縮標準，則建議使用。</li><li>[!UICONTROL **Z標準(Zstd)**]：快速解壓縮的高壓縮效率。 如果優先考慮檔案大小最小化，且您的工具支援Zstd，則適合使用。</li></ul><p>所有格式都會壓縮每個Parquet檔案中的資料，一次壓縮一欄，因此您的資料倉儲仍可讀取查詢所需的欄。</p><p>如需有關Parquet的優點以及如何在傳送檔案後查詢或載入檔案的資訊，請參閱[在資料摘要中使用Parquet檔案](/help/components/exports/cja-data-feeds/df-parquet.md)。</p> |
 
 1. 在&#x200B;[!UICONTROL **傳遞**]&#x200B;標籤的&#x200B;[!UICONTROL **目的地**]&#x200B;區段中，設定您要傳送資料的目的地。
 
@@ -221,8 +220,8 @@ ht-degree: 15%
    | 欄位 | 函數 |
    |---------|----------|
    | [!UICONTROL **檢視所有使用者的目的地**] | 如果您是系統管理員，則可以啟用此選項以檢視組織中所有使用者建立的目的地。 停用此選項時，只會顯示您建立的目的地。 |
-   | [!UICONTROL **帳戶**] | 進行下列一項：<ul><li>**使用現有帳戶：**&#x200B;選取&#x200B;**[!UICONTROL 帳戶]**&#x200B;欄位旁的下拉式功能表。 或者，開始輸入帳戶名稱，然後從下拉式選單中選取。 <p>只有在您已設定帳戶，或帳戶與您所屬的某個組織共用時，您才可使用帳戶。</p></li><li>**建立新帳戶：**&#x200B;在&#x200B;**[!UICONTROL 帳戶]**&#x200B;下拉式功能表中選取&#x200B;**[!UICONTROL 新增帳戶]**。 如需有關如何設定帳戶的資訊，請參閱[設定雲端匯出帳戶](/help/components/exports/cloud-export-accounts.md)。</li></ul> |
-   | [!UICONTROL **位置**] | 進行下列一項：<ul><li>**使用現有的位置：**&#x200B;選取&#x200B;**[!UICONTROL 位置]**&#x200B;欄位旁的下拉式功能表。 或者，開始輸入位置名稱，然後從下拉式選單中選取它。</li><li>**建立新位置：**&#x200B;在&#x200B;**[!UICONTROL 位置]**&#x200B;下拉式功能表中選取&#x200B;**[!UICONTROL 新增位置]**。 如需有關如何設定位置的資訊，請參閱[設定雲端匯出位置](/help/components/exports/cloud-export-locations.md)。</li></ul> |
+   | [!UICONTROL **帳戶**] | 進行下列一項：<ul><li>**在**&#x200B;[!UICONTROL &#x200B;帳戶&#x200B;]&#x200B;**欄位旁的下拉式功能表中，使用現有的帳戶：** Select。 或者，開始輸入帳戶名稱，然後從下拉式選單中選取。 <p>只有在您已設定帳戶，或帳戶與您所屬的某個組織共用時，您才可使用帳戶。</p></li><li>**建立新帳戶：** Select **[!UICONTROL 在**&#x200B;[!UICONTROL &#x200B;帳戶&#x200B;]&#x200B;**下拉式功能表中新增帳戶]**。 如需有關如何設定帳戶的資訊，請參閱[設定雲端匯出帳戶](/help/components/exports/cloud-export-accounts.md)。</li></ul> |
+   | [!UICONTROL **位置**] | 進行下列一項：<ul><li>**使用現有位置：** Select **[!UICONTROL 位置]**&#x200B;欄位旁的下拉式功能表。 或者，開始輸入位置名稱，然後從下拉式選單中選取它。</li><li>**建立新位置：** Select **[!UICONTROL 在**&#x200B;[!UICONTROL &#x200B;位置&#x200B;]&#x200B;**下拉式功能表中新增位置]**。 如需有關如何設定位置的資訊，請參閱[設定雲端匯出位置](/help/components/exports/cloud-export-locations.md)。</li></ul> |
    | [!UICONTROL **覆寫預設路徑或檔案名稱**] | 啟用此選項以覆寫針對所選位置設定的預設路徑或檔案名稱。 覆寫只會套用至此資料摘要，並決定資料摘要檔案的傳送位置。<p>啟用此選項時，會顯示&#x200B;[!UICONTROL **路徑或檔案名稱**]&#x200B;欄位。</p> |
    | [!UICONTROL **路徑或檔案名稱**]<br/>&#x200B;只有啟用&#x200B;[!UICONTROL **覆寫預設路徑或檔案名稱**]&#x200B;時才能使用 | 指定路徑或檔案名稱 (或兩者)，以決定在所選位置內傳送檔案的位置。 若要將檔案儲存至位置的最上層資料夾，請指定`/`。<p>對於即時摘要，您可以使用下列任何變數來使路徑或檔案名稱動態：</p><ul><li>**{yyyy}**： 4位數的日曆年度（區分大小寫）</li><li>**{yy}**：2位數的日曆年度（區分大小寫）</li><li>**{MM}**：2位數的月份（區分大小寫）</li><li>**{dd}**：2位數日（區分大小寫）</li><li>**{HH}**： 2位數小時（區分大小寫）</li><li>**{mm}**： 2位數的分鐘數（區分大小寫）</li><li>**{ss}**： 2位數秒數（區分大小寫）</li><li>**{fff}**： 3位數nanoseconds （區分大小寫）</li><li>**{instance_id}**：要求（執行個體） UUID</li><li>**{export_id}**：匯出（排程） UUID</li><li>**{idx}**：索引從0開始（每個檔案都增加）</li><li>**{total}**：整個傳輸工作的檔案總數</li><li>**{completion_millis}**：傳輸時間（毫秒）</li></ul><p>例如，若您指定`${yyyy}/${MM}/${dd}/my-feed-${instance_id}-${idx}`，2027年1月15日傳遞的即時摘要將具有下列檔案路徑和名稱： `[prefix_folder_name]/2027/01/15/my-feed-[UUID]-1.parquet`</p> |
    | [!UICONTROL **完成時和到期時通知問題**] | 指定一個或多個電子郵件地址，在資料摘要完成、即將到期或遇到問題時，應向這些地址傳送通知。 請使用逗號分隔多個電子郵件地址。 |
@@ -280,7 +279,7 @@ ht-degree: 15%
 
 * [!UICONTROL **工作階段**]：值會持續存在到工作階段結束為止。 如果在處理期間之前啟動工作階段，則不會考慮在處理期間之前設定的值。
 * [!UICONTROL **人員報告期間**]： 30天處理期間會作為到期日使用。 只有在處理視窗中設定的值才會保留。
-* [!UICONTROL **自訂時間**]：維度上設定的自訂時間值會持續存在。 如果自訂時間超過30天處理期間，資料摘要會在處理期間（最長90天）開始前回顧，這樣在處理期間之前設定的維度值就可以儲存至傳送中的事件。
+* [!UICONTROL **自訂時間**]：維度上設定的自訂時間值會持續存在。 如果自訂時間超過30天處理期間，資料摘要會在處理期間開始前回溯（在B2B edition中最多為90天或13個月），這樣在處理期間前設定的維度值就可以儲存至傳送中的事件。
 
   <!--FOLLOW-UP: Remove this note when the persistence back-end change (AN-495620) ships. Also remove the matching sentence in df-comparison-workspace.md (Dimension persistence bullet).-->
 

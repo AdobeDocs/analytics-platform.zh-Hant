@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Governance
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 0b6dc1d738b5f1a8aa430c990f8eb24df5d95653
+source-git-commit: 9e21b24fa4eb64ff084b406f2f780789e28591c4
 workflow-type: tm+mt
-source-wordcount: 770
-ht-degree: 65%
-
+source-wordcount: '780'
+ht-degree: 64%
 ---
-
 # 標籤、原則和行銷動作
 
 在 Experience Platform 中建立資料集時，您可以為資料集中的部分或全部元素建立[資料使用情況標籤](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/data-governance/labels/reference)。 您可以在 Customer Journey Analytics 中檢視這些標籤和原則。
@@ -50,11 +48,11 @@ Customer Journey Analytics對以下標籤和行銷動作特別感興趣：
 
 | 標籤 | 行銷動作 | 定義 |
 |---------|----------|---------|
-| `C2` | [!UICONTROL 匯出至第三方] | 標籤和相關聯的行銷動作表示如果已啟用對應的DULE原則，資料就無法匯出給第三方。 |
-| `C3` | [!UICONTROL 結合可直接識別的資料] | 標籤和相關聯的行銷動作表示如果已啟用對應的DULE原則，資料無法結合或搭配可直接識別的資訊使用。 |
-| `C8` | [!UICONTROL Analytics] | 標籤和相關聯的行銷動作表示如果已啟用對應的DULE原則，資料就無法用於組織網站或應用程式上的分析。 |
-| `C9` | [!UICONTROL 資料科學] | 標籤和相關聯的行銷動作表示如果已啟用對應的DULE原則，資料就無法用於資料科學工作流程。 |
-| `C12` | [!UICONTROL 資料匯出] | 標籤和相關聯的行銷動作表示如果已啟用對應的DULE原則，則以這種方式標示的結構描述欄位無法從Customer Journey Analytics （透過報告、匯出、API等）匯出或下載。 |
+| `C2` | [!UICONTROL 匯出至第三方] | 標籤和相關聯的行銷動作表示如果已啟用對應的資料使用標籤原則，資料無法匯出給第三方。 |
+| `C3` | [!UICONTROL 結合可直接識別的資料] | 如果已啟用對應的資料使用標籤原則，標籤和相關聯的行銷動作表示資料無法結合或搭配可直接識別的資訊使用。 |
+| `C8` | [!UICONTROL Analytics] | 如果已啟用對應的資料使用標籤原則，標籤和相關聯的行銷動作表示資料無法用於組織網站或應用程式上的分析。 |
+| `C9` | [!UICONTROL 資料科學] | 如果已啟用對應的資料使用標籤原則，標籤和相關聯的行銷動作表示資料無法用於資料科學工作流程。 |
+| `C12` | [!UICONTROL 資料匯出] | 標籤和相關聯的行銷動作表示如果已啟用對應的資料使用標籤原則，則以這種方式標示的結構描述欄位無法從Customer Journey Analytics （透過報告、匯出、API等）匯出或下載。 |
 
 >[!NOTE]
 >
