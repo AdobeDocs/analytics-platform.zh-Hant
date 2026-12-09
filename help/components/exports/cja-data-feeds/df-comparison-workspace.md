@@ -1,7 +1,7 @@
 ---
-description: 瞭解如何比較Customer Journey Analytics和Adobe Analytics中的資料摘要功能
+description: 瞭解Customer Journey Analytics資料摘要為何與Analysis Workspace報表不同，包括處理視窗、拼接和延遲事件。
 keywords: 點按資料流;資料摘要;資料摘要;資料摘要
-title: 比較Customer Journey Analytics和Adobe Analytics中的資料摘要功能
+title: 資料摘要與Analysis Workspace資料差異
 feature: Components
 hide: true
 product_v2:
@@ -15,9 +15,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f3fb46b9c1928f8b02ce2108b4e98b5cc8da766
+source-git-commit: 223290a8514c4b6adda896dba3f13f053e810e34
 workflow-type: tm+mt
-source-wordcount: '1140'
+source-wordcount: '945'
 ht-degree: 0%
 ---
 # 瞭解資料摘要和Analysis Workspace之間的資料差異
@@ -25,8 +25,6 @@ ht-degree: 0%
 {{release-limited-testing}}
 
 資料摘要匯出中的資料並不一定與您在Analysis Workspace中看到的資料完全相符。 本頁資訊說明部分主要原因。
-
-這些差異部分來自Workspace行為，單獨在Workspace報表中很難看到，因為Workspace資料是彙總的。 資料摘要會提供事件層級的資料，因此當您比較資料摘要輸出與Workspace報表時，這些行為會變得明顯。
 
 ## 處理期間（資料摘要）與報告期間(Analysis Workspace)的比較 {#processing-window}
 
@@ -36,8 +34,8 @@ ht-degree: 0%
 
 | 主要差異 | 報告期間(Analysis Workspace) | 處理視窗（資料摘要） |
 |---------|---------|----------|
-| **報告的時間範圍**<br/>&#x200B;哪些事件包含在報告或摘要中 | 從報表期間開始的日曆月第一天開始，並在報表期間結束時結束。<p>例如，報表期間為10月6日至11月5日的報表也包含10月1日至10月5日的事件。 由於Workspace資料會經過彙總，因此很難注意到這些額外事件。</p><!--SME CHECK: Confirm that every Workspace report includes events from the first day of the calendar month in which the reporting window starts (per Luke, Nov 5, 2026), including segment qualification for segments limited to the reporting window. Other docs (persistence.md Person Reporting Window row, analysis-workspace/attribution/models.md lookback window) don't describe this yet.--> | 與處理期間不同。 <p>要報告的時間範圍是頻率視窗，可以是處理視窗結尾的一小時或一天。</p> |
-| **資料界限**<br/>&#x200B;視窗外的資料是否包含在報表或摘要中，或是否會影響報表或摘要 | 彈性<p>報表時段開始的日曆月第一天事件，即使落於報表時段之前，也會納入Workspace報表中。 如需詳細資訊，請參閱上述&#x200B;**報告的時間範圍**。</p><p>在報告期間之外的事件也會透過下列任何因素影響Workspace報告中的資料：</p><ul><li>**Dimension持續性**：使用工作階段、自訂時間或量度[有效期](/help/data-views/component-settings/persistence.md#expiration-settings)時，可以持續超過報告期間。</li><li>**區段資格**：依預設，區段可延伸超過報告期間。<p>使用者建立區段時，可以選擇將區段限制在報告期間。 即使到那時，區段資格也會考量報表時段開始的日曆月第一天的事件。</p></li><li>**工作階段計算**：工作階段可以超出報告期間。 </li><li>**衍生欄位轉換**：參考容器的任何衍生欄位函式都會使用報告視窗。<!--SME CHECK: Confirm that Session- and Person-scoped derived field functions (Deduplicate, Next or Previous, Summarize, Date Math) are limited to the reporting window in Workspace, or whether Session scope can extend beyond it like session calculation. ALSO: In the Segment qualification bullet, add a link to the new docs about limiting a segment to the reporting window.--></li></ul> | 固定<p>只有頻率視窗中的事件會包含在資料摘要中。 如需詳細資訊，請參閱上述&#x200B;**報告的時間範圍**。</p><p>落於頻率視窗之外、但位於處理視窗中的事件可能會影響資料摘要中的資料。 落在處理期間之前的事件通常無法處理。 處理視窗會限制下列因素：</p><ul><li>**Dimension持續性**：使用工作階段、人員報告時段或量度[有效期](/help/data-views/component-settings/persistence.md#expiration-settings)時，無法持續存在超過處理時段。 與Workspace不同，回顧期間不會延長至當月的第一天。 使用自訂時間[有效期](/help/data-views/component-settings/persistence.md#expiration-settings)時，在處理期間（最長90天）之後仍可持續存在，與Workspace中相同。 在Workspace和資料摘要中，自訂時間回顧不會延伸至該月的第一天。<p>**注意：**&#x200B;目前，自訂時間過期時間也僅限於處理期間。 即將支援超出處理期間的自訂時間。</p></li><li>**區段資格**：一律限於處理期間。 與Workspace不同，不會延續至當月的第一天。</li><li>**工作階段計算**：一律限於處理期間。</li><li>**衍生欄位轉換**：參考容器的任何衍生欄位函式都會在資料摘要匯出中使用處理視窗。</li></ul> |
+| **報告的時間範圍**<br/>&#x200B;哪些事件包含在報告或摘要中 | 與報告期間相同。 | 與處理期間不同。 <p>要報告的時間範圍是頻率視窗，可以是處理視窗結尾的一小時或一天。</p> |
+| **資料界限**<br/>&#x200B;視窗外的資料是否包含在報表或摘要中，或是否會影響報表或摘要 | 彈性<p>在報告期間之外的事件可能會透過下列任何因素影響Workspace報告中的資料：</p><ul><li>**Dimension持續性**：使用工作階段、自訂時間或量度[有效期](/help/data-views/component-settings/persistence.md#expiration-settings)時，可以持續超過報告期間。 透過自訂時間到期日，持續性可回顧至維度上設定的到期日（最長90天，或在B2B edition中最長13個月）。 由於人員報告期間已到期，因此持續性僅限於報告期間。</li><li>**區段資格**：依預設，區段可延伸超過報告期間。<p>使用者建立區段時，可以選擇將區段限制在報告期間。</p></li><li>**工作階段計算**：工作階段可以超出報告期間。 </li><li>**衍生欄位轉換**：參考容器的任何衍生欄位函式都會使用報告視窗。<!--SME CHECK: Confirm that Session- and Person-scoped derived field functions (Deduplicate, Next or Previous, Summarize, Date Math) are limited to the reporting window in Workspace, or whether Session scope can extend beyond it like session calculation. ALSO: In the Segment qualification bullet, add a link to the new docs about limiting a segment to the reporting window.--></li></ul> | 固定<p>只有頻率視窗中的事件會包含在資料摘要中。 如需詳細資訊，請參閱上述&#x200B;**報告的時間範圍**。</p><p>落於頻率視窗之外、但位於處理視窗中的事件可能會影響資料摘要中的資料。 落在處理期間之前的事件通常無法處理。 處理視窗會限制下列因素：</p><ul><li>**Dimension持續性**：使用工作階段、人員報告時段或量度[有效期](/help/data-views/component-settings/persistence.md#expiration-settings)時，無法持續存在超過處理時段。 使用自訂時間[到期日](/help/data-views/component-settings/persistence.md#expiration-settings)時，在處理期間之後仍可存留，最遠可達維度上設定的到期日（在B2B edition中最長可達90天或13個月），與Workspace中相同。<p>**注意：**&#x200B;目前，自訂時間過期時間也僅限於處理期間。 即將支援超出處理期間的自訂時間。</p></li><li>**區段資格**：一律限於處理期間。</li><li>**工作階段計算**：一律限於處理期間。</li><li>**衍生欄位轉換**：參考容器的任何衍生欄位函式都會在資料摘要匯出中使用處理視窗。</li></ul> |
 
 >[!BEGINSHADEBOX]
 
@@ -45,7 +43,7 @@ ht-degree: 0%
 
 以下範例說明報表時段與處理時段之間的差異，如何造成Workspace報表與資料摘要傳送之間的資料差異。
 
-* **於**&#x200B;報告的時間範圍：使用者在10月1日有一個事件設定維度值，以及更多在10月之後的事件。 Workspace報表的報告期間從10月6日開始，其中包含10月1日事件，因為Workspace包含該月第一天的事件。 10月1日設定的值也可保留至報告期間的使用者事件。 具有從10月6日開始處理視窗的資料摘要傳送不會考慮10月1日事件，因此其設定的值不會持續至傳送中的使用者事件。
+* **報告的時間範圍**：報告期間為10月7日至11月5日的Workspace報告包含該30天內的所有事件。 11月5日的每日資料摘要傳送僅包含11月5日的事件，即使其處理期間涵蓋相同的30天。
 
 * **區段資格**： 45天前具有人員容器且今天有事件的使用者符合區段資格。 具有30天報告時段的Workspace報表包含使用者事件，因為區段預設會超出報告時段。 今天的資料摘要傳送不包含事件，因為區段資格僅限30天的處理期間。
 
