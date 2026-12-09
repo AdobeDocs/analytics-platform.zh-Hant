@@ -84,7 +84,7 @@ Content Analytics使用來自Experience Platform事件資料集的網頁和行�
 ![Content Analytics - 如何運作](assets/aca-overview-new-paid-media.gif)
 
 
-1. 當使用者造訪針對Content Analytics](config/configuration.md)、Experience Platform Web或Mobile SDK設定的網站或應用程式時，[會記錄曝光次數以及與內容的互動。
+1. 當使用者造訪針對Content Analytics[&#128279;](config/configuration.md)、Experience Platform Web或Mobile SDK設定的網站或應用程式時，會記錄曝光次數以及與內容的互動。
 付費媒體資料會每天從來源聯結器（例如，收集到Google和Meta）收集到資料集中。 Content Analytics會監視[已設定的付費媒體資料集](config/configuration.md)以取得新的非功能化資產和體驗，並使用廣告資料集中繼資料來撰寫體驗HTML。 該體驗HTML會以付費媒體體驗的形式與資產詳細資料結合。
 
 1. 身分和功能化服務會處理這些互動（來自網頁和行動裝置）和體驗（來自付費媒體）。 此程式包含擷取服務，可修訂定義互動的已設定URL的公開版本以及定義體驗的HTML。 對於這些擷取的URL和HTML，Identity Service會唯一識別體驗和資產。 此外，功能化服務會套用AI/ML服務，探索體驗和資產中繼資料及屬性。
