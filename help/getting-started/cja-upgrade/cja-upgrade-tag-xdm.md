@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Customer journeys
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: ff8dd2ce69882beaf23249929b0a3803dbec3550
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '1377'
-ht-degree: 95%
+source-wordcount: '1412'
+ht-degree: 90%
 ---
 # 將 XDM 資料收集邏輯新增至您的標記 {#upgrade-tag-xdm}
 
@@ -94,9 +94,7 @@ ht-degree: 95%
 
      ![使用頁面資訊建立資料元素](assets/create-dataelement-1.png)
 
-     或者，您也可以使用資料層變數的值，例如`pageName`和 [!UICONTROL JavaScript 變數] 資料元素類型來定義該資料元素。
-
-     ![使用 JavaScript 變數建立資料元素](assets/create-dataelement-2.png)
+     或者，如果您的網站使用[Adobe使用者端資料層](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview)，您可以改用資料層的值。 安裝Adobe Client Data Layer延伸模組，然後搭配路徑（例如`page.name`）使用其[資料層運算狀態](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state)資料元素型別。
 
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
 
@@ -184,7 +182,7 @@ Adobe Experience Platform 中的標籤會遵循規則型系統。 它們會尋�
 >
 >您可以在標籤中以各種方式使用規則來操控變數 (使用您的資料元素)。
 >
->如需詳細資訊，請參閱[規則](https://experienceleague.adobe.com/docs/experience-platform/tags/ui/rules.html?lang=zh-Hant)。
+>如需詳細資訊，請參閱[規則](https://experienceleague.adobe.com/docs/experience-platform/tags/ui/rules.html)。
 
 1. 使用您的 Adobe ID 認證登入 experience.adobe.com。
 
