@@ -13,7 +13,7 @@ feature_v2:
   - id: ae3aff40-b2f6-4df1-8c01-0b0720d1510f
     internal-label: AI Tools
   - id: d7a261eb-f9ac-4dd6-bd60-1637efcd3d36
-    internal-label: Conversation Insights (CJA)
+    internal-label: Conversation Insights
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 113a215e26092c65d6eaf2c321f60d3f3a5015b8
+source-git-commit: 90c5f500d78fb7a9ff92f33d6e5e7f7c1f1e5043
 workflow-type: tm+mt
 source-wordcount: '366'
 ht-degree: 6%
@@ -91,9 +91,9 @@ ht-degree: 6%
 
 1. 執行以下任一操作：
 
-   * 選取您要編輯的組態名稱。
-   * 選取您要編輯的組態旁邊的核取方塊，然後從藍色動作列選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯]**。
-   * 針對您要編輯的組態選取![更多](/help/assets/icons/More.svg)。 從內容功能表選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯]**。
+   * Select您要編輯的組態名稱。
+   * Select會勾選您要編輯之組態旁的核取方塊，然後從藍色動作列中選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯]**。
+   * Select ![更多](/help/assets/icons/More.svg)您想要編輯的設定。 從內容功能表選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯]**。
 
 1. 使用組態&#x200B;_&#x200B;**[&#128279;](./configure.md)對話方塊的**&#x200B;組態/_&#x200B;名稱來管理交談見解。
 
@@ -103,7 +103,7 @@ ht-degree: 6%
 
 1. 執行以下任一操作：
 
-   * 選取您要刪除之組態旁邊的核取方塊，然後從藍色動作列中選取![刪除](/help/assets/icons/Delete.svg) **[!UICONTROL 刪除]**。
-   * 針對您要編輯的組態選取![更多](/help/assets/icons/More.svg)。 從內容功能表選取![刪除](/help/assets/icons/Delete.svg) **[!UICONTROL 刪除]**。
+   * Select勾選您要刪除之組態旁的核取方塊，然後從藍色動作列中選取![刪除](/help/assets/icons/Delete.svg) **[!UICONTROL 刪除]**。
+   * Select ![更多](/help/assets/icons/More.svg)您想要編輯的設定。 從內容功能表選取![刪除](/help/assets/icons/Delete.svg) **[!UICONTROL 刪除]**。
 
 1. 在&#x200B;**[!UICONTROL 刪除組態]**&#x200B;對話方塊中，選取&#x200B;**[!UICONTROL 刪除]**&#x200B;以刪除組態。 選取「**[!UICONTROL 取消]**」進行取消。
