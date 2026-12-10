@@ -95,7 +95,7 @@ ht-degree: 6%
    * Select會勾選您要編輯之組態旁的核取方塊，然後從藍色動作列中選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯]**。
    * Select ![更多](/help/assets/icons/More.svg)您想要編輯的設定。 從內容功能表選取![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯]**。
 
-1. 使用組態&#x200B;_]**](./configure.md)對話方塊的[**[!UICONTROL 組態/_&#x200B;名稱來管理交談見解。
+1. 使用組態&#x200B;_&#x200B;**[&#128279;](./configure.md)對話方塊的**&#x200B;組態/_&#x200B;名稱來管理交談見解。
 
 ## 刪除設定
 
