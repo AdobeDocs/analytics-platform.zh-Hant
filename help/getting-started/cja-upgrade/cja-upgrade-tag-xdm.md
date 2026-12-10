@@ -94,7 +94,7 @@ ht-degree: 90%
 
      ![使用頁面資訊建立資料元素](assets/create-dataelement-1.png)
 
-     或者，如果您的網站使用[Adobe使用者端資料層](https://experienceleague.adobe.com/en/docs/experience-platform/collection/acdl/overview)，您可以改用資料層的值。 安裝Adobe Client Data Layer延伸模組，然後搭配路徑（例如`page.name`）使用其[資料層運算狀態](https://experienceleague.adobe.com/en/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state)資料元素型別。
+     或者，如果您的網站使用[Adobe使用者端資料層](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/collection/acdl/overview)，您可以改用資料層的值。 安裝Adobe Client Data Layer延伸模組，然後搭配路徑（例如`page.name`）使用其[資料層運算狀態](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state)資料元素型別。
 
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
 
@@ -182,7 +182,7 @@ Adobe Experience Platform 中的標籤會遵循規則型系統。 它們會尋�
 >
 >您可以在標籤中以各種方式使用規則來操控變數 (使用您的資料元素)。
 >
->如需詳細資訊，請參閱[規則](https://experienceleague.adobe.com/docs/experience-platform/tags/ui/rules.html)。
+>如需詳細資訊，請參閱[規則](https://experienceleague.adobe.com/docs/experience-platform/tags/ui/rules.html?lang=zh-Hant)。
 
 1. 使用您的 Adobe ID 認證登入 experience.adobe.com。
 
