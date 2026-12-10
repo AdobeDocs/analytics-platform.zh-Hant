@@ -81,10 +81,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3089'
-ht-degree: 97%
+source-wordcount: '3125'
+ht-degree: 96%
 ---
 # Customer Journey Analytics 功能支援
 
@@ -130,7 +130,7 @@ ht-degree: 97%
 | **異常偵測** | 完整支援 |
 | **資產轉移** | 完整支援 |
 | **歸因功能** | 完整支援 |
-| **機器人偵測** | [完整支援](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection) |
+| **機器人偵測** | 完整支援。 [資料流機器人偵測](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)在`botDetection.score`欄位中的每個事件中新增機器人分數，可讓您建立區段來包含或排除機器人資料。 您也可以使用[簡單機器人偵測](/help/data-views/derived-fields/derived-fields.md#botdetection)衍生欄位範本。 |
 | **計算量度** | 完整支援。 任何傳統 Analysis Workspace 中的現有計算量度都不會移植到 Customer Journey Analytics。 |
 | **行事曆事件** | 完整支援。 已將行事曆活動實施為 Workspace 內的[註解](/help/components/annotations/overview.md)。 |
 | **CSV 下載** | 完整支援 |

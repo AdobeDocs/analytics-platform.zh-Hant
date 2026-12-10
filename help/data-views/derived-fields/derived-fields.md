@@ -37,10 +37,10 @@ topic_v2:
     internal-label: Implementation
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '10578'
-ht-degree: 98%
+source-wordcount: '10616'
+ht-degree: 97%
 ---
 # 衍生欄位 {#derived-fields}
 
@@ -392,6 +392,8 @@ ht-degree: 98%
 ### 簡單的機器人偵測 {#botdetection}
 
 此函數範本會實作簡易機器人識別。
+
+如果您透過Edge Network收集資料，並啟用[資料流機器人偵測](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)，則您的事件已包含您可以直接分段的機器人分數。 請參閱[設定（區段）](/help/data-views/create-dataview.md#segment-settings)。
 
 +++ 詳細資料
 

@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 54%
+source-wordcount: '744'
+ht-degree: 52%
 ---
 # 升級替代方案：將資料層傳送至 Customer Journey Analytics {#data-collection-data-layer}
 
@@ -95,6 +95,8 @@ ht-degree: 54%
 將整個資料層傳送至Customer Journey Analytics的基本步驟如下：
 
 1. 設定您的實作，以在預計時間將資料傳送至 Adobe，並將 JSON 承載設定為您的完整資料層。
+
+   如果您的網站使用Adobe使用者端資料層，請在`data`物件中傳送其計算狀態。 請參閱[在資料串流](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/collection/acdl/web-sdk#data)中傳送資料層以進行對應。
 
 1. 將每個資料層元素對應至所需的 XDM 欄位。
 

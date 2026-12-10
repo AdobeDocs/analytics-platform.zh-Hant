@@ -45,10 +45,10 @@ topic_v2:
     internal-label: Data management
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '3516'
-ht-degree: 82%
+source-wordcount: '3551'
+ht-degree: 80%
 ---
 # 透過網頁SDK擷取資料
 
@@ -93,7 +93,7 @@ ht-degree: 82%
 
 1. 選取&#x200B;**[!UICONTROL 「建立結構」]**。
 
-1. 在建立架構精靈的選取類別步驟中：
+1. 在Select中，「建立結構描述」精靈的類別步驟：
 
    1. 選取「**[!UICONTROL 體驗活動]**」。
 
@@ -343,9 +343,7 @@ Web SDK會從Edge Network取得ECID，因此您不需要將[!UICONTROL Experienc
 
      ![使用頁面資訊建立資料元素](./assets/create-dataelement-1.png)
 
-     或者，您也可以使用資料層變數的值，例如`pageName`和 [!UICONTROL JavaScript 變數] 資料元素類型來定義該資料元素。
-
-     ![使用 JavaScript 變數建立資料元素](./assets/create-dataelement-2.png)
+     或者，如果您的網站使用[Adobe使用者端資料層](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/collection/acdl/overview)，您可以改用資料層的值。 安裝Adobe Client Data Layer延伸模組，然後搭配路徑（例如`page.name`）使用其[資料層運算狀態](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/tags/extensions/client/client-data-layer/data-element-types#computed-state)資料元素型別。
 
    - 選取&#x200B;**[!UICONTROL 「儲存」]**。
 

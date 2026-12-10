@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '399'
 ht-degree: 43%
 ---
 
@@ -33,14 +33,14 @@ ht-degree: 43%
 
 使用此頁面來比較關鍵屬性的Customer Journey Analytics報告和匯出工具，協助您根據分析或資料匯出需求選擇合適的工具。
 
-| 產品名稱和說明連結 | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [完整表格匯出](/help/analysis-workspace/export/export-cloud.md) | [資料摘要](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | BI 擴充功能 | 同事 |
+| 產品名稱和說明連結 | [Analysis Workspace](/help/analysis-workspace/home.md) | [Report Builder](/help/report-builder/rb-overview.md) | [完整表格匯出](/help/analysis-workspace/export/export-cloud.md) | [資料摘要](/help/components/exports/cja-data-feeds/data-feed-overview.md) | [API](https://developer.adobe.com/cja-apis/docs/) | MCP | BI 擴充功能 | Coworker |
 |---|---|---|---|---|---|---|---|---|
 | **存取方法** | 瀏覽器 | Microsoft Excel | 瀏覽器 | 透過瀏覽器進行設定 | RESTful API工具 | 與MCP相容的工具 | BI 工具 | 與MCP相容的工具 |
 | **資料顆粒度** | 彙總 | 彙總 | 彙總 | 事件 | 彙總 | 彙總 | 彙總 | 彙總 |
 | **可用的ECID** | 否 | 否 | 無 | 是 | 無 | 否 | 否 | 否 |
 | **可用時間戳記** | 否 | 否 | 無 | 是 | 無 | 否 | 否 | 否 |
 | **處理層級** | 完整處理 | 完整處理，並提供獨立的即時報表 | 完整處理 | 完整處理 | 完整處理 | 完整處理 | 完整處理 | 完整處理 |
-| **套用機器人篩選的位置** | 在[資料串流](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)內 | 在[資料串流](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)內 | 在[資料串流](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)內 | 在[資料串流](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)內 |  |  | 在[資料串流](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)和/或[CJA](/help/data-views/derived-fields/derived-fields.md#simple-bot-detection)內 | |
+| **套用機器人篩選的位置** <br> [了解更多](/help/data-views/create-dataview.md#segment-settings) | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 |
 | **可見列限制 (分頁前)** | 400 | 50,000 | 限制為 300 萬列、3,000 萬列、1.5 億列或 3 億列，視等級而定 | 相依於階層 | 50,000 | 50,000 | 50,000 | 50,000 |
 | **多個資料檢視** | 可以，一個專案可以包含來自多個資料檢視的資料 | 可以，一個專案可以包含來自多個資料檢視的資料 | 否，匯出只能包含來自一個資料檢視的資料 | 否，匯出只能包含來自一個資料檢視的資料 | 否，每個查詢只能參考一個資料檢視 | 否，每個查詢只能參考一個資料檢視 | 否，每個查詢只能參考一個資料檢視 | 是，如果使用者提示 |
 | **維度資料行數目** | 最多5個 | ? | 最多10 | 無限制 | 最多5個 | ? | ? | ? |

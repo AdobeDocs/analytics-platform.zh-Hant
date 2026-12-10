@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Governance
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: bee7d50a93c222e945f8a5f9a30e50a410d3f1f2
 workflow-type: tm+mt
-source-wordcount: '3192'
-ht-degree: 76%
+source-wordcount: '3274'
+ht-degree: 74%
 ---
 # 建立或編輯資料視圖
 
@@ -130,7 +130,7 @@ ht-degree: 76%
 
 <!-- markdownlint-enable MD034 -->
 
-選取&#x200B;**[!UICONTROL 啟用Data Insights Agent]**&#x200B;以啟用Data Insights Agent的資料檢視。 Data Insights Agent是創新型人工智慧交談代理程式，可協助您透過文字提示快速分析資料。 代理程式會使用您資料檢視中的元件，並使用您的實際資料，在Analysis Workspace中建置相關的視覺效果。
+Select **[!UICONTROL 啟用Data Insights Agent]**&#x200B;以啟用Data Insights Agent的資料檢視。 Data Insights Agent是創新型人工智慧交談代理程式，可協助您透過文字提示快速分析資料。 代理程式會使用您資料檢視中的元件，並使用您的實際資料，在Analysis Workspace中建置相關的視覺效果。
 
 
 ### 行事曆
@@ -182,7 +182,7 @@ ht-degree: 76%
 
 若要重新命名系統容器：
 
-1. 選取![編輯](/help/assets/icons/Edit.svg)以編輯容器的&#x200B;**[!UICONTROL 顯示名稱]**。
+1. Select ![編輯](/help/assets/icons/Edit.svg)以編輯容器的&#x200B;**[!UICONTROL 顯示名稱]**。
 1. 定義容器的新名稱。
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
 
@@ -197,16 +197,16 @@ ht-degree: 76%
 
 若要新增自訂容器：
 
-1. 選取&#x200B;**[!UICONTROL 新增自訂容器]**。
+1. Select **[!UICONTROL 新增自訂容器]**。
 1. 在&#x200B;**[!UICONTROL 新增容器]**&#x200B;對話方塊中：
-   1. 從&#x200B;**[!UICONTROL 容器]**&#x200B;下拉式功能表中選取容器。 例如： **[!UICONTROL productListItems.productCategories]**。 選取後，您會看到&#x200B;**[!UICONTROL 結構描述路徑]**&#x200B;和&#x200B;**[!UICONTROL 結構描述型別]**&#x200B;的更新值。
+   1. 從&#x200B;**[!UICONTROL Container]**&#x200B;下拉式功能表Select容器。 例如： **[!UICONTROL productListItems.productCategories]**。 選取後，您會看到&#x200B;**[!UICONTROL 結構描述路徑]**&#x200B;和&#x200B;**[!UICONTROL 結構描述型別]**&#x200B;的更新值。
 
    1. 輸入容器的&#x200B;**[!UICONTROL 顯示名稱]**。 例如：`Product Categories`。
    1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
 
 若要編輯自訂容器：
 
-1. 在&#x200B;**[!UICONTROL 顯示名稱]**&#x200B;資料行中，為自訂容器選取![更多](/help/assets/icons/More.svg)。
+1. 在&#x200B;**[!UICONTROL 顯示名稱]**&#x200B;欄中自訂容器的Select ![更多](/help/assets/icons/More.svg)。
 1. 從內容選單中選取 ![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 「編輯」]**。
 1. 在&#x200B;**[!UICONTROL 編輯容器]**&#x200B;對話方塊中：
    1. 修改&#x200B;**[!UICONTROL 容器]**&#x200B;或&#x200B;**[!UICONTROL 顯示名稱]**&#x200B;或兩者。
@@ -214,8 +214,8 @@ ht-degree: 76%
 
 若要刪除自訂容器：
 
-1. 在[顯示名稱]欄中選取自訂容器的![更多](/help/assets/icons/More.svg)。
-1. 從內容功能表中選取![刪除](/help/assets/icons/Delete.svg) **[!UICONTROL 刪除]**。
+1. 在「顯示名稱」欄位中，自訂容器的Select ![更多](/help/assets/icons/More.svg)。
+1. Select ![從內容功能表刪除](/help/assets/icons/Delete.svg) **[!UICONTROL 刪除]**。
 
    >[!NOTE]
    >
@@ -224,9 +224,9 @@ ht-degree: 76%
 
 若要變更自訂容器清單：
 
-1. 選取![資料行設定](/help/assets/icons/ColumnSetting.svg)。
+1. Select ![資料行設定](/help/assets/icons/ColumnSetting.svg)。
 1. 在&#x200B;**[!UICONTROL 自訂資料表]**&#x200B;中：
-   1. 選取要顯示的欄。
+   1. Select要顯示的欄。
    1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
 
 
@@ -269,7 +269,7 @@ ht-degree: 76%
 
 ### 複製量度或維度
 
-複製量度或維度然後修改特定的設定是從單一結構描述欄位建立多個量度或維度的有效方式。 選取右上方的量度或維度名稱底下的[!UICONTROL 複製]設定。 修改新的量度或維度，並使用更具說明性的名稱來儲存它。
+複製量度或維度然後修改特定的設定是從單一結構描述欄位建立多個量度或維度的有效方式。 Select右上方的量度或維度名稱底下的[!UICONTROL 複製]設定。 修改新的量度或維度，並使用更具說明性的名稱來儲存它。
 
 ### 篩選結構描述欄位或資料集
 
@@ -340,8 +340,8 @@ ht-degree: 76%
 
   * **[!UICONTROL 資料類型]** - 您可以選取下列一個或多個資料類型：[!UICONTROL 字串]、[!UICONTROL 整數]、[!UICONTROL 短整數]、[!UICONTROL 布林值]、[!UICONTROL 雙精度]、[!UICONTROL 位元組]、[!UICONTROL 長整數]、[!UICONTROL 日期]或[!UICONTROL 日期時間]。
   * **[!UICONTROL 資料集]** - 選取一個或多個資料集。
-  * **[!UICONTROL 資料控管]**：從[!UICONTROL 自訂標籤]、[!UICONTROL 合約標籤]、[!UICONTROL 身分標籤]、[!UICONTROL 敏感度標籤]、[!UICONTROL 合作夥伴生態系統]或[!UICONTROL 原則]子類別中選取一或多個標籤。
-  * **[!UICONTROL 其他]** — 選取下列一或多個選項：
+  * **[!UICONTROL 資料控管]**： Select一或多個來自[!UICONTROL 自訂標籤]、[!UICONTROL 合約標籤]、[!UICONTROL 身分標籤]、[!UICONTROL 敏感度標籤]、[!UICONTROL 合作夥伴生態系統]或[!UICONTROL 原則]子類別的標籤。
+  * **[!UICONTROL 其他]** - Select下列一或多個選項：
 
     * [!UICONTROL 包含資料]
 
@@ -363,7 +363,7 @@ ht-degree: 76%
 
    ![資料視圖設定](assets/dataview-settings.png)
 
-1. 設定區段以套用於整個資料釋圖。 請參閱下方的[設定 (區段)](#settings-filters)。
+1. 設定區段以套用於整個資料釋圖。 請參閱下方的[設定 (區段)](#segment-settings)。
 1. 設定工作階段逾時和量度。 請參閱下方的「[工作階段設定](#session-settings)」。
 
 1. 選取「**[!UICONTROL 儲存並繼續]**」，繼續設定新的或現有的資料視圖。 選取「**[!UICONTROL 儲存]**」，儲存現有資料視圖的設定。
@@ -371,6 +371,8 @@ ht-degree: 76%
 ### 設定 (區段) {#segment-settings}
 
 您可以新增套用至整個資料釋圖的區段。 此區段將套用至您在 Workspace 中執行的任何報告。 自左側邊欄的元件將區段拖曳至「**[!UICONTROL 新增區段]**」欄位。
+
+例如，如果您透過Edge Network收集資料，並啟用[資料流機器人偵測](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection)，則每個事件都在`botDetection.score`欄位中包含從`0`到`1`的機器人分數。 將此欄位新增至您的資料檢視作為量度，然後建立區段，排除該量度大於或等於您選擇之臨界值的事件。 在此處新增該區段，以從使用此資料檢視的每個報表中排除機器人流量。
 
 ### 工作階段設定
 
