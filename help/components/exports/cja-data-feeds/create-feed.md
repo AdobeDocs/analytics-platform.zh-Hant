@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: ec6599d9d27a12ad53d65f4aa16a450cb03efa1c
+source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
 workflow-type: tm+mt
-source-wordcount: '4292'
+source-wordcount: '4344'
 ht-degree: 14%
 ---
 # 建立資料摘要
@@ -44,6 +44,8 @@ ht-degree: 14%
 * 傳送資料的頻率（包括擷取延遲抵達事件的處理延遲）
 
 在建立資料摘要之前，務必先對資料摘要有基本的了解，並確認您已滿足所有先決條件。 如需詳細資訊，請參閱[資料摘要概觀](data-feed-overview.md)。
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
 
 ## 建立並設定資料摘要 {#create-and-configure-data-feed}
 
@@ -199,7 +201,7 @@ ht-degree: 14%
    | [!UICONTROL **到期日**] <br/>僅供即時摘要使用 | 資料摘要到期且不再執行的日期。 日期取決於資料檢視的時區。 |
    | [!UICONTROL **結束日期**]<br/>&#x200B;僅供回填摘要使用 | 資料摘要結束的日期。 結束日期不能為未來日期。 日期取決於資料檢視的時區。 |
    | [!UICONTROL **頻率**]<br/>&#x200B;僅適用於即時摘要 | Select資料摘要的傳送頻率。 時間戳記屬於頻率視窗的事件會包含在資料摘要傳送中。 <p>Select中加入1小時資料或1天資料。</p><ul><li>**每日**：摘要包含一整天的資料，從資料檢視時區的午夜到午夜。</li><li>**小時**：摘要包含一個小時的資料量。</li></ul> <p>每個傳送也會使用滾動式30天處理期間（前導並包括頻率期間），來限定區段、計算工作階段及保留維度值。 處理期間和&#x200B;[!UICONTROL **處理延遲**]&#x200B;設定都會影響包含哪些事件。 如需詳細資訊，請參閱[瞭解處理期間](#data-feed-processing-window)和[瞭解處理延遲](#data-feed-processing-delay)。</p> |
-   | [!UICONTROL **處理延遲**] | Customer Journey Analytics 在處理資料摘要檔案前的等待時間。 在處理延遲期間延遲送達的任何事件，都會納入資料摘要。 <p>選擇夠長的延遲，讓連線中最慢的資料完成處理。 如果延遲時間太短，仍在處理中的資料就不會納入資料摘要檔案。</p><p>處理延遲下限為2小時。 預設是以您連線中的資料集為基礎。 例如，如果啟用拼接，預設值為6小時。 有些型別的資料需要較長的延遲。 您選擇的延遲取決於連線中的資料型別，例如串流、批次、拼接、查詢或設定檔資料。</p><p>在設定此選項之前，請參閱以下章節中說明的詳細資訊和範例，[瞭解處理延遲](#data-feed-processing-delay)。</p> |
+   | [!UICONTROL **處理延遲**] | Customer Journey Analytics 在處理資料摘要檔案前的等待時間。 在處理延遲期間延遲送達的任何事件，都會納入資料摘要。 <p>選擇夠長的延遲，讓連線中最慢的資料完成處理。 如果延遲時間太短，仍在處理中的資料就不會納入資料摘要檔案。</p><p>處理延遲下限為2小時。 預設值取決於您的連線是否包含Analytics來源聯結器資料集，以及拼接是否已啟用。 有些型別的資料需要較長的延遲。 您選擇的延遲取決於連線中的資料型別，例如串流、批次、拼接、查詢或設定檔資料。</p><p>在設定此選項之前，請參閱以下章節中說明的詳細資訊和範例，[瞭解處理延遲](#data-feed-processing-delay)。</p> |
    | [!UICONTROL **壓縮格式**] | Select為傳送到雲端目的地的Parquet輸出檔案提供的壓縮格式。 從下列格式中選擇：<ul><li>[!UICONTROL **快取**]：檔案大小適中，可快速壓縮與解壓縮。 受到現代化資料平台（例如BigQuery、Snowflake和Apache Spark）的廣泛支援。</li><li>[!UICONTROL **GZip**]：廣泛相容，包括本機不支援Snappy的工具。 如果您的下游管道需要廣泛認可的壓縮標準，則建議使用。</li><li>[!UICONTROL **Z標準(Zstd)**]：快速解壓縮的高壓縮效率。 如果優先考慮檔案大小最小化，且您的工具支援Zstd，則適合使用。</li></ul><p>所有格式都會壓縮每個Parquet檔案中的資料，一次壓縮一欄，因此您的資料倉儲仍可讀取查詢所需的欄。</p><p>如需有關Parquet的優點以及如何在傳送檔案後查詢或載入檔案的資訊，請參閱[在資料摘要中使用Parquet檔案](/help/components/exports/cja-data-feeds/df-parquet.md)。</p> |
 
 1. 在&#x200B;[!UICONTROL **傳遞**]&#x200B;標籤的&#x200B;[!UICONTROL **目的地**]&#x200B;區段中，設定您要傳送資料的目的地。
@@ -346,7 +348,16 @@ ht-degree: 14%
 
 選擇足夠長的處理延遲，讓連線中最慢的資料完成兩個階段。 如果延遲時間太短，仍在處理中的資料就不會納入資料摘要檔案。
 
-當您建立資料摘要時，處理延遲會根據連線中的資料集預設為建議值。 例如，如果連線已啟用拼接，預設值為6小時。 您可以選擇更短的延遲，最少2小時，但會出現警告，因為某些資料可能未包含在資料摘要中。
+當您建立資料摘要時，處理延遲會根據連線中的資料集預設為建議值。 基本延遲為2小時。 加入Analytics來源聯結器資料集將新增2小時，且為任何資料集啟用拼接功能將新增4小時：
+
+| 您連線中的資料集 | 預設處理延遲 |
+|---|---|
+| 至少一個Analytics來源聯結器資料集和至少一個拼接資料集 | 8 小時 |
+| 至少有一個Analytics來源聯結器資料集，沒有拼接的資料集 | 4 小時 |
+| 至少一個拼接資料集，沒有Analytics來源聯結器資料集 | 6 小時 |
+| 沒有拼接資料集，也沒有Analytics來源聯結器資料集 | 2 小時 |
+
+您可以選擇更短的延遲，最少2小時，但會出現警告，因為某些資料可能未包含在資料摘要中。
 
 #### 階段1：資料到達Experience Platform資料湖
 
@@ -355,8 +366,6 @@ ht-degree: 14%
 * **來自Edge Network或串流擷取的事件資料集**：資料通常會在60分鐘內到達資料湖（請參閱[延遲](/help/technotes/guardrails.md#latencies)）。
 
 * **Analytics來源聯結器資料集**：資料通常會在2.25小時內到達資料湖（請參閱[延遲](/help/technotes/guardrails.md#latencies)）。
-
-  <!--Default delay for Analytics source connector datasets is TBD (Oct 19 decision); add when confirmed.-->
 
 * **來自其他來源聯結器的資料集**：延遲因來源聯結器和批次傳送時間而異。 Experience Platform中的上游處理（例如「資料準備」）可以新增更多時間。
 
@@ -378,7 +387,7 @@ ht-degree: 14%
 
 * **非拼接資料集**：這最多可能需要90分鐘（請參閱[延遲](/help/technotes/guardrails.md#latencies)）。
 
-* **拼接資料集**：在非拼接資料集所需的90分鐘基礎上，拼接最多可新增4小時（請參閱[延遲](/help/technotes/guardrails.md#latencies)）。 如果已為連線啟用銜接，預設延遲為6小時。 拼接重播更新的資料通常不包含在已處理的資料摘要檔案中。
+* **拼接資料集**：在非拼接資料集所需的90分鐘基礎上，拼接最多可新增4小時（請參閱[延遲](/help/technotes/guardrails.md#latencies)）。 拼接重播更新的資料通常不包含在已處理的資料摘要檔案中。
 
 >[!BEGINSHADEBOX]
 
