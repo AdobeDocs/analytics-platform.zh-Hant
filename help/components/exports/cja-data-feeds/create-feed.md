@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: a0a98bb46e4229eb163e8df334d0907c1b52f682
+source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
 workflow-type: tm+mt
 source-wordcount: '4344'
 ht-degree: 14%
@@ -353,8 +353,8 @@ ht-degree: 14%
 | 您連線中的資料集 | 預設處理延遲 |
 |---|---|
 | 至少一個Analytics來源聯結器資料集和至少一個拼接資料集 | 8 小時 |
-| 至少有一個Analytics來源聯結器資料集，沒有拼接的資料集 | 4 小時 |
 | 至少一個拼接資料集，沒有Analytics來源聯結器資料集 | 6 小時 |
+| 至少有一個Analytics來源聯結器資料集，沒有拼接的資料集 | 4 小時 |
 | 沒有拼接資料集，也沒有Analytics來源聯結器資料集 | 2 小時 |
 
 您可以選擇更短的延遲，最少2小時，但會出現警告，因為某些資料可能未包含在資料摘要中。
