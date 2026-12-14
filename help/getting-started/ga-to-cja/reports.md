@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: cd12bd7f6943be6c58694af1374d32a1639d1578
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '3202'
+source-wordcount: '3201'
 ht-degree: 0%
 ---
 
@@ -63,7 +63,7 @@ GA4的「使用者贏取」報表使用首次接觸歸因，將每位使用者�
 
 1. 將&#x200B;**[!UICONTROL 行銷管道]**&#x200B;維度拖曳至[[!UICONTROL 自由表格]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md)。
 2. 以滑鼠右鍵按一下量度欄標題，然後選取&#x200B;**[!UICONTROL 使用非預設歸因模型]**。
-3. 選取回溯時段適合您分析的&#x200B;**[!UICONTROL 首次接觸]**。
+3. Select **[!UICONTROL 首次接觸]**，其回顧期間適合您的分析。
 
 或者，使用[[!UICONTROL 歸因]面板](/help/analysis-workspace/c-panels/attribution.md)進行首次接觸與上次接觸管道效能的並排比較。
 
@@ -92,12 +92,12 @@ GA4的「歸因」報表（在Advertising底下）會顯示不同管道對轉換
 
 在Analysis Workspace中，使用[[!UICONTROL 歸因]面板](/help/analysis-workspace/c-panels/attribution.md)：
 
-1. 選取「面板」圖示，並將&#x200B;**[!UICONTROL 歸因]**&#x200B;面板拖曳至畫布上。
+1. Select「面板」圖示，並將&#x200B;**[!UICONTROL 歸因]**&#x200B;面板拖曳至畫布上。
 2. 將「**[!UICONTROL 行銷管道]**」維度拖曳至「**[!UICONTROL 新增Dimension]**」方塊。
 3. 將您的轉換量度（例如購買事件）拖曳至「**[!UICONTROL 新增量度]**」方塊。
 4. 選取「**[!UICONTROL 建置]**」。
 
-[!UICONTROL 歸因面板]會產生模型比較表和[!UICONTROL 管道流量]視覺效果，顯示訪客在轉換前所採用的最上層路徑。 選取&#x200B;**[!UICONTROL 新增模型]**&#x200B;以同時比較多個歸因模型。
+[!UICONTROL 歸因面板]會產生模型比較表和[!UICONTROL 管道流量]視覺效果，顯示訪客在轉換前所採用的最上層路徑。 Select **[!UICONTROL 新增模型]**&#x200B;以同時比較多個歸因模型。
 
 +++
 
@@ -168,7 +168,7 @@ GA4的Purchase journey報告會顯示使用者在您購物funnel中的移動方�
 
 在Analysis Workspace中，使用[**[!UICONTROL 流失]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md)視覺效果：
 
-1. 選取「視覺效果」圖示，並將&#x200B;**[!UICONTROL 流失]**&#x200B;視覺效果拖曳至畫布上。
+1. Select「視覺效果」圖示，並將「**[!UICONTROL 流失]**」視覺效果拖曳至畫布上。
 2. 找出&#x200B;**[!UICONTROL 頁面]**&#x200B;維度，並將其展開以顯示個別頁面值。
 3. 將第一個funnel步驟（例如產品頁面）拖曳至第一個&#x200B;**[!UICONTROL 新增接觸點]**&#x200B;位置。
 4. 繼續為每個步驟新增接觸點。
@@ -207,8 +207,8 @@ GA4的「保留概觀」報告結合多種保留檢視 — 新的與回訪的使
 
 **一段時間內的保留率**：使用[**[!UICONTROL 同類群組表格]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md)視覺效果：
 
-1. 選取「視覺效果」圖示，並將&#x200B;**[!UICONTROL 同類群組表格]**&#x200B;拖曳至畫布上。
-2. 將&#x200B;**[!UICONTROL 人員]**&#x200B;量度拖曳至[包含]和[回訪條件]欄位，然後選取[建置]&#x200B;**&#x200B;**。
+1. Select「視覺效果」圖示，並將&#x200B;**[!UICONTROL 同類群組表格]**&#x200B;拖曳至畫布上。
+2. 將&#x200B;**[!UICONTROL 人員]**&#x200B;量度拖曳至[包含]和[回訪條件]欄位，然後選取[建置]****。
 
 [!UICONTROL 同類群組表格]會依初始期間將使用者分組，並追蹤後續期間的回訪行為；包含、回訪及詳細程度條件皆可設定。
 
@@ -244,7 +244,7 @@ GA4的技術報告會顯示瀏覽器、作業系統、熒幕解析度和裝置�
 
 >[!NOTE]
 >
->由於現代瀏覽器已減少使用者代理字串中的詳細資訊，因此完整且準確的值取決於是否要在您的網頁SDK設定中收集[使用者代理使用者端提示](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/collection/use-cases/client-hints)。
+>由於現代瀏覽器已減少使用者代理字串中的詳細資訊，因此完整且準確的值取決於是否要在您的網頁SDK設定中收集[使用者代理使用者端提示](https://experienceleague.adobe.com/en/docs/experience-platform/collection/use-cases/client-hints)。
 
 +++
 
@@ -266,7 +266,7 @@ GA4的Funnel探索會定義一系列步驟，並測量每個步驟的完成和�
 
 在Analysis Workspace中，使用[**[!UICONTROL 流失]**](/help/analysis-workspace/visualizations/fallout/fallout-flow.md)視覺效果：
 
-1. 選取「視覺效果」圖示，並將&#x200B;**[!UICONTROL 流失]**&#x200B;視覺效果拖曳至畫布上。
+1. Select「視覺效果」圖示，並將「**[!UICONTROL 流失]**」視覺效果拖曳至畫布上。
 2. 將代表您第一個步驟的維度、量度或區段拖曳至第一個&#x200B;**[!UICONTROL 新增接觸點]**&#x200B;位置。
 3. 繼續為序列中的每個後續步驟新增接觸點。
 
@@ -280,7 +280,7 @@ GA4的路徑探索（Universal Analytics稱為此使用者流程）可視覺化�
 
 在Analysis Workspace中，使用[**[!UICONTROL 流量]**](/help/analysis-workspace/visualizations/c-flow/flow.md)視覺效果：
 
-1. 選取「視覺效果」圖示，並將&#x200B;**[!UICONTROL 流量]**&#x200B;視覺效果拖曳至畫布上。
+1. Select「視覺效果」圖示，並將&#x200B;**[!UICONTROL 流量]**&#x200B;視覺效果拖曳至畫布上。
 2. 從您要路徑處理的維度中拖曳一個值（例如&#x200B;**[!UICONTROL Page]**&#x200B;或&#x200B;**[!UICONTROL 事件型別]**&#x200B;值）至流程中心。
 3. 視覺效果會顯示使用者在該時間點之前和之後所做的動作。
 
@@ -294,7 +294,7 @@ GA4的區段重疊探索會顯示多個使用者區段如何相交，並以文�
 
 在Analysis Workspace中，使用[**[!UICONTROL Venn]**](/help/analysis-workspace/visualizations/venn.md)視覺效果：
 
-1. 選取「視覺效果」圖示，並將&#x200B;**[!UICONTROL Venn]**&#x200B;視覺效果拖曳至畫布上。
+1. Select「視覺效果」圖示，然後將「**[!UICONTROL 文氏圖表]**」視覺效果拖曳至畫布上。
 2. 從「元件」面板最多拖曳三個區段至視覺效果。
 
 文氏圖表顯示交集大小，下方的[[!UICONTROL 自由表格]](/help/analysis-workspace/visualizations/freeform-table/freeform-table.md)顯示基礎資料。
@@ -307,7 +307,7 @@ GA4的同類群組探索會根據共用特徵（通常是贏取日期）將使�
 
 在Analysis Workspace中，使用[**[!UICONTROL 同類群組表格]**](/help/analysis-workspace/visualizations/cohort-table/cohort-analysis.md)視覺效果：
 
-1. 選取「視覺效果」圖示，並將&#x200B;**[!UICONTROL 同類群組表格]**&#x200B;拖曳至畫布上。
+1. Select「視覺效果」圖示，並將&#x200B;**[!UICONTROL 同類群組表格]**&#x200B;拖曳至畫布上。
 2. 將&#x200B;**[!UICONTROL 人員]**&#x200B;量度拖曳至「包含」和「回訪條件」欄位。
 3. 選取「**[!UICONTROL 建置]**」。
 
@@ -404,7 +404,7 @@ GA4的&#x200B;**新使用者**&#x200B;會計入其首次工作階段在所選日
 
 GA4的&#x200B;**跳出率**&#x200B;是未參與的工作階段百分比（少於10秒、無主要事件、少於2次頁面檢視）。 這是參與率的反比。
 
-Customer Journey Analytics的&#x200B;**[!UICONTROL 跳出率]**&#x200B;量度預設使用不同的定義，並可根據資料檢視設定。 這些差異會產生截然不同的數字，以測量不同的行為。
+Customer Journey Analytics未提供立即可用的&#x200B;**[!UICONTROL 跳出率]**&#x200B;量度。 您可以為每個資料檢視設定跳出率量度的定義。
 
 若要在Customer Journey Analytics中逼近GA4的跳出率，請建置參與率量度，並使用定義為`1 - Engagement Rate`的第二個計算量度將其反轉。 如需逐步建置，請參閱[參與的工作階段](compare-data.md#engagement-rate)。
 
