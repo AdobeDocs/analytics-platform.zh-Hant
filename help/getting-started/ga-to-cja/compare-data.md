@@ -22,9 +22,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 86424aaa6a40c7d3fb4f8ae6559f9ec2dfa4c6dd
+source-git-commit: ca72ed92ca28fe546e8e4e669e5139c3fc0986f4
 workflow-type: tm+mt
-source-wordcount: '1297'
+source-wordcount: '1259'
 ht-degree: 0%
 ---
 
@@ -57,9 +57,7 @@ Customer Journey Analytics沒有內建的參與工作階段量度或維度；您
 
 ### 跳出率
 
-在GA4中，跳出與參與工作階段相反，因此GA4的跳出率等於`1 - Engagement Rate`。 在Customer Journey Analytics中使用該公式將其建置為第二個計算量度。
-
-Customer Journey Analytics也提供內建的&#x200B;**[!UICONTROL 跳出率]**&#x200B;量度，但其預設定義不同：它會計算只記錄單一事件的工作階段，這與GA4對許多網站的定義在方向相反。 比較GA4的跳出率與預設[!UICONTROL 跳出率]量度（而非您的`1 - Engagement Rate`計算），會產生截然不同的數字。
+在GA4中，跳出與參與工作階段相反，因此GA4的跳出率等於`1 - Engagement Rate`。 Customer Journey Analytics未提供立即可用的&#x200B;**[!UICONTROL 跳出率]**&#x200B;量度。 您可以為每個資料檢視設定與GA4定義類似的跳出率量度定義。
 
 >[!TIP]
 >
