@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
+source-git-commit: 95fa3554038b5e0e9336b8685a19c8fb783a8058
 workflow-type: tm+mt
-source-wordcount: '11011'
-ht-degree: 86%
+source-wordcount: '11058'
+ht-degree: 85%
 ---
 # 建立或編輯連線 {#create-or-edit-a-connection}
 
@@ -728,27 +728,6 @@ ht-degree: 86%
 
 #### 事件資料集 {#event-dataset-settings}
 
-<!-- RIdM: Lengthy contextual help due to not yey allowed public facing docs. Modify when public facing docs are allowed. -->
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter"
->title="啟用列篩選"
->abstract="列篩選器會決定要將哪些事件攝取到 Customer Journey Analytics 中。 系統只會擷取符合包含規則的事件。 所有其他事件會永久排除，無法用於Customer Journey Analytics中的報告、細分或分析。<ul><li>您最多可建立 10 個篩選器。</li><li> 篩選器的變更只會套用至變更後攝取的新資料，而不會回溯地影響先前攝取的資料或觸發歷史回填。</li></ul>"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_field"
->title="欄位"
->abstract="來自資料集的Select欄位以用於條件。 您可以使用任何類型的任何欄位。"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_operator"
->title="條件"
->abstract="選取運算子。 運算子可用來根據值驗證所選欄位。"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_values"
->title="值"
->abstract="輸入一個或多個值。 系統會使用確切的字串值。 請使用逗號來分隔值。 每個逗號分隔的值都會視為相異，並包含在條件中。"
 
 事件資料集的特定設定取決於連線類型。
 
@@ -791,43 +770,67 @@ ht-degree: 86%
 
 ##### 啟用列篩選
 
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter"
+>title="啟用列篩選"
+>abstract="列篩選器會決定要將哪些事件攝取到 Customer Journey Analytics 中。 系統只會擷取相符的事件；其他所有事件則會永久排除，不適用於報表、細分或分析。<ul><li>您最多可建立 10 個篩選器。</li><li> 條件的變更只會套用至新資料，而不會回溯影響先前擷取的資料或觸發歷史回填。</li></ul>"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_field"
+>title="欄位"
+>abstract="來自資料集的Select欄位以用於條件。 您可以使用任何類型的任何欄位。"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_operator"
+>title="條件"
+>abstract="選取運算子。 運算子可用來根據值驗證所選欄位。"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_values"
+>title="值"
+>abstract="輸入一個或多個值。 系統會使用確切的字串值。 請使用逗號來分隔值。 每個逗號分隔的值都會視為相異，並包含在條件中。"
+
+列篩選功能會限制從事件資料集擷取的資料量，進而限制Customer Journey Analytics事件容器中可用來報告和分析的資料。 如果您不希望事件資料集中的特定資料可在Customer Journey Analytics中使用，可考慮使用列篩選功能。
+
 {{release-limited-testing-section}}
 
 若要決定要將哪些事件擷取至Customer Journey Analytics，請啟用列篩選。 系統只會擷取符合您條件的事件。 所有其他事件會永久排除，無法用於Customer Journey Analytics中的報告、細分或分析。
 
 * 您最多可以建立10個條件。
-* 對列篩選條件所做的變更，只會套用至變更後擷取的新資料，而不會回溯影響先前擷取的資料，也不會觸發歷史回填。
+* 對列篩選條件所做的變更只會套用至變更後擷取的新資料，不會影響先前的資料或觸發歷史回填。
 
 >[!CAUTION]
 >
 >請謹慎使用列篩選。 無法透過移除篩選器來復原擷取期間排除的列。 復原排除的歷史資料需要完全回填。
 >
 
+若要啟用列篩選，請選取&#x200B;**[!UICONTROL 啟用列篩選]**。 然後，您可以新增、修改、合併和刪除條件。
+
+![啟用資料列篩選](./assets/enable-row-filtering.png)
+
+* 若要新增條件：
+
+  1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 新增條件]**。
+  1. 提供條件的詳細資料。
+     1. 若要從事件資料中選取欄位，請使用&#x200B;**[!UICONTROL 欄位]**&#x200B;下拉式功能表。 與事件資料集相關聯的結構描述中所定義的所有欄位都可供選取。
+     1. 若要選取運運算元，請使用&#x200B;**[!UICONTROL 運運算元]**&#x200B;下拉式功能表。 您可以選取：
+        * **[!UICONTROL 等於]**。 包括所選欄位等於指定值的列。
+        * **[!UICONTROL 等於任何]**。 包括所選欄位等於任何指定值的列。
+        * **[!UICONTROL 不等於]**。 包含所選欄位不等於指定值的列。
+        * **[!UICONTROL 不等於]**&#x200B;的任何。 包括所選欄位不等於任何指定值的列。
+     1. 輸入一個或多個值。 系統會使用完全相同的字串值。 請使用逗號(`,`)來分隔值。 每個逗號分隔的值都會視為相異，並包含在條件中。 綠色的![核取記號](/help/assets/icons/Checkmark.svg)表示有效的輸入。
+
+* 若要刪除條件：
+
+  * 條件中的Select ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
+
+* 若要合併條件，請執行下列動作：
+
+  * 每個額外的條件都以運運算元&#x200B;**[!UICONTROL AND]**&#x200B;或&#x200B;**[!UICONTROL OR]**&#x200B;聯結到前面的條件。 Select運運算元可在值之間切換。
+
 儲存連線後，針對任何事件資料集啟用的列篩選將套用至從該時間點開始擷取的新列。 Customer Journey Analytics中現有的目前內嵌列不會更新。
 
 系統不會自動重新處理現有內嵌的歷史資料。 如果需要將列篩選條件套用至歷史資料，則需要資料集回填。 目前，歷史回填需要工程部門的協助，客戶無法直接啟動歷史回填。
-
-
-![啟用資料列篩選](./assets/enable-row-filtering.png)
-若要新增條件：
-
-1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 新增條件]**。
-1. 提供條件的詳細資料。
-   1. 若要從事件資料中選取欄位，請使用&#x200B;**[!UICONTROL 欄位]**&#x200B;下拉式功能表。 與事件資料集相關聯的結構描述中所定義的所有欄位都可供選取。
-   1. 若要選取運運算元，請使用&#x200B;**[!UICONTROL 運運算元]**&#x200B;下拉式功能表。 您可以選取：
-      * **[!UICONTROL 等於]**。 包括所選欄位等於指定值的列。
-      * **[!UICONTROL 等於任何]**。 包括所選欄位等於任何指定值的列。
-      * **[!UICONTROL 不等於]**。 包含所選欄位不等於指定值的列。
-      * **[!UICONTROL 不等於]**&#x200B;的任何。 包括所選欄位不等於任何指定值的列。
-   1. 輸入一個或多個值。 系統會使用完全相同的字串值。 請使用逗號(`,`)來分隔值。 每個逗號分隔的值都會視為相異，並包含在條件中。 綠色的![核取記號](/help/assets/icons/Checkmark.svg)表示有效的輸入。
-
-若要刪除條件：
-
-* 條件中的Select ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
-
-若要合併條件，請執行下列動作：
-
-* 每個額外的條件都以運運算元&#x200B;**[!UICONTROL AND]**&#x200B;或&#x200B;**[!UICONTROL OR]**&#x200B;聯結到前面的條件。 Select運運算元可在值之間切換。
 
 #### 輪廓資料集
 
@@ -998,7 +1001,7 @@ ht-degree: 86%
 
 ![連線圖](assets/connectionmap.png)
 
-此地圖可協助您更清楚瞭解您如何定義連線。 以及如何使用容器和識別碼來設定事件、設定檔、查詢和摘要資料集之間的關係。
+此地圖可協助您瞭解您如何定義連線。 以及如何使用容器和識別碼來設定事件、設定檔、查詢和摘要資料集之間的關係。
 
 
 ## 使用數值欄位做為查閱鍵和查閱值 {#numeric}
