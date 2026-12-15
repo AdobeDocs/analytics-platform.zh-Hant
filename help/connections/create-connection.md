@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 7ffe9c7b8c59bbc67c4692f08ae3f6d14117c9f5
+source-git-commit: 95fa3554038b5e0e9336b8685a19c8fb783a8058
 workflow-type: tm+mt
-source-wordcount: '11011'
-ht-degree: 86%
+source-wordcount: '11058'
+ht-degree: 85%
 ---
 # 建立或編輯連線 {#create-or-edit-a-connection}
 
@@ -205,7 +205,7 @@ ht-degree: 86%
 
 >[!BEGINSHADEBOX]
 
-如需示範影片，請參閱![VideoCheckout](/help/assets/icons/VideoCheckedOut.svg) [連線至資料來源](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"}。
+如需示範影片，請參閱![VideoCheckout](/help/assets/icons/VideoCheckedOut.svg) [連線至資料來源](https://experienceleague.adobe.com/en/docs/customer-journey-analytics-learn/tutorials/connections/connecting-customer-journey-analytics-to-data-sources-in-platform){target="_blank"}。
 
 >[!ENDSHADEBOX]
 
@@ -532,7 +532,7 @@ ht-degree: 86%
 |---|---|---|---|---|
 | **[!UICONTROL 事件]** | 代表及時事件的資料。 例如網站造訪、互動、交易、POS 資料、調查資料、廣告印象資料等。 該資料可能是典型的點按資料流資料，包含客戶 ID 或 Cookie ID 以及時間戳記。 若使用事件資料，您可以靈活地使用哪個ID作為人員ID。 | 設定為 [!UICONTROL Experience Platform] 中事件型結構描述之預設時間戳記欄位。 | 以具有&#x200B;*時間序列*&#x200B;行為之 XDM 類別為基礎的任何內建或自訂的結構描述。 例如 *XDM 體驗事件*&#x200B;或 *XDM 決策事件*。 | 您可以選擇想要包含的個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 Experience Platform中定義的每個資料集結構，都可以有各自專屬的一組一或多個已定義且與身分名稱空間相關聯的身分。 這些身分識別中的任何一個都可以用作個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 範例包括 Cookie ID、拼接後的 ID、使用者 ID、追蹤程式碼、帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"} 等。 |
 | **[!UICONTROL 查詢]** | 您可以將資料集新增為所有資料集類型中欄位的查詢：輪廓、查詢和事件資料集 (後者一向受支援)。 這項附加功能擴展了 Customer Journey Analytics 的功能，以支援複雜的資料模型，包括 B2B。 此資料用於查詢事件、輪廓或查詢資料中的值或索引鍵。 您最多可以新增三個查詢層級。 例如，您可以上傳將事件資料中的數值 ID 對應至產品名稱的查找資料。 有關範例，請參閱「[B2B 範例](/help/use-cases/b2b/example.md)」。 <br/><br/>**附註**： <ul><li>[衍生欄位](/help/data-views/derived-fields/derived-fields.md)無法做為連線中查閱的相符索引鍵。</li><li>[客戶受管理的金鑰](/help/privacy/cmk.md)和[臨時資料集](#ad-hoc-dataset)不支援大型查詢。</li></ul> | 不適用 | 除 *XDM 個體輪廓*&#x200B;類別外，以具有&#x200B;*記錄*&#x200B;行為的 XDM 類別為基礎的任何內建或自訂的結構描述。 | 不適用 |
-| **[!UICONTROL 輪廓]** | [!UICONTROL 事件]資料中，套用至您帳戶、人員、使用者或客戶的資料。 例如，您可上傳有關客戶的 CRM 資料。 | 不適用 | 以 *XDM 個體輪廓*&#x200B;類別為基礎的任何內建或自訂的結構描述。 | 您可以選擇想要包含的個人 ID / 帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 [!DNL Experience Platform] 中定義的每個資料集，除了摘要資料集以外，皆各自擁有一組已定義的一個或多個個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 例如 Cookie ID、拼接後的 ID、使用者 ID、追蹤程式碼、帳戶 ID 等。<br>![個人 ID &#x200B;](assets/person-id.png)**請注意**：如果您建立的連線包含具有不同 ID 的資料集，報告會反映出這一點。 若要合併資料集，您需要使用相同的個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 |
+| **[!UICONTROL 輪廓]** | [!UICONTROL 事件]資料中，套用至您帳戶、人員、使用者或客戶的資料。 例如，您可上傳有關客戶的 CRM 資料。 | 不適用 | 以 *XDM 個體輪廓*&#x200B;類別為基礎的任何內建或自訂的結構描述。 | 您可以選擇想要包含的個人 ID / 帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 [!DNL Experience Platform] 中定義的每個資料集，除了摘要資料集以外，皆各自擁有一組已定義的一個或多個個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 例如 Cookie ID、拼接後的 ID、使用者 ID、追蹤程式碼、帳戶 ID 等。<br>![個人 ID ](assets/person-id.png)**請注意**：如果您建立的連線包含具有不同 ID 的資料集，報告會反映出這一點。 若要合併資料集，您需要使用相同的個人 ID 或帳戶 ID [!BADGE B2B Edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}。 |
 | **摘要** | 與個人 ID 無關聯的時間序列資料。 摘要資料代表不同彙總等級的彙總資料，例如行銷活動。 您可以在 Customer Journey Analytics 中使用此資料來支援各種使用案例。 如需詳細資訊，請參閱[摘要資料](/help/data-views/summary-data.md)。 | 自動設定為 Experience Platform 中事件型摘要量度結構描述之預設時間戳記欄位。 僅支援每小時或每日顆粒度。 | 以 *XDM 摘要量度*&#x200B;類別為基礎的任何內建或自訂的結構描述。 | 不適用 |
 
 或者，上面列出的資料集類型可以基於臨時或關聯式結構描述，而非一般 XDM 型結構描述。
@@ -660,7 +660,7 @@ ht-degree: 86%
 1. Select ![更多](/help/assets/icons/More.svg) （針對您要編輯的資料集表格中所列的資料集）。
 1. 選取「![編輯](/help/assets/icons/Edit.svg) **[!UICONTROL 編輯資料集]**」。
 
-1. 在❶ **[!UICONTROL 資料集設定]**&#x200B;中，在&#x200B;**[!UICONTROL 編輯資料集： _資料集名稱_]**&#x200B;對話方塊中設定[資料集設定](#dataset-settings)。
+1. 在❶ **[!UICONTROL 資料集設定]**&#x200B;中，在&#x200B;**[!UICONTROL 編輯資料集： _資料集名稱_]**對話方塊中設定[資料集設定](#dataset-settings)。
 
    ![編輯資料集](assets/edit-dataset-b2c.png)
 
@@ -720,7 +720,7 @@ ht-degree: 86%
 
 ### 資料集設定
 
-新增資料集或編輯現有資料集時，您會設定每個資料集的設定。 可用的設定視資料集[&#128279;](#dataset-types)的型別和連線型別（以人員或[!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}帳戶為基礎）而定。
+新增資料集或編輯現有資料集時，您會設定每個資料集的設定。 可用的設定視資料集](#dataset-types)的[型別和連線型別（以人員或[!BADGE B2B edition]{type=Informative url="https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-overview/cja-b2b/cja-b2b-edition" newtab=true tooltip="Customer Journey Analytics B2B Edition"}帳戶為基礎）而定。
 
 所有資料集和資料集類型都有[一般設定和詳細資料](#general-dataset-settings-and-details)，例如是否要匯入新資料以及要求回填。
 
@@ -728,27 +728,6 @@ ht-degree: 86%
 
 #### 事件資料集 {#event-dataset-settings}
 
-<!-- RIdM: Lengthy contextual help due to not yey allowed public facing docs. Modify when public facing docs are allowed. -->
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter"
->title="啟用列篩選"
->abstract="列篩選器會決定要將哪些事件攝取到 Customer Journey Analytics 中。 系統只會擷取符合包含規則的事件。 所有其他事件會永久排除，無法用於Customer Journey Analytics中的報告、細分或分析。<ul><li>您最多可建立 10 個篩選器。</li><li> 篩選器的變更只會套用至變更後攝取的新資料，而不會回溯地影響先前攝取的資料或觸發歷史回填。</li></ul>"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_field"
->title="欄位"
->abstract="來自資料集的Select欄位以用於條件。 您可以使用任何類型的任何欄位。"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_operator"
->title="條件"
->abstract="選取運算子。 運算子可用來根據值驗證所選欄位。"
-
->[!CONTEXTUALHELP]
->id="connection_eventdataset_rowfilter_values"
->title="值"
->abstract="輸入一個或多個值。 系統會使用確切的字串值。 請使用逗號來分隔值。 每個逗號分隔的值都會視為相異，並包含在條件中。"
 
 事件資料集的特定設定取決於連線類型。
 
@@ -791,43 +770,67 @@ ht-degree: 86%
 
 ##### 啟用列篩選
 
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter"
+>title="啟用列篩選"
+>abstract="列篩選器會決定要將哪些事件攝取到 Customer Journey Analytics 中。 系統只會擷取相符的事件；其他所有事件則會永久排除，不適用於報表、細分或分析。<ul><li>您最多可建立 10 個篩選器。</li><li> 條件的變更只會套用至新資料，而不會回溯影響先前擷取的資料或觸發歷史回填。</li></ul>"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_field"
+>title="欄位"
+>abstract="來自資料集的Select欄位以用於條件。 您可以使用任何類型的任何欄位。"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_operator"
+>title="條件"
+>abstract="選取運算子。 運算子可用來根據值驗證所選欄位。"
+
+>[!CONTEXTUALHELP]
+>id="connection_eventdataset_rowfilter_values"
+>title="值"
+>abstract="輸入一個或多個值。 系統會使用確切的字串值。 請使用逗號來分隔值。 每個逗號分隔的值都會視為相異，並包含在條件中。"
+
+列篩選功能會限制從事件資料集擷取的資料量，進而限制Customer Journey Analytics事件容器中可用來報告和分析的資料。 如果您不希望事件資料集中的特定資料可在Customer Journey Analytics中使用，可考慮使用列篩選功能。
+
 {{release-limited-testing-section}}
 
 若要決定要將哪些事件擷取至Customer Journey Analytics，請啟用列篩選。 系統只會擷取符合您條件的事件。 所有其他事件會永久排除，無法用於Customer Journey Analytics中的報告、細分或分析。
 
 * 您最多可以建立10個條件。
-* 對列篩選條件所做的變更，只會套用至變更後擷取的新資料，而不會回溯影響先前擷取的資料，也不會觸發歷史回填。
+* 對列篩選條件所做的變更只會套用至變更後擷取的新資料，不會影響先前的資料或觸發歷史回填。
 
 >[!CAUTION]
 >
 >請謹慎使用列篩選。 無法透過移除篩選器來復原擷取期間排除的列。 復原排除的歷史資料需要完全回填。
 >
 
+若要啟用列篩選，請選取&#x200B;**[!UICONTROL 啟用列篩選]**。 然後，您可以新增、修改、合併和刪除條件。
+
+![啟用資料列篩選](./assets/enable-row-filtering.png)
+
+* 若要新增條件：
+
+  1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 新增條件]**。
+  1. 提供條件的詳細資料。
+     1. 若要從事件資料中選取欄位，請使用&#x200B;**[!UICONTROL 欄位]**&#x200B;下拉式功能表。 與事件資料集相關聯的結構描述中所定義的所有欄位都可供選取。
+     1. 若要選取運運算元，請使用&#x200B;**[!UICONTROL 運運算元]**&#x200B;下拉式功能表。 您可以選取：
+        * **[!UICONTROL 等於]**。 包括所選欄位等於指定值的列。
+        * **[!UICONTROL 等於任何]**。 包括所選欄位等於任何指定值的列。
+        * **[!UICONTROL 不等於]**。 包含所選欄位不等於指定值的列。
+        * **[!UICONTROL 不等於]**&#x200B;的任何。 包括所選欄位不等於任何指定值的列。
+     1. 輸入一個或多個值。 系統會使用完全相同的字串值。 請使用逗號(`,`)來分隔值。 每個逗號分隔的值都會視為相異，並包含在條件中。 綠色的![核取記號](/help/assets/icons/Checkmark.svg)表示有效的輸入。
+
+* 若要刪除條件：
+
+  * 條件中的Select ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
+
+* 若要合併條件，請執行下列動作：
+
+  * 每個額外的條件都以運運算元&#x200B;**[!UICONTROL AND]**&#x200B;或&#x200B;**[!UICONTROL OR]**&#x200B;聯結到前面的條件。 Select運運算元可在值之間切換。
+
 儲存連線後，針對任何事件資料集啟用的列篩選將套用至從該時間點開始擷取的新列。 Customer Journey Analytics中現有的目前內嵌列不會更新。
 
 系統不會自動重新處理現有內嵌的歷史資料。 如果需要將列篩選條件套用至歷史資料，則需要資料集回填。 目前，歷史回填需要工程部門的協助，客戶無法直接啟動歷史回填。
-
-
-![啟用資料列篩選](./assets/enable-row-filtering.png)
-若要新增條件：
-
-1. Select ![AddCircle](/help/assets/icons/AddCircle.svg) **[!UICONTROL 新增條件]**。
-1. 提供條件的詳細資料。
-   1. 若要從事件資料中選取欄位，請使用&#x200B;**[!UICONTROL 欄位]**&#x200B;下拉式功能表。 與事件資料集相關聯的結構描述中所定義的所有欄位都可供選取。
-   1. 若要選取運運算元，請使用&#x200B;**[!UICONTROL 運運算元]**&#x200B;下拉式功能表。 您可以選取：
-      * **[!UICONTROL 等於]**。 包括所選欄位等於指定值的列。
-      * **[!UICONTROL 等於任何]**。 包括所選欄位等於任何指定值的列。
-      * **[!UICONTROL 不等於]**。 包含所選欄位不等於指定值的列。
-      * **[!UICONTROL 不等於]**&#x200B;的任何。 包括所選欄位不等於任何指定值的列。
-   1. 輸入一個或多個值。 系統會使用完全相同的字串值。 請使用逗號(`,`)來分隔值。 每個逗號分隔的值都會視為相異，並包含在條件中。 綠色的![核取記號](/help/assets/icons/Checkmark.svg)表示有效的輸入。
-
-若要刪除條件：
-
-* 條件中的Select ![CrossSize300](/help/assets/icons/CrossSize300.svg)。
-
-若要合併條件，請執行下列動作：
-
-* 每個額外的條件都以運運算元&#x200B;**[!UICONTROL AND]**&#x200B;或&#x200B;**[!UICONTROL OR]**&#x200B;聯結到前面的條件。 Select運運算元可在值之間切換。
 
 #### 輪廓資料集
 
@@ -998,7 +1001,7 @@ ht-degree: 86%
 
 ![連線圖](assets/connectionmap.png)
 
-此地圖可協助您更清楚瞭解您如何定義連線。 以及如何使用容器和識別碼來設定事件、設定檔、查詢和摘要資料集之間的關係。
+此地圖可協助您瞭解您如何定義連線。 以及如何使用容器和識別碼來設定事件、設定檔、查詢和摘要資料集之間的關係。
 
 
 ## 使用數值欄位做為查閱鍵和查閱值 {#numeric}
@@ -1061,5 +1064,5 @@ Customer Journey Analytics 支援以「身分識別圖」作為個人 ID。 「�
 >[!MORELIKETHIS]
 >
 >* [資料攝取概觀](/help/data-ingestion/data-ingestion.md)
->* 部落格：[如何在 Adobe Customer Journey Analytics 中善用事件、查詢和輪廓資料集](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699?lang=zh_tw)
+>* 部落格：[如何在 Adobe Customer Journey Analytics 中善用事件、查詢和輪廓資料集](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/how-to-leverage-event-lookup-and-profile-datasets-in-adobe-customer-journey-analytics-12699)
 
