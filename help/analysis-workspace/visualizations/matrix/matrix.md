@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d506cd3cb3024b970e4ef8af2fcd5be7d5ea3016
+source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
-source-wordcount: '1727'
+source-wordcount: '1816'
 ht-degree: 1%
 ---
 
@@ -37,7 +37,7 @@ ht-degree: 1%
 
 Analysis Workspace中的矩陣視覺效果可讓您檢視兩個維度的維度專案如何重疊或相互關聯。
 
-一個維度的Dimension專案會顯示為列（沿Y軸），而另一個維度的維度專案則會顯示為欄（沿X軸）。 每個交集儲存格都會根據您選擇的量度顯示重疊或相互關聯資料。
+一個維度的Dimension專案會顯示為列（沿Y軸），而另一個維度的維度專案則會顯示為欄（沿X軸）。 每個交集儲存格會根據您選擇的量度，顯示重疊資料或相互關聯資料。
 
 例如，下列矩陣視覺效果顯示依國家/地區代碼的裝置名稱事件重疊計數。
 
@@ -51,11 +51,11 @@ Analysis Workspace中的矩陣視覺效果可讓您檢視兩個維度的維度�
 
 ## 主要功能
 
-* **比較兩個不同的維度**：瞭解一個維度中的維度專案如何與另一個維度中的專案相關。
+* **比較兩個不同的維度**：瞭解一個維度中的維度專案如何與另一個維度中的維度專案相關。
 
 * **比較維度與本身**：瞭解相同維度中的維度專案如何相互關聯。
 
-* **選擇要比較的維度專案**：依照預設，量度值最高的維度專案會包含在矩陣中。 或者，您可以搜尋要比較的特定維度專案。 如需詳細資訊，請參閱[建立矩陣視覺效果](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)。
+* **選擇要比較的維度專案**：依照預設，量度值最高的維度專案會包含在Matrix中。 或者，您可以搜尋要比較的特定維度專案。 如需詳細資訊，請參閱[建立矩陣視覺效果](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)。
 
 * **重疊**：針對同時包含列維度專案和欄維度專案的使用者、工作階段或事件，檢視您選擇的量度值。 如需詳細資訊，請參閱[瞭解重疊計數和關聯強度](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#understand-overlap-count-and-correlation-strength)。
 
@@ -67,19 +67,19 @@ Analysis Workspace中的矩陣視覺效果可讓您檢視兩個維度的維度�
 
 ### 重疊
 
-當您建立矩陣視覺化時，請選擇&#x200B;[!UICONTROL **重疊計數**]&#x200B;以找出維度專案同時出現的位置。
+當您建置矩陣視覺效果時，請選擇&#x200B;[!UICONTROL **重疊計數**]&#x200B;以找出維度專案在選取的容器中同時出現的位置。
 
 | 洞察 | 範例 | 矩陣設定 |
 |---------|----------|---------|
-| 尋找兩個維度間的陣列和間隙。 | <ul><li>哪些行銷活動在某些區域表現良好，但在其他區域則否？</li><li>哪些內容型別在每種裝置型別上執行時效果最佳？</li></ul> | 例如，在[設定矩陣視覺效果](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)時，您可以使用下列元件和值來檢視哪些行銷活動在某些區域執行良好，但在其他區域則否：<ul><li>[!UICONTROL **矩陣型別**]： [!UICONTROL **重疊計數**]</li><li>[!UICONTROL **資料列維度**]： _行銷活動_</li><li>[!UICONTROL **資料行維度**]： _地區_</li><li>[!UICONTROL **量度**]： _訂單_</li><li>[!UICONTROL **容器**]： [!UICONTROL **工作階段**]</li></ul><p>每個儲存格會顯示包含行銷活動及區域的工作階段訂單。 比較行銷活動列中的儲存格，以檢視行銷活動執行良好或不良的區域。</p> |
 | 分析一起購買或檢視哪些產品。 | <ul><li>哪些產品是以相同順序一起購買？</li><li>哪些產品是同一群人檢視、新增至購物車或購買的任何組合？</li></ul> | 例如，在[設定矩陣視覺效果](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)時，您可以使用下列元件和值來檢視哪些產品是同一順序一起購買的：<ul><li>[!UICONTROL **矩陣型別**]： [!UICONTROL **重疊計數**]</li><li>[!UICONTROL **資料列維度**]： _產品名稱_</li><li>[!UICONTROL **資料行維度**]： _產品名稱_</li><li>[!UICONTROL **量度**]： _訂單_</li><li>[!UICONTROL **容器**]： [!UICONTROL **事件**]</li></ul><p>每個儲存格會顯示包含兩個產品的訂單數。</p><p>若要檢視相同人員與哪些產品組互動，請使用&#x200B;_人員_&#x200B;作為量度，[!UICONTROL **人員**]&#x200B;作為容器。 每個儲存格顯示在其任何活動中同時擁有這兩種產品的人數，例如檢視一種產品並購買另一種產品。</p> |
-| 分析跨管道行為。 | <ul><li>每種行銷管道組合有多少人？</li><li>有多少人同時使用每種裝置或資料來源（例如行動電話和平板電腦）？</li></ul> | 例如，在[設定矩陣視覺效果](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)時，您可以使用下列元件和值來檢視每個行銷管道組合有多少人員：<ul><li>[!UICONTROL **矩陣型別**]： [!UICONTROL **重疊計數**]</li><li>[!UICONTROL **列維度**]： _行銷管道_</li><li>[!UICONTROL **欄維度**]： _行銷管道_</li><li>[!UICONTROL **量度**]： _人員_</li><li>[!UICONTROL **容器**]： [!UICONTROL **人員**]</li></ul><p>每個儲存格分別顯示來自兩個行銷管道的人數。</p> |
+| 分析跨管道行為。 | <ul><li>每種行銷管道組合有多少人？</li><li>有多少人在相同工作階段中使用裝置或資料來源（例如行動電話和平板電腦）的每種組合？</li></ul> | 例如，在[設定矩陣視覺效果](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)時，您可以使用下列元件和值來檢視每個行銷管道組合有多少人員：<ul><li>[!UICONTROL **矩陣型別**]： [!UICONTROL **重疊計數**]</li><li>[!UICONTROL **列維度**]： _行銷管道_</li><li>[!UICONTROL **欄維度**]： _行銷管道_</li><li>[!UICONTROL **量度**]： _人員_</li><li>[!UICONTROL **容器**]： [!UICONTROL **人員**]</li></ul><p>每個儲存格分別顯示來自兩個行銷管道的人數。</p><p>您可以使用下列元件和值來檢視有多少人在相同工作階段中使用每種裝置或資料來源（例如同時使用手機和平板電腦）的組合：</p> <ul><li>[!UICONTROL **矩陣型別**]： [!UICONTROL **重疊計數**]</li><li>[!UICONTROL **資料列維度**]： _裝置_</li><li>[!UICONTROL **資料行維度**]： _裝置_</li><li>[!UICONTROL **量度**]： _人員_</li><li>[!UICONTROL **容器**]： [!UICONTROL **工作階段**]</li></ul> <p>每個儲存格會顯示在同一工作階段中同時使用兩部裝置的人數。</p> |
+| 尋找兩個維度間的陣列和間隙。 | <ul><li>哪些行銷活動在某些區域表現良好，但在其他區域則否？</li><li>哪些內容型別在每種裝置型別上執行時效果最佳？</li></ul> | 例如，在[設定矩陣視覺效果](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#build-a-matrix-visualization)時，您可以使用下列元件和值來檢視哪些行銷活動在某些區域執行良好，但在其他區域則否：<ul><li>[!UICONTROL **矩陣型別**]： [!UICONTROL **重疊計數**]</li><li>[!UICONTROL **資料列維度**]： _行銷活動_</li><li>[!UICONTROL **資料行維度**]： _地區_</li><li>[!UICONTROL **量度**]： _訂單_</li><li>[!UICONTROL **容器**]： [!UICONTROL **工作階段**]</li></ul><p>每個儲存格會顯示包含行銷活動及區域的工作階段訂單。 比較行銷活動列中的儲存格，以檢視行銷活動執行良好或不良的區域。</p> |
 
 {style="table-layout:auto"}
 
 ### 關聯
 
-當您建置矩陣視覺效果時，選擇&#x200B;[!UICONTROL **關聯強度**]&#x200B;以尋找趨勢線一起移動或方向相反的維度專案。
+當您建置矩陣視覺效果時，選擇&#x200B;[!UICONTROL **關聯強度**]&#x200B;以尋找趨勢線一起移動或方向相反的維度專案。 您可以在視覺效果中的任何儲存格上按一下右鍵，以[檢視趨勢資料](/help/analysis-workspace/visualizations/matrix/configure-matrix.md#view-trend-data)。
 
 | 洞察 | 範例 | 矩陣設定 |
 |---------|----------|---------|
@@ -93,7 +93,7 @@ Analysis Workspace中的矩陣視覺效果可讓您檢視兩個維度的維度�
 
 ## 在「矩陣」、「自由表格」、「文氏圖表」或「散佈圖」視覺效果之間選擇
 
-矩陣視覺效果與[使用自由格式表格](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md)中的多個維度欄、[Venn視覺效果](/help/analysis-workspace/visualizations/venn.md)和[散佈視覺效果](/help/analysis-workspace/visualizations/scatterplot.md)具有相似性。 每個視覺效果都會顯示元件彼此的相關性，但它們使用的元件及顯示結果的方式有所不同。
+矩陣視覺效果與[使用自由格式表格](/help/analysis-workspace/visualizations/freeform-table/freeform-table-multidimensions.md)中的多個維度欄、[Venn視覺效果](/help/analysis-workspace/visualizations/venn.md)和[散佈視覺效果](/help/analysis-workspace/visualizations/scatterplot.md)具有相似性。 所有這些視覺效果都會顯示元件間的關聯性，但它們使用的元件及顯示結果的方式有所不同。
 
 ### 何時使用每個視覺效果
 
