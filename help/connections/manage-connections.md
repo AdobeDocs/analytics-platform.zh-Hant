@@ -6,6 +6,7 @@ exl-id: 0a87518c-3608-44ad-b5e3-976f97560433
 solution: Customer Journey Analytics
 feature: Connections
 role: Admin
+hold: true
 autotag-review: '2026-05-19T08:50:02.853Z'
 TQID: 'https://experienceleague.adobe.com/iJ5jp3wtWSrJzCnJqIceIHwwLideF-U2puXvit5GFac'
 product_v2:
@@ -35,10 +36,10 @@ topic_v2:
     internal-label: Insights
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 06501e010875aa3838948e7b977f85b508f66299
+source-git-commit: 04c2753d654733b9f66f5bf58385d3d51dc3b994
 workflow-type: tm+mt
-source-wordcount: '7127'
-ht-degree: 87%
+source-wordcount: '7300'
+ht-degree: 84%
 ---
 # 管理連線 {#manage-connections}
 
@@ -113,7 +114,7 @@ ht-degree: 87%
 | **[!UICONTROL 在 CJA 中使用]** | 選取「**[!UICONTROL 開啟]**」，僅顯示已啟用與 Customer Journey Analytics 搭配使用的連線。 選取「**[!UICONTROL 關閉]**」，僅顯示未啟用與 Customer Journey Analytics 搭配使用的連線。 |
 | **[!UICONTROL 整合]** | 只會顯示具有選定整合的連線。 |
 
-選取![篩選器](/help/assets/icons/Filter.svg) **[!UICONTROL 隱藏篩選器]**&#x200B;以隱藏篩選器窗格。
+Select ![篩選器](/help/assets/icons/Filter.svg) **[!UICONTROL 隱藏篩選器]**&#x200B;以隱藏篩選器窗格。
 
 ### 編輯連線
 
@@ -469,22 +470,22 @@ ht-degree: 87%
 
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_coreportablebpp"
+>id="connections_b2b_coreportablebusinessperson profiles"
 >title="核心業務人員輪廓可報告列數"
 >abstract="在當前月份往前推 13 個月內可用的業務輪廓可報告列總數，以及相較於前一個月的變更百分比。  例如，在 2024 年 2 月 1 日，此數字顯示事件時間戳記從 2023 年 1 月到 2024 年 1 月的可用總列數。"
 
 >[!CONTEXTUALHELP]
->id="connections_b2b_historicalreportablebpp"
+>id="connections_b2b_historicalreportablebusinessperson profiles"
 >title="歷史業務輪廓可報告列數"
 >abstract="在當前月份往前推 13 個月以上之時段可用的業務輪廓可報告列總數，以及相較於前一個月的變更百分比。 例如，在 2024 年 2 月 1 日，此數字會顯示事件時間戳記早於 2023 年 1 月的可用總列數。"
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_corereportablebpp"
+>id="connections_breakdown_b2b_corereportablebusinessperson profiles"
 >title="核心業務輪廓可報告列數"
 >abstract="核心業務輪廓可報告列數是快照的值，而不是彙總總計。 這些值會依所選日期範圍內的最後一個月進行動態更新。 該值會反映所選月份的快照。"
 
 >[!CONTEXTUALHELP]
->id="connections_breakdown_b2b_historicalreportablebpp"
+>id="connections_breakdown_b2b_historicalreportablebusinessperson profiles"
 >title="歷史業務輪廓可報告列數"
 >abstract="歷史業務輪廓可報告列數是快照的值，而不是彙總總計。 這些值會依所選日期範圍內的最後一個月進行動態更新。 該值會反映所選月份的快照。"
 
@@ -512,26 +513,25 @@ ht-degree: 87%
 
 對於您有權使用的每個模組，都提供可摺疊的區段以及使用情況詳細資料。
 
-### CJA 使用情況
+### Customer Journey Analytics 使用情況
 
-**[!UICONTROL CJA使用狀況]**&#x200B;介面使用下列量度：
+
+**[!UICONTROL Customer Journey Analytics使用情形]**&#x200B;介面使用下列量度：
 
 | 量度名稱 | 說明 |
 |---|---|
-| **歷史可報告列數** | 超過 13 個月的時段的列數。 |
-| **核心可報告列數** | 過去 13 個月的列數。 |
+| **可報告的核心資料列** | 過去 13 個月的列數。 |
+| **擴充的資料容量列** | 超過13個月期間的可用列數。 |
+| **攝取的資料列數** | 特定期間擷取了多少列。 |
 | **核心資料量** | 儲存在磁碟上的資料總量。 |
 | **平均列大小** | 攝取和儲存的每一列資料使用的平均儲存數量。 |
-| **攝取列數** | 特定時期內攝取多少列。 |
-| **可報告列數** | 在特定時期內，作為連線一部分的資料有多少列。 |
-| **累計的列數** | 截至特定月份已攝取多少資料列。 |
 
 >[!NOTE]
 >
 >從 2024 年 7 月開始，收集核心、歷史和總計記錄的資料。 請聯絡您的客戶經理以取得早期的歷史資料。
 >
 
-**[!UICONTROL CJA使用方式]**&#x200B;介麵包含兩個面板：
+**[!UICONTROL Customer Journey Analytics使用方式]**&#x200B;介麵包含兩個面板：
 
 * 顯示的「**[!UICONTROL 主要使用量度]**」面板：
 
@@ -583,7 +583,7 @@ ht-degree: 87%
     | **[!UICONTROL 沙箱]** | **[!UICONTROL 連線]** |
     | **[!UICONTROL 標記]** | **[!UICONTROL 連線]** |
 
-  您可以選取要劃分的月份。 從&#x200B;**[!UICONTROL 劃分月份]**&#x200B;中選取月份。
+  您可以選取要劃分的月份。 Select從&#x200B;**[!UICONTROL 劃分月]**&#x200B;算起一個月。
 
 
   +++
@@ -609,7 +609,7 @@ ht-degree: 87%
   * 顯示上個月總計和百分比變更的兩個摘要視覺效果：
 
     * **[!UICONTROL 核心Analytics核心可報告資料列]**。 在當前月份往前推 13 個月內可用的 Content Analytics 特定列總數，以及相較於前一個月的變更百分比。  例如，在 2024 年 2 月 1 日，此數字顯示事件時間戳記從 2023 年 1 月到 2024 年 1 月的可用總列數。
-    * **每月Content Analytics資料列**。 追蹤可供報告的 Content Analytics 列數。 可報告列數是指已攝取的列數減去攝取期間略過和刪除的列數。 可報告列數是計費和資料使用情況的關鍵量度。
+    * **[!UICONTROL 每月Content Analytics資料列]**。 追蹤可供報告的 Content Analytics 列數。 可報告列數是指已攝取的列數減去攝取期間略過和刪除的列數。 可報告列數是計費和資料使用情況的關鍵量度。
 
   * 顯示過去13個月&#x200B;**[!UICONTROL Content Analytics核心可報告列]**&#x200B;的棧疊垂直長條圖視覺效果。
 
@@ -640,40 +640,44 @@ ht-degree: 87%
     | **[!UICONTROL 沙箱]** | **[!UICONTROL 連線]** |
     | **[!UICONTROL 標記]** | **[!UICONTROL 連線]** |
 
-  您可以選取要劃分的月份。 從&#x200B;**[!UICONTROL 劃分月份]**&#x200B;中選取月份。
+  您可以選取要劃分的月份。 Select從&#x200B;**[!UICONTROL 劃分月]**&#x200B;算起一個月。
 
   +++
 
 
-### CJA B2B Edition 使用情況
+### Customer Journey Analytics B2B Edition 使用情況
 
-**[!UICONTROL CJA B2B edition使用狀況]**&#x200B;介面使用下列量度：
+**[!UICONTROL Customer Journey Analytics B2B edition使用狀況]**&#x200B;介面使用下列量度：
 
 | 量度名稱 | 說明 |
 |---|---|
-| **核心可報告BPP** | 當月過去13個月可用的BusinessPersonness設定檔可報告列總數，與上個月相比有百分比變更。  例如，在 2024 年 2 月 1 日，此數字顯示事件時間戳記從 2023 年 1 月到 2024 年 1 月的可用總列數。 |
-| **歷史可報告BPP** | 當月超過13個月期間可用的商業人員設定檔可報告列總數，與上個月相比有百分比變更。 例如，在 2024 年 2 月 1 日，此數字會顯示事件時間戳記早於 2023 年 1 月的可用總列數。 |
+| **核心可報告業務人員設定檔** | 當月過去13個月可用的BusinessPersonness設定檔可報告列總數，與上個月相比有百分比變更。  例如，在 2024 年 2 月 1 日，此數字顯示事件時間戳記從 2023 年 1 月到 2024 年 1 月的可用總列數。 |
+| **歷史可報告業務人員設定檔** | 當月超過13個月期間可用的商業人員設定檔可報告列總數，與上個月相比有百分比變更。 例如，在 2024 年 2 月 1 日，此數字會顯示事件時間戳記早於 2023 年 1 月的可用總列數。 |
+
+>[!IMPORTANT]
+>
+>報告的商務人員設定檔編號是每個連線的商務人員設定檔總和。 businessensperson設定檔不會跨連線進行重複資料刪除，但可相加。
 
 >[!NOTE]
 >
 >從 2024 年 7 月開始，收集核心、歷史和總計記錄的資料。 請聯絡您的客戶經理以取得早期的歷史資料。
 >
 
-**[!UICONTROL CJA B2B edition使用方式]**&#x200B;介麵包含一個面板，其中顯示下列專案的子面板：
+**[!UICONTROL Customer Journey Analytics B2B edition使用方式]**&#x200B;介麵包含一個面板，其中顯示下列專案的子面板：
 
-+++ 核心可報告BPP。
++++ 核心可報告業務人員設定檔。
 
-**[!UICONTROL Core Reportable BPP]**&#x200B;子面板會測量每月新增至系統的核心可報告商務人員設定檔記錄總數，以提供insight的資料成長與擷取率。 子面板提供了本月總攝取資料列數以及與上個月相比變化的摘要。
+**[!UICONTROL 核心可報告商務人員設定檔]**&#x200B;子面板會測量每月新增至系統的核心可報告商務人員設定檔記錄總數，以提供insight的資料成長與擷取率。 子面板提供了本月總攝取資料列數以及與上個月相比變化的摘要。
 
-您可以將滑鼠停留在視覺效果中的資料點上，以顯示包含適用於&#x200B;**[!UICONTROL 核心可報告BPP]**&#x200B;和&#x200B;**[!UICONTROL 歷史可報告BPP]**&#x200B;的詳細資訊的快顯視窗。 使用![行事曆](/help/assets/icons/Calendar.svg)來選取時間範圍。
+您可以將滑鼠移到視覺效果中的資料點上，以顯示快顯視窗，其中包含適用於&#x200B;**[!UICONTROL 核心可報告商務人員設定檔]**&#x200B;和&#x200B;**[!UICONTROL 歷史可報告商務人員設定檔]**&#x200B;的詳細資料。 使用![行事曆](/help/assets/icons/Calendar.svg)來選取時間範圍。
 
 +++
 
-+++ 歷史可報告BPP。
++++ 歷史可報告業務人員設定檔。
 
-**[!UICONTROL 歷史可報告BPP]**&#x200B;子面板會測量每月新增到系統的歷史可報告商務人員設定檔記錄總數，以提供insight的資料成長與擷取率。 子面板提供了本月總攝取資料列數以及與上個月相比變化的摘要。
+**[!UICONTROL 歷史可報告商務人員設定檔]**&#x200B;子面板會測量每月新增至系統的歷史可報告商務人員設定檔記錄總數，以提供insight的資料成長與擷取率。 子面板提供了本月總攝取資料列數以及與上個月相比變化的摘要。
 
-您可以將滑鼠停留在視覺效果中的資料點上，以顯示包含適用於&#x200B;**[!UICONTROL 核心可報告BPP]**&#x200B;和&#x200B;**[!UICONTROL 歷史可報告BPP]**&#x200B;的詳細資訊的快顯視窗。 使用![行事曆](/help/assets/icons/Calendar.svg)來選取時間範圍。
+您可以將滑鼠移到視覺效果中的資料點上，以顯示快顯視窗，其中包含適用於&#x200B;**[!UICONTROL 核心可報告商務人員設定檔]**&#x200B;和&#x200B;**[!UICONTROL 歷史可報告商務人員設定檔]**&#x200B;的詳細資料。 使用![行事曆](/help/assets/icons/Calendar.svg)來選取時間範圍。
 
 +++
 
@@ -688,14 +692,31 @@ ht-degree: 87%
   | **[!UICONTROL 「檢視方式」]**&#x200B;選項 | **[!UICONTROL 「劃分」]**&#x200B;選項 |
   |---|---|
   | **[!UICONTROL 連線]** | **[!UICONTROL -]** 和&#x200B;**[!UICONTROL 資料集]** |
-  | **[!UICONTROL 資料集]** | **[!UICONTROL -]** |
   | **[!UICONTROL 沙箱]** | **[!UICONTROL 連線]** |
   | **[!UICONTROL 標記]** | **[!UICONTROL 連線]** |
 
-您可以選取要劃分的月份。 從&#x200B;**[!UICONTROL 劃分月份]**&#x200B;中選取月份。
+您可以選取要劃分的月份。 Select從&#x200B;**[!UICONTROL 劃分月]**&#x200B;算起一個月。
 
 +++
 
+
+#### 連線的報表業務人員設定檔
+
+透過簡單的報表，您可以在Analysis Workspace中取得單一連線的大致業務人員設定檔。
+
+1. 使用包含單一連線所有事件的資料檢視，但不套用事件篩選器。
+1. 建立自由表格。
+   1. 使用&#x200B;**[!UICONTROL 月]**&#x200B;維度。
+   1. 使用&#x200B;**[!UICONTROL 人員]**&#x200B;量度。
+   1. 依資料集套用細分，以依資料集檢視業務人員設定檔。
+
+
+   ![要針對單一連線上的BusinessPersonnel設定檔報告的Workspace專案](assets/report-bpp-connection.png)
+
+每月的&#x200B;**[!UICONTROL 人員]**&#x200B;量度符合businessperson設定檔，因為：
+
+* 在以帳戶為基礎的連線中，擷取資料時，系統會針對事件資料集中找到的每個帳戶+人員配對建立唯一ID。 此帳戶+人員配對會作為人員量度的人員識別碼。 如果人員ID繫結至兩個不同的帳戶，則會將其視為兩個人員。
+* Analysis Workspace僅報告事件計數，而Adobe的計費僅檢視事件資料集。
 
 ### 串流媒體使用情況
 
@@ -748,7 +769,7 @@ ht-degree: 87%
     | **[!UICONTROL 沙箱]** | **[!UICONTROL 連線]** |
     | **[!UICONTROL 標記]** | **[!UICONTROL 連線]** |
 
-  您可以選取要劃分的月份。 從&#x200B;**[!UICONTROL 劃分月份]**&#x200B;中選取月份。
+  您可以選取要劃分的月份。 Select從&#x200B;**[!UICONTROL 劃分月]**&#x200B;算起一個月。
 
   +++
 
