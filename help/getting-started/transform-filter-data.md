@@ -31,9 +31,9 @@ ht-degree: 9%
 | # | 選項 | 它有什麼作用？ | 執行 | 類型 | 套用至 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [資料流機器人偵測](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/bot-detection) | 為您透過Edge Network收集的每個事件新增機器人分數。 | Edge Network | 轉換 | 僅限前進資料 |
-| 2 | [動態資料流設定](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure-dynamic-datastream) | 根據規則捨棄事件，或將事件路由至其他資料集或服務。 | Edge Network | 篩選器 | 僅限前進資料 |
+| 2 | [動態資料流設定](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/datastreams/configure-dynamic-datastream) | 根據規則捨棄事件，或將事件路由至其他資料集或服務。 | Edge Network | 篩選器 | 僅限前進資料 |
 | 3 | [資料準備](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/data-prep/home) | 在欄位值寫入資料集之前，先對應及轉換欄位值。 | Edge Network或來源聯結器 | 轉換 | 僅限前進資料 |
-| 4 | [資料Distiller](https://experienceleague.adobe.com/en/docs/experience-platform/query/data-distiller/overview) | 使用SQL將轉換後的資料寫入新的資料集。 需要Data Distiller附加元件。 | 資料湖 | 轉換 | 寫入新資料集的歷史和前進資料 |
+| 4 | [資料Distiller](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/query/data-distiller/overview) | 使用SQL將轉換後的資料寫入新的資料集。 需要Data Distiller附加元件。 | 資料湖 | 轉換 | 寫入新資料集的歷史和前進資料 |
 | 5 | [在連線中篩選](/help/connections/create-connection.md#enable-row-filtering) (Beta) | 排除不符合您條件的事件列，再擷取這些事件列。 | 連線 | 篩選器 | 僅限前進資料，除非Adobe執行回填 |
 | 6 | [同意篩選](/help/connections/consent-reporting-filtering/consent-overview.md#consent-filtering) | 排除資料內嵌前不符合適用同意原則的人。 需要Adobe Healthcare Shield或Privacy &amp; Security Shield。 | 連線 | 篩選器 | 僅限前進資料 |
 | 7 | [查詢資料](/help/getting-started/cja-upgrade/cja-upgrade-dataset-lookup.md) | 比對索引鍵欄位與查詢資料集，以新增欄位至事件。 | 連線 | 轉換 | 歷史資料和未來資料 |
