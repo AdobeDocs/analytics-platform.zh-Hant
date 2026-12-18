@@ -21,7 +21,7 @@ role_v2:
 source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
 source-wordcount: '2077'
-ht-degree: 8%
+ht-degree: 11%
 ---
 
 # 設定矩陣視覺效果
@@ -30,7 +30,7 @@ ht-degree: 8%
 
 ![矩陣視覺效果](assets/matrix-overview.png)
 
-## 矩陣概述
+## 矩陣概觀
 
 請參閱[矩陣概述](/help/analysis-workspace/visualizations/matrix/matrix.md)，以進一步瞭解矩陣視覺效果，包括：
 
@@ -90,7 +90,7 @@ ht-degree: 8%
 
 1. 繼續下列章節，[瞭解重疊計數與關聯強度](#understand-overlap-count-and-correlation-strength)。
 
-## 瞭解重疊計數和相關強度
+## 瞭解重疊計數和關聯強度
 
 <!-- FOLLOW-UP: This popover was written for the info icon on the overlap/correlation toggle, which was removed. Confirm where the info icon appears now (for example, next to the Matrix type field in the build settings). -->
 
@@ -99,7 +99,7 @@ ht-degree: 8%
 >[!CONTEXTUALHELP]
 >id="cja_matrix_overlap_correlation"
 >title="重疊計數與關聯強度"
->abstract="<p>**重疊計數**&#x200B;是同時具有列維度專案和欄維度專案之人員、工作階段或事件（視容器而定）的選取量度值。 針對人員和工作階段，這包括其所有事件，而不僅僅是具有這兩個維度專案的事件。</p><p>**相互關聯強度**&#x200B;是線性相互關聯，介於–1到+1之間，表示兩個維度專案在量度上隨著時間一起移動的緊密程度。 值為 +1 表示它們一起上升和下降，0 表示沒有關係，而 –1 表示它們向相反方向移動。 關聯強度與重疊分開計算，因此重疊較少的維度項目仍可具有強大的關聯。</p>"
+>abstract="<p>**重疊計數**&#x200B;是同時具有列維度項目和欄維度項目之人員、工作階段或事件 (視容器而定) 的選取量度值。 針對人員和工作階段，這包括其所有事件，而不僅僅是具有這兩個維度項目的事件。</p><p>**相互關聯強度**&#x200B;是線性相互關聯，介於–1到+1之間，表示兩個維度專案在量度上隨著時間一起移動的緊密程度。 值為 +1 表示它們一起上升和下降，0 表示沒有關係，而 –1 表示它們向相反方向移動。 關聯強度與重疊分開計算，因此重疊較少的維度項目仍可具有強大的關聯。</p>"
 
 <!-- markdownlint-enable MD034 -->
 
