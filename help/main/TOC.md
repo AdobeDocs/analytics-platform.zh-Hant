@@ -2,7 +2,7 @@
 user-guide-title: Customer Journey Analytics 指南
 user-guide-description: 了解 Adobe Customer Journey Analytics 以及如何將 Analysis Workspace 與 Experience Platform 的資料搭配使用。
 breadcrumb-title: Customer Journey Analytics 指南
-source-git-commit: d4dd3614d45f87aed10125d7119eb502ef979276
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
 source-wordcount: '1535'
 ht-degree: 90%
@@ -32,7 +32,7 @@ ht-degree: 90%
     + [登陸頁面](../getting-started/landing.md)
     + [常見問題集](../getting-started/cja-faq.md)
     + [和 BI 解決方案比較](../getting-started/cja-vs-bi.md)
-    + {hide-from-toc}[轉換及篩選資料](../getting-started/transform-filter-data.md)
+    + [轉換和篩選資料](../getting-started/transform-filter-data.md)
     + {hide-from-toc}[Analytics產品比較](/help/getting-started/analytics-product-comparison.md)
   + Customer Journey Analytics B2B Edition {#cja-b2b}
     + [概觀](/help/getting-started/cja-b2b-edition.md)
