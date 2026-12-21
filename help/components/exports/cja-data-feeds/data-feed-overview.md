@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: bd396cb4909d131ed60c97e7101cf85946555e38
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '562'
+source-wordcount: '582'
 ht-degree: 1%
 ---
 # 資料摘要概觀
@@ -67,7 +67,7 @@ ht-degree: 1%
 
 ## 開始使用
 
-使用下列文章來規劃、移轉及建立您的資料摘要。
+使用下列文章來規劃、移轉、建立及管理您的資料摘要。
 
 ### 規劃您的資料摘要
 
@@ -85,9 +85,11 @@ ht-degree: 1%
 
 1. [將Adobe Analytics資料摘要資料行對應至Customer Journey Analytics](/help/components/exports/cja-data-feeds/aa-cja-column-reference.md)：尋找您要保留的每個Adobe Analytics資料行的相等專案Customer Journey Analytics。
 
-### 建立及設定資料摘要
+### 建立、設定和管理資料摘要
 
 * [建立資料摘要](/help/components/exports/cja-data-feeds/create-feed.md)：選擇元件、設定排程並設定傳送。
+
+* [管理資料摘要](/help/components/exports/cja-data-feeds/df-manage-feeds.md)：編輯、停止、暫停、啟用、標籤及封存資料摘要。 也檢視資料摘要工作歷史記錄。
 
 * [資料摘要中的分段](/help/components/exports/cja-data-feeds/df-segmentation.md)：套用區段以篩選資料摘要中的資料。
 

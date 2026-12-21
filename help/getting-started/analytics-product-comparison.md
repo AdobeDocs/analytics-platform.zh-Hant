@@ -1,6 +1,6 @@
 ---
 title: Customer Journey Analytics產品比較
-description: 比較Journey Analytics報告和匯出工具的客戶屬性，例如Analysis Workspace、Report Builder、完整表格匯出、資料摘要、API和MCP。
+description: 比較Customer Journey Analytics報告和匯出工具的屬性，例如Analysis Workspace、Report Builder、完整表格匯出、資料摘要、API和MCP。
 keywords: 點按資料流；資料摘要；資料摘要；產品比較；Analysis Workspace；Report Builder；完整表格匯出
 feature: Components
 hold: true
@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Reporting
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 15411e8ab3a6c728ee5788a7f8ded22dbc49c71e
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '399'
-ht-degree: 43%
+source-wordcount: '411'
+ht-degree: 42%
 ---
 
 # Analytics產品比較
@@ -43,12 +43,12 @@ ht-degree: 43%
 | **套用機器人篩選的位置** <br> [了解更多](/help/data-views/create-dataview.md#segment-settings) | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 | 資料視圖 |
 | **可見列限制 (分頁前)** | 400 | 50,000 | 限制為 300 萬列、3,000 萬列、1.5 億列或 3 億列，視等級而定 | 相依於階層 | 50,000 | 50,000 | 50,000 | 50,000 |
 | **多個資料檢視** | 可以，一個專案可以包含來自多個資料檢視的資料 | 可以，一個專案可以包含來自多個資料檢視的資料 | 否，匯出只能包含來自一個資料檢視的資料 | 否，匯出只能包含來自一個資料檢視的資料 | 否，每個查詢只能參考一個資料檢視 | 否，每個查詢只能參考一個資料檢視 | 否，每個查詢只能參考一個資料檢視 | 是，如果使用者提示 |
-| **維度資料行數目** | 最多5個 | ? | 最多10 | 無限制 | 最多5個 | ? | ? | ? |
-| **量度資料行數目** | ? | ? | 最多10 | 無限制 | ? | ? | ? | ? |
+| **維度資料行數目** | 最多5個 | ? | 最多10 | 無限制，適用於[支援的維度](/help/components/exports/cja-data-feeds/df-components.md#unsupported-dimensions) | 最多5個 | ? | ? | ? |
+| **量度資料行數目** | ? | ? | 最多10 | 無限制，適用於[支援的量度](/help/components/exports/cja-data-feeds/df-components.md#unsupported-metrics) | ? | ? | ? | ? |
 | **區段** <br> [了解更多](/help/components/segments/seg-overview.md) | 是 | 是 | 是 | 是，且具有[限制](/help/components/exports/cja-data-feeds/df-segmentation.md) | 是 | 是 | 是 | 是 |
 | **計算量度** <br> [了解更多](/help/components/calc-metrics/calc-metr-overview.md) | 是 | 是 | 是，且具有[限制](/help/analysis-workspace/export/export-cloud.md#calculated-metric-functions-support) | 無 | 是 | 是 | 是 | 是 |
 | **衍生欄位** <br> [了解更多](/help/data-views/derived-fields/derived-fields.md) | 是 | 是 | 是 | 是 | 是 | 是 | 是 | 是 |
-| **歸因** <br> [了解更多](/help/analysis-workspace/attribution/overview.md) | 是 | 有限 | 是，且具有[限制](/help/analysis-workspace/export/export-cloud.md#attribution-behavior) | 無 | 是 | 是 | 是 | 是 |
+| **歸因** <br> [了解更多](/help/analysis-workspace/attribution/overview.md) | 是 | 有限 | 是，且具有[限制](/help/analysis-workspace/export/export-cloud.md#attribution-behavior) | 無<p>資料檢視持續性設定已套用。</p> | 是 | 是 | 是 | 是 |
 | **排程傳送** | 是 | 是 | 是 | 是 | — | — | — | — |
 | **傳送目的地** | 電子郵件 | 電子郵件 | Amazon S3、Azure RBAC、Azure SAS、GCP | Amazon S3、Azure RBAC、Azure SAS、GCP | — | — | — | — |
 
