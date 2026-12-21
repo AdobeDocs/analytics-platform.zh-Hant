@@ -45,7 +45,7 @@ ht-degree: 14%
 
 在建立資料摘要之前，務必先對資料摘要有基本的了解，並確認您已滿足所有先決條件。 如需詳細資訊，請參閱[資料摘要概觀](data-feed-overview.md)。
 
->[!VIDEO](https://video.tv.adobe.com/v/3510442/?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3510461/?captions=chi_hant&quality=12&learn=on)
 
 ## 建立並設定資料摘要 {#create-and-configure-data-feed}
 
