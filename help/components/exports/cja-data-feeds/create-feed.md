@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Implementation
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 16e9418d605faa198af3eea3608ba907d23ae4cc
+source-git-commit: 4b9c0d74867a21ec8a77e007030b15b1325b0fcd
 workflow-type: tm+mt
-source-wordcount: '4344'
+source-wordcount: '4403'
 ht-degree: 14%
 ---
 # 建立資料摘要
@@ -97,8 +97,8 @@ ht-degree: 14%
    | 欄位 | 函數 |
    |---------|----------|
    | [!UICONTROL **名稱**] | 資料摘要的名稱 名稱在選取的資料檢視中必須是唯一的，而且長度最多可為255個字元。<!--[Learn more](/help/export/analytics-data-feed/df-faq.md#must-feed-names-be-unique)--> |
-   | [!UICONTROL **標記**] | 將任何標籤套用到資料摘要以方便分類。<!--You can filter on tags as described in [Filter and search the list of data feeds](/help/export/analytics-data-feed/df-manage-feeds.md#filter-and-search-the-list-of-data-feeds) in [Manage data feeds](/help/export/analytics-data-feed/df-manage-feeds.md).--> |
-   | [!UICONTROL **說明**] | 指定資料摘要的說明（最多500個字元）。 編輯資料摘要時，會顯示您新增的說明。 |
+   | [!UICONTROL **標記**] | 將任何標籤套用到資料摘要以方便分類。 您也可以稍後新增標籤，如[標籤資料摘要](/help/components/exports/cja-data-feeds/df-manage-feeds.md#tag-a-data-feed)中所述。 |
+   | [!UICONTROL **說明**] | 指定資料摘要的說明（最多500個字元）。 當您[檢視資料摘要詳細資料](/help/components/exports/cja-data-feeds/df-manage-feeds.md#view-data-feed-details)或[編輯資料摘要](/help/components/exports/cja-data-feeds/df-manage-feeds.md#edit-a-data-feed)時，您新增的說明會顯示。 |
    | [!UICONTROL **資料檢視**] | Select包含您要匯出之資料的資料檢視。<p>選取資料檢視時，請考量下列事項：</p> <ul><li>如果相同資料檢視建立了多個資料摘要，則每個資料摘要都必須有不同的欄定義。</li><li>可用欄的清單取決於所選資料檢視所屬的登入公司。 如果您變更資料檢視，可用欄的清單可能會變更。 </li></ul> |
 
 1. 選取&#x200B;[!UICONTROL **「下一步」**]。
@@ -230,6 +230,8 @@ ht-degree: 14%
    | [!UICONTROL **啟用資訊清單**] | 選擇是否在每次傳送資料摘要時包含資訊清單檔案。 資訊清單檔案包含資料摘要中所包含每個檔案的資訊。 |
 
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
+
+   資料摘要已新增至[!UICONTROL 匯出]頁面的[!UICONTROL 資料摘要]標籤。 如需如何編輯、停止、暫停、啟動、標籤和封存資料摘要，以及檢視其工作歷程記錄的資訊，請參閱[管理資料摘要](/help/components/exports/cja-data-feeds/df-manage-feeds.md)。
 
 ## 瞭解處理時段 {#data-feed-processing-window}
 

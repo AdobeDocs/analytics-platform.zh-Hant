@@ -21,17 +21,17 @@ role_v2:
 source-git-commit: f0d52263c41937e480bca0da7f5884c49c3fec11
 workflow-type: tm+mt
 source-wordcount: '1816'
-ht-degree: 1%
+ht-degree: 2%
 ---
 
-# 矩陣概述 {#matrix-overview}
+# 矩陣概觀 {#matrix-overview}
 
 <!-- markdownlint-disable MD034 -->
 
 >[!CONTEXTUALHELP]
 >id="cja_matrix_button"
 >title="矩陣"
->abstract="根據您選擇的量度，顯示兩個維度的維度專案如何重疊或相互關聯。"
+>abstract="根據您選擇的量度，顯示兩個維度的維度項目如何重疊或相互關聯。"
 
 <!-- markdownlint-enable MD034 -->
 

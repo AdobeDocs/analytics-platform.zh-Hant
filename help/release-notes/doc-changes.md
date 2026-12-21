@@ -55,9 +55,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: e182afd27c3541b9cf06170e75d63b6b3082c724
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
-source-wordcount: '7581'
+source-wordcount: '7634'
 ht-degree: 90%
 ---
 
@@ -70,6 +70,7 @@ ht-degree: 90%
 | 功能 | 說明 |
 |---|---|
 | **2026年12月** | |
+| 轉換和篩選資料 | 新增[轉換和篩選資料](/help/getting-started/transform-filter-data.md)，比較在Experience Platform和Customer Journey Analytics中轉換和篩選資料的選項。 針對各個選項，本文會說明其適用於資料流程的位置、是否會影響歷史資料和其他Experience Platform應用程式，以及其優點和限制。 |
 | B2B個人帳戶拼接的護欄 | 已針對每個帳戶的可報告列新增[護欄](/help/technotes/guardrails.md)，並針對B2B人員新增帳戶銜接回顧期間和重新顯示頻率。 也移除了重複列並釐清資料檢視護欄的名稱。 |
 | 每年每個連線的列護欄 | 以某些資料中心的較高限制，更新每年[&#128279;](/help/technotes/guardrails.md#data-transfer-limits)每個連線列的護欄。 |
 | **2026年11月** | |

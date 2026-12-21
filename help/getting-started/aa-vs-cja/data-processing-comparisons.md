@@ -32,10 +32,10 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 388edf58e0950e0d018ce08b2aa2d0a562252c5a
+source-git-commit: acf1605d9a65fb7b9dde7cd890e3ebfb3acd6274
 workflow-type: tm+mt
-source-wordcount: '1373'
-ht-degree: 58%
+source-wordcount: '1417'
+ht-degree: 56%
 ---
 # 比較 Adobe Analytics 和 Customer Journey Analytics 之間的資料處理
 
@@ -51,6 +51,8 @@ ht-degree: 58%
 相比之下，Customer Journey Analytics的設計可在組織和儲存資料之前，將收集時間的前端處理需求降到最低。 Customer Journey Analytics的底層架構可在報表時間處理儲存的資料。 Customer Journey Analytics不僅在Analysis Workspace中提供強大的報表時間處理功能。 透過資料檢視中[元件](/help/data-views/component-settings/overview.md)和[衍生欄位](/help/data-views/derived-fields/derived-fields.md)的定義，可提供額外的報告時間處理功能。
 
 ![&#x200B; Customer Journey Analytics 報告時間處理](../assets/cja-processing.png)
+
+若要比較從Experience Platform傳輸資料到報表的所有轉換和篩選資料選項，請參閱[轉換和篩選資料](/help/getting-started/transform-filter-data.md)。
 
 瞭解各種報告功能的資料處理差異，有助於瞭解哪些量度可用於哪裡，以及其不同的原因。
 
@@ -94,6 +96,6 @@ Adobe Analytics和Customer Journey Analytics執行的資料處理步驟以及這
 | Adobe Analytics [進階歸因功能](https://experienceleague.adobe.com/zh-hant/docs/analytics/analyze/analysis-workspace/attribution/overview) | <ul><li>處理規則</li><li>VISTA 規則</li><li>造訪定義 (請見附註)</li><li>跨裝置分析 (請見附註)</li></ul> | <ul><li>點擊層級的行銷管道規則 (請見附註)</li><li>造訪層級的行銷管道規則 (請見附註) 歸因邏輯</li><li>區段邏輯</li><li>計算量度</li></ul> |  | <ul><li>跨裝置分析需要使用具有報表時間處理功能的虛擬報表套裝。</li><li>核心Analytics中的進階歸因功能使用在報告時完全衍生的行銷管道（即衍生的中間值）。</li><li>進階歸因功能使用處理時間造訪定義，除非用於報表時間處理虛擬報表套裝中。</li></ul> |
 | 具有[報告時間處理](https://experienceleague.adobe.com/zh-hant/docs/analytics/components/virtual-report-suites/vrs-report-time-processing)功能的 Adobe Analytics 虛擬報告套裝 (VRS RTP) | <ul><li>處理規則</li><li>VISTA 規則</li><li>[跨裝置分析](https://experienceleague.adobe.com/zh-hant/docs/analytics/components/cda/overview)</li></ul> | <ul><li>造訪定義</li><li>歸因邏輯</li><li>區段邏輯</li><li>計算量度</li><li>其他虛擬報告套裝報表時間處理設定</li></ul> | <ul><li>點擊層級的行銷管道規則</li><li>造訪層級的行銷管道規則</li></ul> | <ul><li>請參閱「虛擬報告套裝報告時間處理」[文件](https://experienceleague.adobe.com/zh-hant/docs/analytics/components/virtual-report-suites/vrs-report-time-processing)。</li></ul> |
 | Adobe Experience Platform 資料湖中基於 [Analytics 來源連接器](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/connectors/adobe-applications/analytics)的資料集 | <ul><li>處理規則</li><li>VISTA 規則</li><li>點擊層級的行銷管道規則</li><li>欄位式拼接 (請見附註)</li></ul> |   | <ul><li>[造訪層級的行銷管道規則](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-usecases/aa-data/marketing-channels)</li><li>造訪邏輯</li><li>歸因邏輯</li><li>區段邏輯</li></ul> | <ul><li>套用您自己的區段邏輯和計算量度</li><li>除了由 Analytics 來源連接器建立的資料集之外，欄位式拼接還會建立一個單獨的拼接資料集。</li></ul> |
-| [Customer Journey Analytics](https://experienceleague.adobe.com/tw/en/docs/analytics-platform/using/cja-landing) 報告 | <ul><li>做為 Adobe Experience Platform 資料彙集的一部分實施</li></ul> | <ul><li>工作階段定義</li><li>[資料檢視](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-dataviews/data-views)設定<li>歸因邏輯</li><li>計算量度</li><li>區段邏輯</li></ul> | <ul><li>造訪層級的行銷管道規則</li></ul> | <ul><li>使用拼接資料集以利用跨管道分析。</li></ul> |
+| [Customer Journey Analytics](https://experienceleague.adobe.com/tw/en/docs/analytics-platform/using/cja-landing) 報告 | <ul><li>做為 Adobe Experience Platform 資料彙集的一部分實施</li></ul> | <ul><li>工作階段定義</li><li>[資料檢視](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/cja-dataviews/data-views)設定<li>歸因邏輯</li><li>計算量度</li><li>區段邏輯</li></ul> | <ul><li>造訪層級的行銷管道規則</li></ul> | <ul><li>使用拼接資料集以利用跨管道分析。</li></ul><p>如需有關轉換及篩選資料的所有可用選項的詳細資訊，請參閱[轉換及篩選資料](/help/getting-started/transform-filter-data.md)。</p> |
 
 {style="table-layout:auto"}
